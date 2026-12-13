@@ -1,0 +1,62 @@
+{
+ "I-001": {
+  "bits": 24,
+  "r": 16411033,
+  "k": 10421855,
+  "verifies": true,
+  "cross_check": "equals the k certified in S-00060"
+ },
+ "I-002": {
+  "bits": 32,
+  "r": 676359617,
+  "k": 338220631,
+  "verifies": true
+ },
+ "I-003": {
+  "bits": 40,
+  "r": 754189915343,
+  "k": 472249197935,
+  "verifies": true,
+  "cross_check": "equals the k recorded for I-003"
+ },
+ "I-004": {
+  "bits": 48,
+  "r": 162565010571311,
+  "k": 108631468306045,
+  "verifies": true,
+  "steps": 59083108,
+  "seconds": 36.457,
+  "steps_per_s": 1620635,
+  "dp_bits": 13,
+  "procs": 6,
+  "trails": 64,
+  "steps_over_sqrt_r": 4.63
+ },
+ "I-005": {
+  "bits": 56,
+  "r": 63425663184480067,
+  "k": 13762589326401784,
+  "verifies": true,
+  "steps": 431202649,
+  "seconds": 270.401,
+  "steps_per_s": 1594676,
+  "dp_bits": 16,
+  "procs": 8,
+  "trails": 64,
+  "steps_over_sqrt_r": 1.71
+ },
+ "fresh-36-selftest": {
+  "bits": 36,
+  "r": 68114083969,
+  "p": 68113653877,
+  "seconds": 0.323,
+  "steps": 141755,
+  "note": "fresh curve generated deterministically from seed 20261213; the engine recovers the generated secret exactly"
+ },
+ "engine": {
+  "lang": "Python 3.14, stdlib only",
+  "walk": "plain r-adding, no negation map",
+  "step_table": 32,
+  "batch_inversion": "Montgomery, per lockstep round"
+ }
+}
