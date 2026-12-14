@@ -1,0 +1,98 @@
+{
+ "2,1": {
+  "max_solved": 1,
+  "nodes_sym": 2
+ },
+ "2,2": {
+  "max_solved": 2,
+  "nodes_sym": 10
+ },
+ "2,3": {
+  "max_solved": 2,
+  "nodes_sym": 58
+ },
+ "2,4": {
+  "max_solved": 2,
+  "nodes_sym": 282
+ },
+ "3,1": {
+  "max_solved": 1,
+  "nodes_sym": 2
+ },
+ "3,2": {
+  "max_solved": 2,
+  "nodes_sym": 20
+ },
+ "3,3": {
+  "max_solved": 3,
+  "nodes_sym": 290
+ },
+ "3,4": {
+  "max_solved": 3,
+  "nodes_sym": 3908
+ },
+ "5,1": {
+  "max_solved": 1,
+  "nodes_sym": 2
+ },
+ "5,2": {
+  "max_solved": 2,
+  "nodes_sym": 52
+ },
+ "5,3": {
+  "max_solved": 4,
+  "nodes_sym": 2302
+ },
+ "5,4": {
+  "max_solved": 5,
+  "nodes_sym": 99552
+ },
+ "7,1": {
+  "max_solved": 1,
+  "nodes_sym": 2
+ },
+ "7,2": {
+  "max_solved": 2,
+  "nodes_sym": 100
+ },
+ "7,3": {
+  "max_solved": 4,
+  "nodes_sym": 9018
+ },
+ "7,4": {
+  "max_solved": 7,
+  "nodes_sym": 795860
+ },
+ "11,1": {
+  "max_solved": 1,
+  "nodes_sym": 2
+ },
+ "11,2": {
+  "max_solved": 2,
+  "nodes_sym": 244
+ },
+ "11,3": {
+  "max_solved": 4,
+  "nodes_sym": 56146
+ },
+ "11,4": {
+  "max_solved": 7,
+  "nodes_sym": 12703308
+ },
+ "13,1": {
+  "max_solved": 1,
+  "nodes_sym": 2
+ },
+ "13,2": {
+  "max_solved": 2,
+  "nodes_sym": 340
+ },
+ "13,3": {
+  "max_solved": 4,
+  "nodes_sym": 110190
+ },
+ "13,4": {
+  "max_solved": 7,
+  "nodes_sym": 35178704
+ }
+}
