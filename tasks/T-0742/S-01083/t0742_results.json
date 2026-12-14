@@ -1,0 +1,128 @@
+{
+ "sizes": [],
+ "cells": [
+  {
+   "bits": 20,
+   "M": 1,
+   "D": 355,
+   "N": 126134,
+   "sqrtN": 355,
+   "trials": 10,
+   "all_verified": 10,
+   "total_median": 1220.0,
+   "pred_2sqrtMN": 710.3,
+   "ratio": 1.718,
+   "per_target": 1220.0
+  },
+  {
+   "bits": 20,
+   "M": 4,
+   "D": 710,
+   "N": 126134,
+   "sqrtN": 355,
+   "trials": 10,
+   "all_verified": 10,
+   "total_median": 3397.0,
+   "pred_2sqrtMN": 1420.6,
+   "ratio": 2.391,
+   "per_target": 849.2
+  },
+  {
+   "bits": 20,
+   "M": 16,
+   "D": 1420,
+   "N": 126134,
+   "sqrtN": 355,
+   "trials": 10,
+   "all_verified": 10,
+   "total_median": 7921.5,
+   "pred_2sqrtMN": 2841.2,
+   "ratio": 2.788,
+   "per_target": 495.1
+  },
+  {
+   "bits": 20,
+   "M": 64,
+   "D": 2841,
+   "N": 126134,
+   "sqrtN": 355,
+   "trials": 10,
+   "all_verified": 10,
+   "total_median": 21786.0,
+   "pred_2sqrtMN": 5682.5,
+   "ratio": 3.834,
+   "per_target": 340.4
+  },
+  {
+   "bits": 22,
+   "M": 1,
+   "D": 732,
+   "N": 536101,
+   "sqrtN": 732,
+   "trials": 10,
+   "all_verified": 8,
+   "total_median": 5428.0,
+   "pred_2sqrtMN": 1464.4,
+   "ratio": 3.707,
+   "per_target": 5428.0
+  },
+  {
+   "bits": 22,
+   "M": 4,
+   "D": 1464,
+   "N": 536101,
+   "sqrtN": 732,
+   "trials": 10,
+   "all_verified": 9,
+   "total_median": 15646.0,
+   "pred_2sqrtMN": 2928.8,
+   "ratio": 5.342,
+   "per_target": 3911.5
+  },
+  {
+   "bits": 22,
+   "M": 16,
+   "D": 2928,
+   "N": 536101,
+   "sqrtN": 732,
+   "trials": 10,
+   "all_verified": 9,
+   "total_median": 26754.5,
+   "pred_2sqrtMN": 5857.5,
+   "ratio": 4.568,
+   "per_target": 1672.2
+  },
+  {
+   "bits": 22,
+   "M": 64,
+   "D": 5857,
+   "N": 536101,
+   "sqrtN": 732,
+   "trials": 10,
+   "all_verified": 10,
+   "total_median": 61969.0,
+   "pred_2sqrtMN": 11715.0,
+   "ratio": 5.29,
+   "per_target": 968.3
+  }
+ ],
+ "fits": {
+  "20": {
+   "slope": 0.6848428636563371,
+   "se": 0.017519154239167476,
+   "ci95": [
+    0.6094579429651994,
+    0.7602277843474747
+   ]
+  },
+  "22": {
+   "slope": 0.5656574941261169,
+   "se": 0.04894528738556003,
+   "ci95": [
+    0.35504592250605205,
+    0.7762690657461817
+   ]
+  }
+ },
+ "seconds": 13.63
+}
