@@ -1,0 +1,71 @@
+[
+ {
+  "instance": "I-004",
+  "T": 64,
+  "d": 15,
+  "trials": 5,
+  "ok": 5,
+  "c_median": 1.482,
+  "c_mean": 1.6518,
+  "c_p10": 1.0967,
+  "c_p90": 1.67,
+  "steps_median": 18895428,
+  "dp_overhead_T_over_theta": 0.1645,
+  "all": [
+   1.67,
+   1.196,
+   1.0967,
+   2.8146,
+   1.482
+  ],
+  "bits": 48,
+  "base_d": 15,
+  "offset": 0
+ },
+ {
+  "instance": "I-004",
+  "T": 64,
+  "d": 16,
+  "trials": 5,
+  "ok": 5,
+  "c_median": 1.0142,
+  "c_mean": 0.9644,
+  "c_p10": 0.3539,
+  "c_p90": 1.2095,
+  "steps_median": 12931568,
+  "dp_overhead_T_over_theta": 0.329,
+  "all": [
+   1.4696,
+   1.2095,
+   0.3539,
+   0.7745,
+   1.0142
+  ],
+  "bits": 48,
+  "base_d": 15,
+  "offset": 1
+ },
+ {
+  "instance": "I-004",
+  "T": 64,
+  "d": 17,
+  "trials": 5,
+  "ok": 5,
+  "c_median": 1.2802,
+  "c_mean": 1.9228,
+  "c_p10": 0.7165,
+  "c_p90": 2.7665,
+  "steps_median": 16322381,
+  "dp_overhead_T_over_theta": 0.6579,
+  "all": [
+   3.6719,
+   0.7165,
+   1.2802,
+   1.1787,
+   2.7665
+  ],
+  "bits": 48,
+  "base_d": 15,
+  "offset": 2
+ }
+]
