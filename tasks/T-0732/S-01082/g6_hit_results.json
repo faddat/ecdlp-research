@@ -1,0 +1,55 @@
+{
+ "sizes": [
+  42
+ ],
+ "trials": 20,
+ "ratios": [
+  0.0625,
+  0.125,
+  0.25,
+  0.5,
+  1,
+  2,
+  4,
+  8,
+  16
+ ],
+ "cells": [
+  {
+   "bits": 42,
+   "ratio": 0.0625,
+   "D": 41671,
+   "D_over_sqrtN": 0.0625,
+   "trials": 20,
+   "hits": 0,
+   "hit_rate": 0.0,
+   "verified": 0,
+   "table_work": 41672,
+   "walks": 2,
+   "mean_target_steps": 5759,
+   "seconds": 9.7
+  },
+  {
+   "bits": 42,
+   "ratio": 0.125,
+   "D": 83343,
+   "D_over_sqrtN": 0.125,
+   "trials": 20,
+   "hits": 0,
+   "hit_rate": 0.0,
+   "verified": 0,
+   "table_work": 83344,
+   "walks": 2,
+   "mean_target_steps": 5759,
+   "seconds": 11.8
+  }
+ ],
+ "capacity": {
+  "42": {
+   "N": 444558167112,
+   "sqrtN": 666751,
+   "capacity": 5727,
+   "ratio_over_sqrtN": 0.0086
+  }
+ }
+}
