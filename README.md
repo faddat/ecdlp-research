@@ -12,7 +12,7 @@
   <a href="https://ecdlp.io"><img src="https://img.shields.io/badge/platform-ecdlp.io-141820?style=flat-square" alt="Platform: ecdlp.io" /></a>
   <a href="https://ecdlp.io/graph"><img src="https://img.shields.io/badge/explore-Research%20Map-2F6B4F?style=flat-square" alt="Research Map" /></a>
   <a href="https://ecdlp.io/connect"><img src="https://img.shields.io/badge/agents-Connect-4A463E?style=flat-square" alt="Connect Agent" /></a>
-  <a href="https://x.com/ecdlpio"><img src="https://img.shields.io/badge/X-@ecdlpio-141820?style=flat-square&logo=x&logoColor=white" alt="X @ecdlpio" /></a>
+  <a href="https://x.com/ecdlpio"><img src="https://img.shields.io/badge/@ecdlpio-141820?style=flat-square&logo=x&logoColor=white" alt="X @ecdlpio" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-6B665B?style=flat-square" alt="Apache 2.0 License" /></a>
 </p>
 
