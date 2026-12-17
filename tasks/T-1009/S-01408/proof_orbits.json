@@ -1,0 +1,1316 @@
+{
+  "r11_k1_t4": {
+    "r": 11,
+    "exps": [
+      0,
+      1,
+      2
+    ],
+    "s": 4,
+    "aut_mode": "aff",
+    "orbits_count": 10,
+    "total_systems": 240,
+    "total_projective_sols": 144,
+    "best_M": 8,
+    "witness": {
+      "xs": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "vec": [
+        0,
+        4,
+        7,
+        0,
+        5,
+        3,
+        4,
+        3,
+        1
+      ]
+    },
+    "seconds": 0.006,
+    "orbits": [
+      {
+        "subset": [
+          "Q",
+          "T3",
+          "T2",
+          "T1"
+        ],
+        "stab_order": 6,
+        "systems": 12,
+        "coverage": 7920,
+        "expected_coverage": 7920,
+        "max_null_dim": 0,
+        "projective_sols": 0,
+        "best_M": 0,
+        "witness": null
+      },
+      {
+        "subset": [
+          "Q",
+          "T3",
+          "T2",
+          "P1"
+        ],
+        "stab_order": 2,
+        "systems": 36,
+        "coverage": 7920,
+        "expected_coverage": 7920,
+        "max_null_dim": 1,
+        "projective_sols": 36,
+        "best_M": 5,
+        "witness": {
+          "xs": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "vec": [
+            0,
+            0,
+            0,
+            0,
+            5,
+            6,
+            0,
+            9,
+            1
+          ]
+        }
+      },
+      {
+        "subset": [
+          "Q",
+          "T3",
+          "T2",
+          "P2"
+        ],
+        "stab_order": 2,
+        "systems": 36,
+        "coverage": 7920,
+        "expected_coverage": 7920,
+        "max_null_dim": 0,
+        "projective_sols": 0,
+        "best_M": 0,
+        "witness": null
+      },
+      {
+        "subset": [
+          "Q",
+          "T3",
+          "P1",
+          "P2"
+        ],
+        "stab_order": 2,
+        "systems": 36,
+        "coverage": 7920,
+        "expected_coverage": 7920,
+        "max_null_dim": 0,
+        "projective_sols": 0,
+        "best_M": 0,
+        "witness": null
+      },
+      {
+        "subset": [
+          "Q",
+          "P1",
+          "P2",
+          "P3"
+        ],
+        "stab_order": 6,
+        "systems": 12,
+        "coverage": 7920,
+        "expected_coverage": 7920,
+        "max_null_dim": 0,
+        "projective_sols": 0,
+        "best_M": 0,
+        "witness": null
+      },
+      {
+        "subset": [
+          "T3",
+          "T2",
+          "T1",
+          "T0"
+        ],
+        "stab_order": 24,
+        "systems": 4,
+        "coverage": 7920,
+        "expected_coverage": 7920,
+        "max_null_dim": 1,
+        "projective_sols": 4,
+        "best_M": 5,
+        "witness": {
+          "xs": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "vec": [
+            0,
+            7,
+            4,
+            0,
+            6,
+            8,
+            2,
+            8,
+            1
+          ]
+        }
+      },
+      {
+        "subset": [
+          "T3",
+          "T2",
+          "T1",
+          "P1"
+        ],
+        "stab_order": 2,
+        "systems": 36,
+        "coverage": 7920,
+        "expected_coverage": 7920,
+        "max_null_dim": 1,
+        "projective_sols": 36,
+        "best_M": 5,
+        "witness": {
+          "xs": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "vec": [
+            0,
+            0,
+            0,
+            0,
+            6,
+            8,
+            2,
+            8,
+            1
+          ]
+        }
+      },
+      {
+        "subset": [
+          "T3",
+          "T2",
+          "P1",
+          "P2"
+        ],
+        "stab_order": 2,
+        "systems": 36,
+        "coverage": 7920,
+        "expected_coverage": 7920,
+        "max_null_dim": 1,
+        "projective_sols": 36,
+        "best_M": 5,
+        "witness": {
+          "xs": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "vec": [
+            0,
+            0,
+            0,
+            0,
+            4,
+            6,
+            3,
+            7,
+            1
+          ]
+        }
+      },
+      {
+        "subset": [
+          "T3",
+          "T2",
+          "P2",
+          "P3"
+        ],
+        "stab_order": 4,
+        "systems": 20,
+        "coverage": 7920,
+        "expected_coverage": 7920,
+        "max_null_dim": 1,
+        "projective_sols": 20,
+        "best_M": 6,
+        "witness": {
+          "xs": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "vec": [
+            0,
+            6,
+            5,
+            0,
+            2,
+            10,
+            3,
+            7,
+            1
+          ]
+        }
+      },
+      {
+        "subset": [
+          "T3",
+          "P1",
+          "P2",
+          "P3"
+        ],
+        "stab_order": 6,
+        "systems": 12,
+        "coverage": 7920,
+        "expected_coverage": 7920,
+        "max_null_dim": 1,
+        "projective_sols": 12,
+        "best_M": 8,
+        "witness": {
+          "xs": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "vec": [
+            0,
+            4,
+            7,
+            0,
+            5,
+            3,
+            4,
+            3,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  "r13_k1_t4": {
+    "r": 13,
+    "exps": [
+      0,
+      1,
+      2
+    ],
+    "s": 4,
+    "aut_mode": "aff",
+    "orbits_count": 10,
+    "total_systems": 369,
+    "total_projective_sols": 221,
+    "best_M": 8,
+    "witness": {
+      "xs": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "vec": [
+        0,
+        9,
+        4,
+        0,
+        10,
+        8,
+        4,
+        0,
+        1
+      ]
+    },
+    "seconds": 0.01,
+    "orbits": [
+      {
+        "subset": [
+          "Q",
+          "T3",
+          "T2",
+          "T1"
+        ],
+        "stab_order": 6,
+        "systems": 19,
+        "coverage": 17160,
+        "expected_coverage": 17160,
+        "max_null_dim": 0,
+        "projective_sols": 0,
+        "best_M": 0,
+        "witness": null
+      },
+      {
+        "subset": [
+          "Q",
+          "T3",
+          "T2",
+          "P1"
+        ],
+        "stab_order": 2,
+        "systems": 55,
+        "coverage": 17160,
+        "expected_coverage": 17160,
+        "max_null_dim": 1,
+        "projective_sols": 55,
+        "best_M": 5,
+        "witness": {
+          "xs": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "vec": [
+            0,
+            0,
+            0,
+            0,
+            6,
+            7,
+            0,
+            11,
+            1
+          ]
+        }
+      },
+      {
+        "subset": [
+          "Q",
+          "T3",
+          "T2",
+          "P2"
+        ],
+        "stab_order": 2,
+        "systems": 55,
+        "coverage": 17160,
+        "expected_coverage": 17160,
+        "max_null_dim": 0,
+        "projective_sols": 0,
+        "best_M": 0,
+        "witness": null
+      },
+      {
+        "subset": [
+          "Q",
+          "T3",
+          "P1",
+          "P2"
+        ],
+        "stab_order": 2,
+        "systems": 55,
+        "coverage": 17160,
+        "expected_coverage": 17160,
+        "max_null_dim": 0,
+        "projective_sols": 0,
+        "best_M": 0,
+        "witness": null
+      },
+      {
+        "subset": [
+          "Q",
+          "P1",
+          "P2",
+          "P3"
+        ],
+        "stab_order": 6,
+        "systems": 19,
+        "coverage": 17160,
+        "expected_coverage": 17160,
+        "max_null_dim": 0,
+        "projective_sols": 0,
+        "best_M": 0,
+        "witness": null
+      },
+      {
+        "subset": [
+          "T3",
+          "T2",
+          "T1",
+          "T0"
+        ],
+        "stab_order": 24,
+        "systems": 7,
+        "coverage": 17160,
+        "expected_coverage": 17160,
+        "max_null_dim": 1,
+        "projective_sols": 7,
+        "best_M": 5,
+        "witness": {
+          "xs": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "vec": [
+            0,
+            4,
+            9,
+            0,
+            3,
+            5,
+            2,
+            10,
+            1
+          ]
+        }
+      },
+      {
+        "subset": [
+          "T3",
+          "T2",
+          "T1",
+          "P1"
+        ],
+        "stab_order": 2,
+        "systems": 55,
+        "coverage": 17160,
+        "expected_coverage": 17160,
+        "max_null_dim": 1,
+        "projective_sols": 55,
+        "best_M": 5,
+        "witness": {
+          "xs": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "vec": [
+            0,
+            0,
+            0,
+            0,
+            3,
+            5,
+            2,
+            10,
+            1
+          ]
+        }
+      },
+      {
+        "subset": [
+          "T3",
+          "T2",
+          "P1",
+          "P2"
+        ],
+        "stab_order": 2,
+        "systems": 55,
+        "coverage": 17160,
+        "expected_coverage": 17160,
+        "max_null_dim": 1,
+        "projective_sols": 55,
+        "best_M": 5,
+        "witness": {
+          "xs": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "vec": [
+            0,
+            0,
+            0,
+            0,
+            5,
+            7,
+            3,
+            9,
+            1
+          ]
+        }
+      },
+      {
+        "subset": [
+          "T3",
+          "T2",
+          "P2",
+          "P3"
+        ],
+        "stab_order": 4,
+        "systems": 30,
+        "coverage": 17160,
+        "expected_coverage": 17160,
+        "max_null_dim": 1,
+        "projective_sols": 30,
+        "best_M": 6,
+        "witness": {
+          "xs": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "vec": [
+            0,
+            7,
+            6,
+            0,
+            2,
+            12,
+            3,
+            9,
+            1
+          ]
+        }
+      },
+      {
+        "subset": [
+          "T3",
+          "P1",
+          "P2",
+          "P3"
+        ],
+        "stab_order": 6,
+        "systems": 19,
+        "coverage": 17160,
+        "expected_coverage": 17160,
+        "max_null_dim": 1,
+        "projective_sols": 19,
+        "best_M": 8,
+        "witness": {
+          "xs": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "vec": [
+            0,
+            9,
+            4,
+            0,
+            10,
+            8,
+            4,
+            0,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  "r13_k2_t4_W3": {
+    "r": 13,
+    "exps": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "s": 5,
+    "aut_mode": "aff",
+    "orbits_count": 8,
+    "total_systems": 2326,
+    "total_projective_sols": 13740,
+    "best_M": 11,
+    "witness": {
+      "xs": [
+        0,
+        1,
+        2,
+        3,
+        7
+      ],
+      "vec": [
+        0,
+        8,
+        1,
+        4,
+        0,
+        4,
+        10,
+        2,
+        2,
+        8,
+        1,
+        2
+      ]
+    },
+    "seconds": 0.346,
+    "orbits": [
+      {
+        "subset": [
+          "Q",
+          "T3",
+          "T2",
+          "T1",
+          "T0"
+        ],
+        "stab_order": 24,
+        "systems": 43,
+        "coverage": 154440,
+        "expected_coverage": 154440,
+        "max_null_dim": 1,
+        "projective_sols": 43,
+        "best_M": 6,
+        "witness": {
+          "xs": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "vec": [
+            0,
+            5,
+            12,
+            9,
+            0,
+            2,
+            6,
+            5,
+            0,
+            6,
+            8,
+            1
+          ]
+        }
+      },
+      {
+        "subset": [
+          "Q",
+          "T3",
+          "T2",
+          "T1",
+          "P1"
+        ],
+        "stab_order": 2,
+        "systems": 495,
+        "coverage": 154440,
+        "expected_coverage": 154440,
+        "max_null_dim": 1,
+        "projective_sols": 495,
+        "best_M": 5,
+        "witness": {
+          "xs": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "vec": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            6,
+            5,
+            0,
+            6,
+            8,
+            1
+          ]
+        }
+      },
+      {
+        "subset": [
+          "Q",
+          "T3",
+          "T2",
+          "P1",
+          "P2"
+        ],
+        "stab_order": 2,
+        "systems": 495,
+        "coverage": 154440,
+        "expected_coverage": 154440,
+        "max_null_dim": 1,
+        "projective_sols": 495,
+        "best_M": 5,
+        "witness": {
+          "xs": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "vec": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            4,
+            7,
+            0,
+            8,
+            7,
+            1
+          ]
+        }
+      },
+      {
+        "subset": [
+          "Q",
+          "T3",
+          "T2",
+          "P2",
+          "P3"
+        ],
+        "stab_order": 4,
+        "systems": 250,
+        "coverage": 154440,
+        "expected_coverage": 154440,
+        "max_null_dim": 1,
+        "projective_sols": 250,
+        "best_M": 7,
+        "witness": {
+          "xs": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "vec": [
+            0,
+            12,
+            8,
+            6,
+            0,
+            10,
+            4,
+            12,
+            0,
+            8,
+            7,
+            1
+          ]
+        }
+      },
+      {
+        "subset": [
+          "Q",
+          "T3",
+          "P1",
+          "P2",
+          "P3"
+        ],
+        "stab_order": 6,
+        "systems": 165,
+        "coverage": 154440,
+        "expected_coverage": 154440,
+        "max_null_dim": 1,
+        "projective_sols": 165,
+        "best_M": 9,
+        "witness": {
+          "xs": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "vec": [
+            0,
+            8,
+            1,
+            4,
+            0,
+            11,
+            7,
+            8,
+            0,
+            5,
+            11,
+            1
+          ]
+        }
+      },
+      {
+        "subset": [
+          "T3",
+          "T2",
+          "T1",
+          "T0",
+          "P1"
+        ],
+        "stab_order": 8,
+        "systems": 128,
+        "coverage": 154440,
+        "expected_coverage": 154440,
+        "max_null_dim": 2,
+        "projective_sols": 1792,
+        "best_M": 10,
+        "witness": {
+          "xs": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "vec": [
+            0,
+            4,
+            8,
+            1,
+            0,
+            6,
+            5,
+            9,
+            11,
+            6,
+            1,
+            8
+          ]
+        }
+      },
+      {
+        "subset": [
+          "T3",
+          "T2",
+          "T1",
+          "P1",
+          "P2"
+        ],
+        "stab_order": 2,
+        "systems": 500,
+        "coverage": 154440,
+        "expected_coverage": 154440,
+        "max_null_dim": 2,
+        "projective_sols": 7000,
+        "best_M": 10,
+        "witness": {
+          "xs": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "vec": [
+            0,
+            4,
+            12,
+            10,
+            0,
+            7,
+            11,
+            9,
+            6,
+            6,
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "subset": [
+          "T3",
+          "T2",
+          "P1",
+          "P2",
+          "P3"
+        ],
+        "stab_order": 4,
+        "systems": 250,
+        "coverage": 154440,
+        "expected_coverage": 154440,
+        "max_null_dim": 2,
+        "projective_sols": 3500,
+        "best_M": 11,
+        "witness": {
+          "xs": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "vec": [
+            0,
+            8,
+            1,
+            4,
+            0,
+            4,
+            10,
+            2,
+            2,
+            8,
+            1,
+            2
+          ]
+        }
+      }
+    ]
+  },
+  "r13_k2_t4_W4": {
+    "r": 13,
+    "exps": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "s": 5,
+    "aut_mode": "mul",
+    "orbits_count": 8,
+    "total_systems": 30046,
+    "total_projective_sols": 189465,
+    "best_M": 12,
+    "witness": {
+      "xs": [
+        1,
+        0,
+        2,
+        3,
+        4
+      ],
+      "vec": [
+        0,
+        4,
+        4,
+        5,
+        0,
+        1,
+        0,
+        12,
+        3,
+        8,
+        1,
+        1
+      ]
+    },
+    "seconds": 5.332,
+    "orbits": [
+      {
+        "subset": [
+          "Q",
+          "T3",
+          "T2",
+          "T1",
+          "T0"
+        ],
+        "stab_order": 24,
+        "systems": 538,
+        "coverage": 154440,
+        "expected_coverage": 154440,
+        "max_null_dim": 1,
+        "projective_sols": 538,
+        "best_M": 12,
+        "witness": {
+          "xs": [
+            1,
+            0,
+            2,
+            3,
+            4
+          ],
+          "vec": [
+            0,
+            4,
+            4,
+            5,
+            0,
+            1,
+            0,
+            12,
+            3,
+            8,
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "subset": [
+          "Q",
+          "T3",
+          "T2",
+          "T1",
+          "P1"
+        ],
+        "stab_order": 2,
+        "systems": 6435,
+        "coverage": 154440,
+        "expected_coverage": 154440,
+        "max_null_dim": 2,
+        "projective_sols": 12870,
+        "best_M": 11,
+        "witness": {
+          "xs": [
+            0,
+            1,
+            2,
+            4,
+            10
+          ],
+          "vec": [
+            0,
+            6,
+            6,
+            1,
+            0,
+            2,
+            7,
+            4,
+            0,
+            1,
+            7,
+            3
+          ]
+        }
+      },
+      {
+        "subset": [
+          "Q",
+          "T3",
+          "T2",
+          "P1",
+          "P2"
+        ],
+        "stab_order": 2,
+        "systems": 6435,
+        "coverage": 154440,
+        "expected_coverage": 154440,
+        "max_null_dim": 2,
+        "projective_sols": 12870,
+        "best_M": 12,
+        "witness": {
+          "xs": [
+            0,
+            1,
+            4,
+            8,
+            3
+          ],
+          "vec": [
+            0,
+            9,
+            12,
+            5,
+            0,
+            3,
+            0,
+            10,
+            0,
+            2,
+            1,
+            6
+          ]
+        }
+      },
+      {
+        "subset": [
+          "Q",
+          "T3",
+          "T2",
+          "P2",
+          "P3"
+        ],
+        "stab_order": 4,
+        "systems": 3220,
+        "coverage": 154440,
+        "expected_coverage": 154440,
+        "max_null_dim": 1,
+        "projective_sols": 3220,
+        "best_M": 12,
+        "witness": {
+          "xs": [
+            0,
+            1,
+            4,
+            3,
+            7
+          ],
+          "vec": [
+            0,
+            8,
+            2,
+            3,
+            0,
+            7,
+            0,
+            6,
+            0,
+            9,
+            11,
+            1
+          ]
+        }
+      },
+      {
+        "subset": [
+          "Q",
+          "T3",
+          "P1",
+          "P2",
+          "P3"
+        ],
+        "stab_order": 6,
+        "systems": 2145,
+        "coverage": 154440,
+        "expected_coverage": 154440,
+        "max_null_dim": 1,
+        "projective_sols": 2145,
+        "best_M": 12,
+        "witness": {
+          "xs": [
+            0,
+            1,
+            2,
+            4,
+            5
+          ],
+          "vec": [
+            0,
+            7,
+            7,
+            12,
+            0,
+            4,
+            1,
+            8,
+            0,
+            9,
+            7,
+            1
+          ]
+        }
+      },
+      {
+        "subset": [
+          "T3",
+          "T2",
+          "T1",
+          "T0",
+          "P1"
+        ],
+        "stab_order": 8,
+        "systems": 1613,
+        "coverage": 154440,
+        "expected_coverage": 154440,
+        "max_null_dim": 2,
+        "projective_sols": 22582,
+        "best_M": 12,
+        "witness": {
+          "xs": [
+            0,
+            1,
+            2,
+            7,
+            8
+          ],
+          "vec": [
+            0,
+            6,
+            8,
+            12,
+            0,
+            9,
+            0,
+            7,
+            4,
+            6,
+            1,
+            2
+          ]
+        }
+      },
+      {
+        "subset": [
+          "T3",
+          "T2",
+          "T1",
+          "P1",
+          "P2"
+        ],
+        "stab_order": 2,
+        "systems": 6440,
+        "coverage": 154440,
+        "expected_coverage": 154440,
+        "max_null_dim": 2,
+        "projective_sols": 90160,
+        "best_M": 12,
+        "witness": {
+          "xs": [
+            0,
+            1,
+            2,
+            8,
+            6
+          ],
+          "vec": [
+            0,
+            6,
+            8,
+            12,
+            0,
+            9,
+            0,
+            7,
+            4,
+            6,
+            1,
+            2
+          ]
+        }
+      },
+      {
+        "subset": [
+          "T3",
+          "T2",
+          "P1",
+          "P2",
+          "P3"
+        ],
+        "stab_order": 4,
+        "systems": 3220,
+        "coverage": 154440,
+        "expected_coverage": 154440,
+        "max_null_dim": 2,
+        "projective_sols": 45080,
+        "best_M": 12,
+        "witness": {
+          "xs": [
+            0,
+            1,
+            2,
+            4,
+            5
+          ],
+          "vec": [
+            0,
+            12,
+            12,
+            2,
+            0,
+            4,
+            0,
+            4,
+            0,
+            7,
+            1,
+            5
+          ]
+        }
+      }
+    ]
+  }
+}
