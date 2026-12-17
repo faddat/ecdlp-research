@@ -1,0 +1,144 @@
+{
+ "polynomial": {
+  "terms": 175,
+  "total_deg_u": 12,
+  "deg_b": 9,
+  "terms_sym_sigma": 28,
+  "source": "S-00520 (T-0121) formula; independently recomputed by t1130_s3six.py"
+ },
+ "curves": [
+  {
+   "p": 499,
+   "b": 11,
+   "r": 457,
+   "bits": 9,
+   "c": 13,
+   "sparse": true,
+   "terms": 175,
+   "deg_u": 12,
+   "deg_b": 9
+  },
+  {
+   "p": 487,
+   "b": 3,
+   "r": 463,
+   "bits": 9,
+   "c": 25,
+   "sparse": true,
+   "terms": 175,
+   "deg_u": 12,
+   "deg_b": 9
+  },
+  {
+   "p": 457,
+   "b": 13,
+   "r": 499,
+   "bits": 9,
+   "c": 55,
+   "sparse": true,
+   "terms": 175,
+   "deg_u": 12,
+   "deg_b": 9
+  },
+  {
+   "p": 421,
+   "b": 18,
+   "r": 463,
+   "bits": 9,
+   "c": 91,
+   "sparse": false,
+   "terms": 175,
+   "deg_u": 12,
+   "deg_b": 9
+  },
+  {
+   "p": 409,
+   "b": 21,
+   "r": 379,
+   "bits": 9,
+   "c": 103,
+   "sparse": false,
+   "terms": 175,
+   "deg_u": 12,
+   "deg_b": 9
+  },
+  {
+   "p": 397,
+   "b": 5,
+   "r": 433,
+   "bits": 9,
+   "c": 115,
+   "sparse": false,
+   "terms": 175,
+   "deg_u": 12,
+   "deg_b": 9
+  },
+  {
+   "p": 1021,
+   "b": 10,
+   "r": 1069,
+   "bits": 10,
+   "c": 3,
+   "sparse": true,
+   "terms": 175,
+   "deg_u": 12,
+   "deg_b": 9
+  },
+  {
+   "p": 1009,
+   "b": 11,
+   "r": 967,
+   "bits": 10,
+   "c": 15,
+   "sparse": true,
+   "terms": 175,
+   "deg_u": 12,
+   "deg_b": 9
+  },
+  {
+   "p": 991,
+   "b": 7,
+   "r": 1009,
+   "bits": 10,
+   "c": 33,
+   "sparse": true,
+   "terms": 175,
+   "deg_u": 12,
+   "deg_b": 9
+  },
+  {
+   "p": 967,
+   "b": 5,
+   "r": 907,
+   "bits": 10,
+   "c": 57,
+   "sparse": false,
+   "terms": 175,
+   "deg_u": 12,
+   "deg_b": 9
+  },
+  {
+   "p": 937,
+   "b": 5,
+   "r": 877,
+   "bits": 10,
+   "c": 87,
+   "sparse": false,
+   "terms": 175,
+   "deg_u": 12,
+   "deg_b": 9
+  },
+  {
+   "p": 907,
+   "b": 5,
+   "r": 967,
+   "bits": 10,
+   "c": 117,
+   "sparse": false,
+   "terms": 175,
+   "deg_u": 12,
+   "deg_b": 9
+  }
+ ],
+ "classification_rule": "Within each p-bit length the three curves with the smallest c=2^k-p are labelled sparse; the other three are the same-size controls. Per-size counts: 9 bits sparse (499,487,457) 3 / control (421,409,397) 3; 10 bits sparse (1021,1009,991) 3 / control (967,937,907) 3."
+}
