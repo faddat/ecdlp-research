@@ -1,0 +1,126 @@
+{
+  "summary": {
+    "ok": true,
+    "heegner_discriminants_verified": 9,
+    "unit_counts": {
+      "-3": 6,
+      "-4": 4,
+      "-7": 2,
+      "-8": 2,
+      "-11": 2,
+      "-19": 2,
+      "-43": 2,
+      "-67": 2,
+      "-163": 2
+    },
+    "min_nonscalar_degrees": {
+      "-3": 1,
+      "-4": 1,
+      "-7": 2,
+      "-8": 2,
+      "-11": 3,
+      "-19": 5,
+      "-43": 11,
+      "-67": 17,
+      "-163": 41
+    },
+    "total_norm_mul_checks": 144,
+    "total_nonscalar_checks": 5400,
+    "total_lucas_checks": 180,
+    "total_orbit_checks": 70,
+    "all_bounds_ok": true
+  },
+  "discriminants": [
+    {
+      "D": -3,
+      "s": -1,
+      "d": 1,
+      "unit_count": 6,
+      "min_nonscalar_deg": 1,
+      "expected_ceil_absD_div_4": 1,
+      "orbit_samples_count": 0,
+      "min_observed_ord_r": null
+    },
+    {
+      "D": -4,
+      "s": 0,
+      "d": 1,
+      "unit_count": 4,
+      "min_nonscalar_deg": 1,
+      "expected_ceil_absD_div_4": 1,
+      "orbit_samples_count": 0,
+      "min_observed_ord_r": null
+    },
+    {
+      "D": -7,
+      "s": 1,
+      "d": 2,
+      "unit_count": 2,
+      "min_nonscalar_deg": 2,
+      "expected_ceil_absD_div_4": 2,
+      "orbit_samples_count": 10,
+      "min_observed_ord_r": 16
+    },
+    {
+      "D": -8,
+      "s": 0,
+      "d": 2,
+      "unit_count": 2,
+      "min_nonscalar_deg": 2,
+      "expected_ceil_absD_div_4": 2,
+      "orbit_samples_count": 10,
+      "min_observed_ord_r": 36
+    },
+    {
+      "D": -11,
+      "s": 1,
+      "d": 3,
+      "unit_count": 2,
+      "min_nonscalar_deg": 3,
+      "expected_ceil_absD_div_4": 3,
+      "orbit_samples_count": 10,
+      "min_observed_ord_r": 11
+    },
+    {
+      "D": -19,
+      "s": 1,
+      "d": 5,
+      "unit_count": 2,
+      "min_nonscalar_deg": 5,
+      "expected_ceil_absD_div_4": 5,
+      "orbit_samples_count": 10,
+      "min_observed_ord_r": 20
+    },
+    {
+      "D": -43,
+      "s": 1,
+      "d": 11,
+      "unit_count": 2,
+      "min_nonscalar_deg": 11,
+      "expected_ceil_absD_div_4": 11,
+      "orbit_samples_count": 10,
+      "min_observed_ord_r": 4
+    },
+    {
+      "D": -67,
+      "s": 1,
+      "d": 17,
+      "unit_count": 2,
+      "min_nonscalar_deg": 17,
+      "expected_ceil_absD_div_4": 17,
+      "orbit_samples_count": 10,
+      "min_observed_ord_r": 3
+    },
+    {
+      "D": -163,
+      "s": 1,
+      "d": 41,
+      "unit_count": 2,
+      "min_nonscalar_deg": 41,
+      "expected_ceil_absD_div_4": 41,
+      "orbit_samples_count": 10,
+      "min_observed_ord_r": 10
+    }
+  ],
+  "elapsed_s": 0.0029
+}
