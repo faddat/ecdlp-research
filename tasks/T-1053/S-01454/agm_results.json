@@ -1,0 +1,154 @@
+{
+ "5": [
+  {
+   "t": 0,
+   "states": 1,
+   "max_pinned": 1,
+   "opt_num": 2,
+   "opt": "2/5",
+   "generic_bound": 2
+  },
+  {
+   "t": 1,
+   "states": 6,
+   "max_pinned": 3,
+   "opt_num": 4,
+   "opt": "4/5",
+   "generic_bound": 4
+  },
+  {
+   "t": 2,
+   "states": 42,
+   "max_pinned": 5,
+   "opt_num": 5,
+   "opt": "5/5",
+   "generic_bound": 5
+  }
+ ],
+ "7": [
+  {
+   "t": 0,
+   "states": 1,
+   "max_pinned": 1,
+   "opt_num": 2,
+   "opt": "2/7",
+   "generic_bound": 2
+  },
+  {
+   "t": 1,
+   "states": 6,
+   "max_pinned": 3,
+   "opt_num": 4,
+   "opt": "4/7",
+   "generic_bound": 4
+  },
+  {
+   "t": 2,
+   "states": 44,
+   "max_pinned": 5,
+   "opt_num": 6,
+   "opt": "6/7",
+   "generic_bound": 7
+  },
+  {
+   "t": 3,
+   "states": 355,
+   "max_pinned": 7,
+   "opt_num": 7,
+   "opt": "7/7",
+   "generic_bound": 7
+  }
+ ],
+ "11": [
+  {
+   "t": 0,
+   "states": 1,
+   "max_pinned": 1,
+   "opt_num": 2,
+   "opt": "2/11",
+   "generic_bound": 2
+  },
+  {
+   "t": 1,
+   "states": 6,
+   "max_pinned": 3,
+   "opt_num": 4,
+   "opt": "4/11",
+   "generic_bound": 4
+  },
+  {
+   "t": 2,
+   "states": 44,
+   "max_pinned": 5,
+   "opt_num": 6,
+   "opt": "6/11",
+   "generic_bound": 7
+  },
+  {
+   "t": 3,
+   "states": 367,
+   "max_pinned": 8,
+   "opt_num": 9,
+   "opt": "9/11",
+   "generic_bound": 11
+  },
+  {
+   "t": 4,
+   "states": 3745,
+   "max_pinned": 11,
+   "opt_num": 11,
+   "opt": "11/11",
+   "generic_bound": 11
+  }
+ ],
+ "13": [
+  {
+   "t": 0,
+   "states": 1,
+   "max_pinned": 1,
+   "opt_num": 2,
+   "opt": "2/13",
+   "generic_bound": 2
+  },
+  {
+   "t": 1,
+   "states": 6,
+   "max_pinned": 3,
+   "opt_num": 4,
+   "opt": "4/13",
+   "generic_bound": 4
+  },
+  {
+   "t": 2,
+   "states": 44,
+   "max_pinned": 5,
+   "opt_num": 6,
+   "opt": "6/13",
+   "generic_bound": 7
+  },
+  {
+   "t": 3,
+   "states": 369,
+   "max_pinned": 8,
+   "opt_num": 9,
+   "opt": "9/13",
+   "generic_bound": 11
+  },
+  {
+   "t": 4,
+   "states": 3812,
+   "max_pinned": 11,
+   "opt_num": 12,
+   "opt": "12/13",
+   "generic_bound": 13
+  },
+  {
+   "t": 5,
+   "states": 48191,
+   "max_pinned": 13,
+   "opt_num": 13,
+   "opt": "13/13",
+   "generic_bound": 13
+  }
+ ]
+}
