@@ -1,0 +1,1067 @@
+{
+  "all_qp_2d_verified": true,
+  "bits": [
+    10,
+    12,
+    14,
+    16,
+    18
+  ],
+  "branch": "R16.2",
+  "c18_collision_ratio": 1.003268,
+  "c18_mean_bit_density": 0.499924,
+  "curves": [
+    {
+      "P": [
+        1,
+        197
+      ],
+      "b": 10,
+      "beta": 652,
+      "bias_tests": {
+        "L_net_vs_n_mod2": {
+          "chi2": 2.9405,
+          "df": 1,
+          "mi_bits": 0.00198696
+        },
+        "L_net_vs_n_msb": {
+          "chi2": 0.015,
+          "df": 1,
+          "mi_bits": 1.013e-05
+        },
+        "L_net_vs_u_mod2": {
+          "chi2": 0.3751,
+          "df": 1,
+          "mi_bits": 0.00025334
+        },
+        "L_net_vs_v_mod2": {
+          "chi2": 1.5343,
+          "df": 1,
+          "mi_bits": 0.00103659
+        },
+        "Lu_xQ3_vs_n_mod2": {
+          "chi2": 0.0,
+          "df": 1,
+          "mi_bits": 0.0
+        },
+        "Lu_xQ3_vs_n_mod3": {
+          "chi2": 5.478,
+          "df": 2,
+          "mi_bits": 0.00371183
+        },
+        "Lu_xQ3_vs_n_msb": {
+          "chi2": 0.0,
+          "df": 1,
+          "mi_bits": 0.0
+        },
+        "fourier_1d_L_net": {
+          "N": 1024,
+          "max_amp": 77.7925,
+          "norm_sqrt_NlogN": 0.9234
+        },
+        "fourier_2d_L_net": {
+          "N_2d": 1024,
+          "grid_M": 32,
+          "max_amp": 90.0834,
+          "norm_sqrt_NlogN": 1.0693
+        }
+      },
+      "c": 3,
+      "glv_basis": {
+        "norm": 1069,
+        "v1": [
+          12,
+          37
+        ],
+        "v2": [
+          -37,
+          -25
+        ]
+      },
+      "k": 10,
+      "lam": 982,
+      "net_verification": {
+        "A1": 636,
+        "B1": 457,
+        "c1": 688,
+        "c1_sq_eq_A1a1_B1b1": true,
+        "fund_domain_size": 1069,
+        "g6_equivariance_checks": 1069,
+        "qp_2d_checks_each_dir": 441,
+        "x_formula_checks": 1068,
+        "zeros_in_fund_domain": 1
+      },
+      "p": 1021,
+      "part1_poly": {
+        "eisenstein_alphas_verified": 8,
+        "eisenstein_details": [
+          {
+            "alpha": [
+              2,
+              1
+            ],
+            "deg_phi": 3,
+            "deg_psi_sq": 2,
+            "nnz_phi": 2,
+            "nnz_psi_sq": 1,
+            "norm": 3
+          },
+          {
+            "alpha": [
+              1,
+              -1
+            ],
+            "deg_phi": 3,
+            "deg_psi_sq": 2,
+            "nnz_phi": 2,
+            "nnz_psi_sq": 1,
+            "norm": 3
+          },
+          {
+            "alpha": [
+              3,
+              1
+            ],
+            "deg_phi": 7,
+            "deg_psi_sq": 6,
+            "nnz_phi": 3,
+            "nnz_psi_sq": 3,
+            "norm": 7
+          },
+          {
+            "alpha": [
+              2,
+              -1
+            ],
+            "deg_phi": 7,
+            "deg_psi_sq": 6,
+            "nnz_phi": 3,
+            "nnz_psi_sq": 3,
+            "norm": 7
+          },
+          {
+            "alpha": [
+              3,
+              2
+            ],
+            "deg_phi": 7,
+            "deg_psi_sq": 6,
+            "nnz_phi": 3,
+            "nnz_psi_sq": 3,
+            "norm": 7
+          },
+          {
+            "alpha": [
+              4,
+              1
+            ],
+            "deg_phi": 13,
+            "deg_psi_sq": 12,
+            "nnz_phi": 5,
+            "nnz_psi_sq": 5,
+            "norm": 13
+          },
+          {
+            "alpha": [
+              3,
+              -2
+            ],
+            "deg_phi": 19,
+            "deg_psi_sq": 18,
+            "nnz_phi": 7,
+            "nnz_psi_sq": 7,
+            "norm": 19
+          },
+          {
+            "alpha": [
+              5,
+              2
+            ],
+            "deg_phi": 19,
+            "deg_psi_sq": 18,
+            "nnz_phi": 7,
+            "nnz_psi_sq": 7,
+            "norm": 19
+          }
+        ],
+        "f_mod3_sparse_all_1_to_12": true,
+        "f_n12_deg": 70,
+        "f_n12_nnz": 24,
+        "f_nonzero_slot_bit_density": 0.4741
+      },
+      "pseudo_mersenne_bit_weight": {
+        "mean_bit_density": 0.495318,
+        "pop_hi_vs_n_mod2": {
+          "chi2": 0.4804,
+          "df": 1,
+          "mi_bits": 0.00032447
+        },
+        "pop_hi_vs_n_msb": {
+          "chi2": 2.1001,
+          "df": 1,
+          "mi_bits": 0.001419
+        }
+      },
+      "r": 1069,
+      "value_collisions": {
+        "coll_ind_vs_n_mod2": {
+          "chi2": 0.3408,
+          "df": 1,
+          "mi_bits": 0.00023021
+        },
+        "collision_pairs": 610,
+        "collision_ratio": 1.092004,
+        "distinct_frac": 0.630392,
+        "expected_collision_pairs": 558.61,
+        "lambda": 1.047059,
+        "max_multiplicity": 6,
+        "poisson_expected_distinct_frac": 0.649032,
+        "poisson_gof_chi2_df4": 4.8289
+      }
+    },
+    {
+      "P": [
+        1,
+        64
+      ],
+      "b": 2,
+      "beta": 902,
+      "bias_tests": {
+        "L_net_vs_n_mod2": {
+          "chi2": 0.0,
+          "df": 1,
+          "mi_bits": 0.0
+        },
+        "L_net_vs_n_msb": {
+          "chi2": 0.0,
+          "df": 1,
+          "mi_bits": 0.0
+        },
+        "L_net_vs_u_mod2": {
+          "chi2": 0.0009,
+          "df": 1,
+          "mi_bits": 1.6e-07
+        },
+        "L_net_vs_v_mod2": {
+          "chi2": 0.0,
+          "df": 1,
+          "mi_bits": 0.0
+        },
+        "Lu_xQ3_vs_n_mod2": {
+          "chi2": 0.0,
+          "df": 1,
+          "mi_bits": 0.0
+        },
+        "Lu_xQ3_vs_n_mod3": {
+          "chi2": 0.0726,
+          "df": 2,
+          "mi_bits": 1.321e-05
+        },
+        "Lu_xQ3_vs_n_msb": {
+          "chi2": 0.0,
+          "df": 1,
+          "mi_bits": 0.0
+        },
+        "fourier_1d_L_net": {
+          "N": 2048,
+          "max_amp": 102.3959,
+          "norm_sqrt_NlogN": 0.8194
+        },
+        "fourier_2d_L_net": {
+          "N_2d": 1024,
+          "grid_M": 32,
+          "max_amp": 100.9241,
+          "norm_sqrt_NlogN": 1.1979
+        }
+      },
+      "c": 3,
+      "glv_basis": {
+        "norm": 3967,
+        "v1": [
+          67,
+          9
+        ],
+        "v2": [
+          -9,
+          58
+        ]
+      },
+      "k": 12,
+      "lam": 3078,
+      "net_verification": {
+        "A1": 1787,
+        "B1": 2744,
+        "c1": 3399,
+        "c1_sq_eq_A1a1_B1b1": true,
+        "fund_domain_size": 3967,
+        "g6_equivariance_checks": 3967,
+        "qp_2d_checks_each_dir": 441,
+        "x_formula_checks": 3966,
+        "zeros_in_fund_domain": 1
+      },
+      "p": 4093,
+      "part1_poly": {
+        "eisenstein_alphas_verified": 8,
+        "eisenstein_details": [
+          {
+            "alpha": [
+              2,
+              1
+            ],
+            "deg_phi": 3,
+            "deg_psi_sq": 2,
+            "nnz_phi": 2,
+            "nnz_psi_sq": 1,
+            "norm": 3
+          },
+          {
+            "alpha": [
+              1,
+              -1
+            ],
+            "deg_phi": 3,
+            "deg_psi_sq": 2,
+            "nnz_phi": 2,
+            "nnz_psi_sq": 1,
+            "norm": 3
+          },
+          {
+            "alpha": [
+              3,
+              1
+            ],
+            "deg_phi": 7,
+            "deg_psi_sq": 6,
+            "nnz_phi": 3,
+            "nnz_psi_sq": 3,
+            "norm": 7
+          },
+          {
+            "alpha": [
+              2,
+              -1
+            ],
+            "deg_phi": 7,
+            "deg_psi_sq": 6,
+            "nnz_phi": 3,
+            "nnz_psi_sq": 3,
+            "norm": 7
+          },
+          {
+            "alpha": [
+              3,
+              2
+            ],
+            "deg_phi": 7,
+            "deg_psi_sq": 6,
+            "nnz_phi": 3,
+            "nnz_psi_sq": 3,
+            "norm": 7
+          },
+          {
+            "alpha": [
+              4,
+              1
+            ],
+            "deg_phi": 13,
+            "deg_psi_sq": 12,
+            "nnz_phi": 5,
+            "nnz_psi_sq": 5,
+            "norm": 13
+          },
+          {
+            "alpha": [
+              3,
+              -2
+            ],
+            "deg_phi": 19,
+            "deg_psi_sq": 18,
+            "nnz_phi": 7,
+            "nnz_psi_sq": 7,
+            "norm": 19
+          },
+          {
+            "alpha": [
+              5,
+              2
+            ],
+            "deg_phi": 19,
+            "deg_psi_sq": 18,
+            "nnz_phi": 7,
+            "nnz_psi_sq": 7,
+            "norm": 19
+          }
+        ],
+        "f_mod3_sparse_all_1_to_12": true,
+        "f_n12_deg": 70,
+        "f_n12_nnz": 24,
+        "f_nonzero_slot_bit_density": 0.5015
+      },
+      "pseudo_mersenne_bit_weight": {
+        "mean_bit_density": 0.499202,
+        "pop_hi_vs_n_mod2": {
+          "chi2": 1.7849,
+          "df": 1,
+          "mi_bits": 0.00032467
+        },
+        "pop_hi_vs_n_msb": {
+          "chi2": 1.4536,
+          "df": 1,
+          "mi_bits": 0.00026441
+        }
+      },
+      "r": 3967,
+      "value_collisions": {
+        "coll_ind_vs_n_mod2": {
+          "chi2": 0.0689,
+          "df": 1,
+          "mi_bits": 1.254e-05
+        },
+        "collision_pairs": 2030,
+        "collision_ratio": 1.056491,
+        "distinct_frac": 0.612659,
+        "expected_collision_pairs": 1921.46,
+        "lambda": 0.969208,
+        "max_multiplicity": 6,
+        "poisson_expected_distinct_frac": 0.620617,
+        "poisson_gof_chi2_df4": 4.8346
+      }
+    },
+    {
+      "P": [
+        1,
+        256
+      ],
+      "b": 11,
+      "beta": 3393,
+      "bias_tests": {
+        "L_net_vs_n_mod2": {
+          "chi2": 0.0616,
+          "df": 1,
+          "mi_bits": 2.67e-06
+        },
+        "L_net_vs_n_msb": {
+          "chi2": 0.1164,
+          "df": 1,
+          "mi_bits": 5.05e-06
+        },
+        "L_net_vs_u_mod2": {
+          "chi2": 0.4247,
+          "df": 1,
+          "mi_bits": 1.842e-05
+        },
+        "L_net_vs_v_mod2": {
+          "chi2": 0.5541,
+          "df": 1,
+          "mi_bits": 2.403e-05
+        },
+        "Lu_xQ3_vs_n_mod2": {
+          "chi2": 0.0,
+          "df": 1,
+          "mi_bits": 0.0
+        },
+        "Lu_xQ3_vs_n_mod3": {
+          "chi2": 9.1611,
+          "df": 2,
+          "mi_bits": 0.00039743
+        },
+        "Lu_xQ3_vs_n_msb": {
+          "chi2": 0.0,
+          "df": 1,
+          "mi_bits": 0.0
+        },
+        "fourier_1d_L_net": {
+          "N": 16384,
+          "max_amp": 363.6026,
+          "norm_sqrt_NlogN": 0.9119
+        },
+        "fourier_2d_L_net": {
+          "N_2d": 4096,
+          "grid_M": 64,
+          "max_amp": 197.0779,
+          "norm_sqrt_NlogN": 1.0677
+        }
+      },
+      "c": 3,
+      "glv_basis": {
+        "norm": 16633,
+        "v1": [
+          29,
+          141
+        ],
+        "v2": [
+          -141,
+          -112
+        ]
+      },
+      "k": 14,
+      "lam": 12622,
+      "net_verification": {
+        "A1": 9435,
+        "B1": 9435,
+        "c1": 9435,
+        "c1_sq_eq_A1a1_B1b1": true,
+        "fund_domain_size": 16633,
+        "g6_equivariance_checks": 16633,
+        "qp_2d_checks_each_dir": 441,
+        "x_formula_checks": 16632,
+        "zeros_in_fund_domain": 1
+      },
+      "p": 16381,
+      "part1_poly": {
+        "eisenstein_alphas_verified": 8,
+        "eisenstein_details": [
+          {
+            "alpha": [
+              2,
+              1
+            ],
+            "deg_phi": 3,
+            "deg_psi_sq": 2,
+            "nnz_phi": 2,
+            "nnz_psi_sq": 1,
+            "norm": 3
+          },
+          {
+            "alpha": [
+              1,
+              -1
+            ],
+            "deg_phi": 3,
+            "deg_psi_sq": 2,
+            "nnz_phi": 2,
+            "nnz_psi_sq": 1,
+            "norm": 3
+          },
+          {
+            "alpha": [
+              3,
+              1
+            ],
+            "deg_phi": 7,
+            "deg_psi_sq": 6,
+            "nnz_phi": 3,
+            "nnz_psi_sq": 3,
+            "norm": 7
+          },
+          {
+            "alpha": [
+              2,
+              -1
+            ],
+            "deg_phi": 7,
+            "deg_psi_sq": 6,
+            "nnz_phi": 3,
+            "nnz_psi_sq": 3,
+            "norm": 7
+          },
+          {
+            "alpha": [
+              3,
+              2
+            ],
+            "deg_phi": 7,
+            "deg_psi_sq": 6,
+            "nnz_phi": 3,
+            "nnz_psi_sq": 3,
+            "norm": 7
+          },
+          {
+            "alpha": [
+              4,
+              1
+            ],
+            "deg_phi": 13,
+            "deg_psi_sq": 12,
+            "nnz_phi": 5,
+            "nnz_psi_sq": 5,
+            "norm": 13
+          },
+          {
+            "alpha": [
+              3,
+              -2
+            ],
+            "deg_phi": 19,
+            "deg_psi_sq": 18,
+            "nnz_phi": 7,
+            "nnz_psi_sq": 7,
+            "norm": 19
+          },
+          {
+            "alpha": [
+              5,
+              2
+            ],
+            "deg_phi": 19,
+            "deg_psi_sq": 18,
+            "nnz_phi": 7,
+            "nnz_psi_sq": 7,
+            "norm": 19
+          }
+        ],
+        "f_mod3_sparse_all_1_to_12": true,
+        "f_n12_deg": 70,
+        "f_n12_nnz": 24,
+        "f_nonzero_slot_bit_density": 0.4605
+      },
+      "pseudo_mersenne_bit_weight": {
+        "mean_bit_density": 0.504028,
+        "pop_hi_vs_n_mod2": {
+          "chi2": 0.5861,
+          "df": 1,
+          "mi_bits": 2.542e-05
+        },
+        "pop_hi_vs_n_msb": {
+          "chi2": 1.1762,
+          "df": 1,
+          "mi_bits": 5.101e-05
+        }
+      },
+      "r": 16633,
+      "value_collisions": {
+        "coll_ind_vs_n_mod2": {
+          "chi2": 0.0947,
+          "df": 1,
+          "mi_bits": 4.11e-06
+        },
+        "collision_pairs": 8635,
+        "collision_ratio": 1.022689,
+        "distinct_frac": 0.63254,
+        "expected_collision_pairs": 8443.43,
+        "lambda": 1.015385,
+        "max_multiplicity": 7,
+        "poisson_expected_distinct_frac": 0.637737,
+        "poisson_gof_chi2_df4": 4.6605
+      }
+    },
+    {
+      "P": [
+        1,
+        1086
+      ],
+      "b": 17,
+      "beta": 16673,
+      "bias_tests": {
+        "L_net_vs_n_mod2": {
+          "chi2": 2.803,
+          "df": 1,
+          "mi_bits": 3.094e-05
+        },
+        "L_net_vs_n_msb": {
+          "chi2": 0.8236,
+          "df": 1,
+          "mi_bits": 9.09e-06
+        },
+        "L_net_vs_u_mod2": {
+          "chi2": 0.2503,
+          "df": 1,
+          "mi_bits": 2.76e-06
+        },
+        "L_net_vs_v_mod2": {
+          "chi2": 1.896,
+          "df": 1,
+          "mi_bits": 2.093e-05
+        },
+        "Lu_xQ3_vs_n_mod2": {
+          "chi2": 0.0,
+          "df": 1,
+          "mi_bits": 0.0
+        },
+        "Lu_xQ3_vs_n_mod3": {
+          "chi2": 0.0397,
+          "df": 2,
+          "mi_bits": 4.4e-07
+        },
+        "Lu_xQ3_vs_n_msb": {
+          "chi2": 0.0,
+          "df": 1,
+          "mi_bits": 0.0
+        },
+        "fourier_1d_L_net": {
+          "N": 32768,
+          "max_amp": 540.5805,
+          "norm_sqrt_NlogN": 0.9261
+        },
+        "fourier_2d_L_net": {
+          "N_2d": 16384,
+          "grid_M": 128,
+          "max_amp": 440.0408,
+          "norm_sqrt_NlogN": 1.1036
+        }
+      },
+      "c": 15,
+      "glv_basis": {
+        "norm": 65353,
+        "v1": [
+          223,
+          279
+        ],
+        "v2": [
+          -279,
+          -56
+        ]
+      },
+      "k": 16,
+      "lam": 64181,
+      "net_verification": {
+        "A1": 52682,
+        "B1": 58839,
+        "c1": 22878,
+        "c1_sq_eq_A1a1_B1b1": true,
+        "fund_domain_size": 65353,
+        "g6_equivariance_checks": 65353,
+        "qp_2d_checks_each_dir": 441,
+        "x_formula_checks": 65352,
+        "zeros_in_fund_domain": 1
+      },
+      "p": 65521,
+      "part1_poly": {
+        "eisenstein_alphas_verified": 8,
+        "eisenstein_details": [
+          {
+            "alpha": [
+              2,
+              1
+            ],
+            "deg_phi": 3,
+            "deg_psi_sq": 2,
+            "nnz_phi": 2,
+            "nnz_psi_sq": 1,
+            "norm": 3
+          },
+          {
+            "alpha": [
+              1,
+              -1
+            ],
+            "deg_phi": 3,
+            "deg_psi_sq": 2,
+            "nnz_phi": 2,
+            "nnz_psi_sq": 1,
+            "norm": 3
+          },
+          {
+            "alpha": [
+              3,
+              1
+            ],
+            "deg_phi": 7,
+            "deg_psi_sq": 6,
+            "nnz_phi": 3,
+            "nnz_psi_sq": 3,
+            "norm": 7
+          },
+          {
+            "alpha": [
+              2,
+              -1
+            ],
+            "deg_phi": 7,
+            "deg_psi_sq": 6,
+            "nnz_phi": 3,
+            "nnz_psi_sq": 3,
+            "norm": 7
+          },
+          {
+            "alpha": [
+              3,
+              2
+            ],
+            "deg_phi": 7,
+            "deg_psi_sq": 6,
+            "nnz_phi": 3,
+            "nnz_psi_sq": 3,
+            "norm": 7
+          },
+          {
+            "alpha": [
+              4,
+              1
+            ],
+            "deg_phi": 13,
+            "deg_psi_sq": 12,
+            "nnz_phi": 5,
+            "nnz_psi_sq": 5,
+            "norm": 13
+          },
+          {
+            "alpha": [
+              3,
+              -2
+            ],
+            "deg_phi": 19,
+            "deg_psi_sq": 18,
+            "nnz_phi": 7,
+            "nnz_psi_sq": 7,
+            "norm": 19
+          },
+          {
+            "alpha": [
+              5,
+              2
+            ],
+            "deg_phi": 19,
+            "deg_psi_sq": 18,
+            "nnz_phi": 7,
+            "nnz_psi_sq": 7,
+            "norm": 19
+          }
+        ],
+        "f_mod3_sparse_all_1_to_12": true,
+        "f_n12_deg": 70,
+        "f_n12_nnz": 24,
+        "f_nonzero_slot_bit_density": 0.4671
+      },
+      "pseudo_mersenne_bit_weight": {
+        "mean_bit_density": 0.499828,
+        "pop_hi_vs_n_mod2": {
+          "chi2": 1.6699,
+          "df": 1,
+          "mi_bits": 1.843e-05
+        },
+        "pop_hi_vs_n_msb": {
+          "chi2": 2.297,
+          "df": 1,
+          "mi_bits": 2.535e-05
+        }
+      },
+      "r": 65353,
+      "value_collisions": {
+        "coll_ind_vs_n_mod2": {
+          "chi2": 2.791,
+          "df": 1,
+          "mi_bits": 3.081e-05
+        },
+        "collision_pairs": 32165,
+        "collision_ratio": 0.986907,
+        "distinct_frac": 0.632479,
+        "expected_collision_pairs": 32591.72,
+        "lambda": 0.997436,
+        "max_multiplicity": 9,
+        "poisson_expected_distinct_frac": 0.631176,
+        "poisson_gof_chi2_df4": 8.6829
+      }
+    },
+    {
+      "P": [
+        2,
+        24324
+      ],
+      "b": 2,
+      "beta": 73542,
+      "bias_tests": {
+        "L_net_vs_n_mod2": {
+          "chi2": 3.9707,
+          "df": 1,
+          "mi_bits": 1.089e-05
+        },
+        "L_net_vs_n_msb": {
+          "chi2": 0.5547,
+          "df": 1,
+          "mi_bits": 1.52e-06
+        },
+        "L_net_vs_u_mod2": {
+          "chi2": 0.0,
+          "df": 1,
+          "mi_bits": 0.0
+        },
+        "L_net_vs_v_mod2": {
+          "chi2": 0.6391,
+          "df": 1,
+          "mi_bits": 1.75e-06
+        },
+        "Lu_xQ3_vs_n_mod2": {
+          "chi2": 0.0,
+          "df": 1,
+          "mi_bits": 0.0
+        },
+        "Lu_xQ3_vs_n_mod3": {
+          "chi2": 6.1587,
+          "df": 2,
+          "mi_bits": 1.689e-05
+        },
+        "Lu_xQ3_vs_n_msb": {
+          "chi2": 0.0,
+          "df": 1,
+          "mi_bits": 0.0
+        },
+        "fourier_1d_L_net": {
+          "N": 262144,
+          "max_amp": 1754.2189,
+          "norm_sqrt_NlogN": 0.97
+        },
+        "fourier_2d_L_net": {
+          "N_2d": 16384,
+          "grid_M": 128,
+          "max_amp": 448.7043,
+          "norm_sqrt_NlogN": 1.1253
+        }
+      },
+      "c": 117,
+      "glv_basis": {
+        "norm": 263047,
+        "v1": [
+          539,
+          57
+        ],
+        "v2": [
+          -57,
+          482
+        ]
+      },
+      "k": 18,
+      "lam": 50754,
+      "net_verification": {
+        "A1": 53760,
+        "B1": 193300,
+        "c1": 53760,
+        "c1_sq_eq_A1a1_B1b1": true,
+        "fund_domain_size": 263047,
+        "g6_equivariance_checks": 263047,
+        "qp_2d_checks_each_dir": 441,
+        "x_formula_checks": 263046,
+        "zeros_in_fund_domain": 1
+      },
+      "p": 262027,
+      "part1_poly": {
+        "eisenstein_alphas_verified": 8,
+        "eisenstein_details": [
+          {
+            "alpha": [
+              2,
+              1
+            ],
+            "deg_phi": 3,
+            "deg_psi_sq": 2,
+            "nnz_phi": 2,
+            "nnz_psi_sq": 1,
+            "norm": 3
+          },
+          {
+            "alpha": [
+              1,
+              -1
+            ],
+            "deg_phi": 3,
+            "deg_psi_sq": 2,
+            "nnz_phi": 2,
+            "nnz_psi_sq": 1,
+            "norm": 3
+          },
+          {
+            "alpha": [
+              3,
+              1
+            ],
+            "deg_phi": 7,
+            "deg_psi_sq": 6,
+            "nnz_phi": 3,
+            "nnz_psi_sq": 3,
+            "norm": 7
+          },
+          {
+            "alpha": [
+              2,
+              -1
+            ],
+            "deg_phi": 7,
+            "deg_psi_sq": 6,
+            "nnz_phi": 3,
+            "nnz_psi_sq": 3,
+            "norm": 7
+          },
+          {
+            "alpha": [
+              3,
+              2
+            ],
+            "deg_phi": 7,
+            "deg_psi_sq": 6,
+            "nnz_phi": 3,
+            "nnz_psi_sq": 3,
+            "norm": 7
+          },
+          {
+            "alpha": [
+              4,
+              1
+            ],
+            "deg_phi": 13,
+            "deg_psi_sq": 12,
+            "nnz_phi": 5,
+            "nnz_psi_sq": 5,
+            "norm": 13
+          },
+          {
+            "alpha": [
+              3,
+              -2
+            ],
+            "deg_phi": 19,
+            "deg_psi_sq": 18,
+            "nnz_phi": 7,
+            "nnz_psi_sq": 7,
+            "norm": 19
+          },
+          {
+            "alpha": [
+              5,
+              2
+            ],
+            "deg_phi": 19,
+            "deg_psi_sq": 18,
+            "nnz_phi": 7,
+            "nnz_psi_sq": 7,
+            "norm": 19
+          }
+        ],
+        "f_mod3_sparse_all_1_to_12": true,
+        "f_n12_deg": 70,
+        "f_n12_nnz": 24,
+        "f_nonzero_slot_bit_density": 0.4683
+      },
+      "pseudo_mersenne_bit_weight": {
+        "mean_bit_density": 0.499924,
+        "pop_hi_vs_n_mod2": {
+          "chi2": 0.5687,
+          "df": 1,
+          "mi_bits": 1.56e-06
+        },
+        "pop_hi_vs_n_msb": {
+          "chi2": 0.1906,
+          "df": 1,
+          "mi_bits": 5.2e-07
+        }
+      },
+      "r": 263047,
+      "value_collisions": {
+        "coll_ind_vs_n_mod2": {
+          "chi2": 0.5849,
+          "df": 1,
+          "mi_bits": 1.6e-06
+        },
+        "collision_pairs": 132466,
+        "collision_ratio": 1.003268,
+        "distinct_frac": 0.633319,
+        "expected_collision_pairs": 132034.48,
+        "lambda": 1.003893,
+        "max_multiplicity": 8,
+        "poisson_expected_distinct_frac": 0.63355,
+        "poisson_gof_chi2_df4": 3.9557
+      }
+    }
+  ],
+  "curves_certified": 5,
+  "lean_file": "EisensteinNet2DTheory.lean",
+  "lean_sha256": "6148f5f2f667fd2fb0405423ba13e12fcd6eb34356aafffe273bdb0cc5af470d",
+  "max_fft1d_norm_sqrt_NlogN": 0.97,
+  "max_fft2d_norm_sqrt_NlogN": 1.1979,
+  "max_mi_Lnet_n_mod2_bits": 0.00198696,
+  "max_mi_Lu_n_mod2_bits": 0.0,
+  "max_mi_Lu_n_msb_bits": 0.0,
+  "task": "T-1164",
+  "total_eisenstein_alphas_verified": 40,
+  "total_g6_equivariance_checks": 350069,
+  "total_x_formula_checks": 350064
+}
