@@ -1,0 +1,288 @@
+{
+ "model": "memory-limited equality-oracle game; T queries, at most M labels retained; success count over r secrets",
+ "cells": [
+  {
+   "r": 5,
+   "T": 0,
+   "M": 1,
+   "v": 1,
+   "bound": 1,
+   "attains_bound": true,
+   "alt": 1
+  },
+  {
+   "r": 5,
+   "T": 0,
+   "M": 2,
+   "v": 1,
+   "bound": 1,
+   "attains_bound": true,
+   "alt": 1
+  },
+  {
+   "r": 5,
+   "T": 0,
+   "M": 3,
+   "v": 1,
+   "bound": 1,
+   "attains_bound": true,
+   "alt": 1
+  },
+  {
+   "r": 5,
+   "T": 1,
+   "M": 1,
+   "v": 1,
+   "bound": 1,
+   "attains_bound": true,
+   "alt": 1
+  },
+  {
+   "r": 5,
+   "T": 1,
+   "M": 2,
+   "v": 1,
+   "bound": 1,
+   "attains_bound": true,
+   "alt": 1
+  },
+  {
+   "r": 5,
+   "T": 1,
+   "M": 3,
+   "v": 1,
+   "bound": 1,
+   "attains_bound": true,
+   "alt": 1
+  },
+  {
+   "r": 5,
+   "T": 2,
+   "M": 1,
+   "v": 2,
+   "bound": 2,
+   "attains_bound": true,
+   "alt": 2
+  },
+  {
+   "r": 5,
+   "T": 2,
+   "M": 2,
+   "v": 2,
+   "bound": 2,
+   "attains_bound": true,
+   "alt": 2
+  },
+  {
+   "r": 5,
+   "T": 2,
+   "M": 3,
+   "v": 2,
+   "bound": 2,
+   "attains_bound": true,
+   "alt": 2
+  },
+  {
+   "r": 5,
+   "T": 3,
+   "M": 1,
+   "v": 3,
+   "bound": 3,
+   "attains_bound": true,
+   "alt": 3
+  },
+  {
+   "r": 5,
+   "T": 3,
+   "M": 2,
+   "v": 4,
+   "bound": 4,
+   "attains_bound": true,
+   "alt": 4
+  },
+  {
+   "r": 5,
+   "T": 3,
+   "M": 3,
+   "v": 4,
+   "bound": 4,
+   "attains_bound": true,
+   "alt": 4
+  },
+  {
+   "r": 7,
+   "T": 0,
+   "M": 1,
+   "v": 1,
+   "bound": 1,
+   "attains_bound": true,
+   "alt": 1
+  },
+  {
+   "r": 7,
+   "T": 0,
+   "M": 2,
+   "v": 1,
+   "bound": 1,
+   "attains_bound": true,
+   "alt": 1
+  },
+  {
+   "r": 7,
+   "T": 0,
+   "M": 3,
+   "v": 1,
+   "bound": 1,
+   "attains_bound": true,
+   "alt": 1
+  },
+  {
+   "r": 7,
+   "T": 1,
+   "M": 1,
+   "v": 1,
+   "bound": 1,
+   "attains_bound": true,
+   "alt": 1
+  },
+  {
+   "r": 7,
+   "T": 1,
+   "M": 2,
+   "v": 1,
+   "bound": 1,
+   "attains_bound": true,
+   "alt": 1
+  },
+  {
+   "r": 7,
+   "T": 1,
+   "M": 3,
+   "v": 1,
+   "bound": 1,
+   "attains_bound": true,
+   "alt": 1
+  },
+  {
+   "r": 7,
+   "T": 2,
+   "M": 1,
+   "v": 2,
+   "bound": 2,
+   "attains_bound": true,
+   "alt": 2
+  },
+  {
+   "r": 7,
+   "T": 2,
+   "M": 2,
+   "v": 2,
+   "bound": 2,
+   "attains_bound": true,
+   "alt": 2
+  },
+  {
+   "r": 7,
+   "T": 2,
+   "M": 3,
+   "v": 2,
+   "bound": 2,
+   "attains_bound": true,
+   "alt": 2
+  },
+  {
+   "r": 7,
+   "T": 3,
+   "M": 1,
+   "v": 3,
+   "bound": 3,
+   "attains_bound": true,
+   "alt": 3
+  },
+  {
+   "r": 7,
+   "T": 3,
+   "M": 2,
+   "v": 4,
+   "bound": 4,
+   "attains_bound": true,
+   "alt": 4
+  },
+  {
+   "r": 7,
+   "T": 3,
+   "M": 3,
+   "v": 4,
+   "bound": 4,
+   "attains_bound": true,
+   "alt": 4
+  }
+ ],
+ "supplementary_T4": [
+  {
+   "r": 5,
+   "T": 4,
+   "M": 1,
+   "v": 4,
+   "bound": 4,
+   "attains_bound": true
+  },
+  {
+   "r": 5,
+   "T": 4,
+   "M": 2,
+   "v": 5,
+   "bound": 5,
+   "attains_bound": true
+  },
+  {
+   "r": 5,
+   "T": 4,
+   "M": 3,
+   "v": 5,
+   "bound": 5,
+   "attains_bound": true
+  },
+  {
+   "r": 7,
+   "T": 4,
+   "M": 1,
+   "v": 4,
+   "bound": 4,
+   "attains_bound": true
+  },
+  {
+   "r": 7,
+   "T": 4,
+   "M": 2,
+   "v": 6,
+   "bound": 6,
+   "attains_bound": true
+  },
+  {
+   "r": 7,
+   "T": 4,
+   "M": 3,
+   "v": 7,
+   "bound": 7,
+   "attains_bound": true
+  }
+ ],
+ "bound_formula": "min(r, 1 + sum_{i=0}^{T-1} min(M,i))",
+ "unlimited_adaptive": {
+  "5": {
+   "0": 1,
+   "1": 1,
+   "2": 2,
+   "3": 4,
+   "4": 5
+  },
+  "7": {
+   "0": 1,
+   "1": 1,
+   "2": 2,
+   "3": 4,
+   "4": 7
+  }
+ }
+}
