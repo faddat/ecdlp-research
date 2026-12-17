@@ -1,0 +1,113 @@
+{
+  "d2": {
+    "p": 13,
+    "b": 6,
+    "r": 7,
+    "t": 7,
+    "d": 2,
+    "E_Fpd_card": 147,
+    "E_r_card": 49,
+    "L1_card": 7,
+    "L2_card": 7,
+    "P": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "Q": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        6
+      ]
+    ],
+    "beta": 3,
+    "lambda_L1": 2,
+    "lambda_L2": 4,
+    "endos_tested": 49,
+    "distortion_maps_in_Zomega": 0,
+    "weil_e_P_Q": [
+      4,
+      1
+    ],
+    "weil_order_exact": 7,
+    "weil_bilinearity_verified": true,
+    "weil_e_P_omegaP_is_1": true
+  },
+  "d7": {
+    "p": 199,
+    "b": 3,
+    "r": 211,
+    "t": -11,
+    "d": 7,
+    "irred_poly": "u^7 + u + 4",
+    "N7_div_by_r2": true,
+    "P_L1": [
+      1,
+      2
+    ],
+    "Q_L2_x": [
+      133,
+      105,
+      15,
+      184,
+      55,
+      33,
+      12
+    ],
+    "pi_Q_eq_t_minus_1_Q": true,
+    "exact_min_degree_d7": true,
+    "beta": 106,
+    "lambda_L1": 14,
+    "lambda_L2": 196,
+    "omega_Q_eq_lambda2_Q": true
+  },
+  "tiny": {
+    "p19_r13_points": 13,
+    "p19_r13_d_exact": 12,
+    "p7_r3_b": 4,
+    "p7_r3_repeated_root_d1": true,
+    "hasse_excludes_p_ge_13": true
+  },
+  "ladder": {
+    "curves": 16,
+    "d_min": 4194285,
+    "d_max": 2251799879567328,
+    "d_ge_1e6": true,
+    "all_d_lt_r": true,
+    "d_over_r_min": 0.166667,
+    "d_over_r_mean": 0.536458,
+    "d_over_r_max_exact_lt_1": true
+  },
+  "summary": {
+    "ok": true,
+    "d2_E_r_card": 49,
+    "d2_L1_card": 7,
+    "d2_L2_card": 7,
+    "d2_endos_tested": 49,
+    "d2_distortion_maps": 0,
+    "d2_weil_order": 7,
+    "d2_weil_bilinear": true,
+    "d2_weil_omega_trivial": true,
+    "d7_pi_Q_verified": true,
+    "d7_min_degree_exact": true,
+    "d7_omega_L2_verified": true,
+    "p19_r13_d_exact": 12,
+    "p7_r3_d1_boundary_verified": true,
+    "ladder_curves": 16,
+    "ladder_d_min": 4194285,
+    "ladder_d_max": 2251799879567328,
+    "ladder_d_ge_1e6": true,
+    "ladder_all_d_lt_r": true,
+    "seconds": 0.057,
+    "seconds_lt_60": true
+  }
+}
