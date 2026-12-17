@@ -1,0 +1,6 @@
+v=1 tests: ['1+B+A', 'B+A', 'B+A+BB+AA']
+v=1 tests: ['B+A+BB+AA', '1+B+A', 'B+A']
+other 12 tests: two orbits, multiplicities {'family_I': 4, 'family_II': 8} orbit support sizes 4 and 8
+representatives: 1+B+BB+AA , 1+A*B+AA
+family_I: B=t^2, A=t^2+t+1
+family_II: A=t, B=t+1/t
