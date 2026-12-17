@@ -1,0 +1,156 @@
+{
+  "additional_M2_witnesses": [
+    {
+      "M": 2,
+      "T": 3,
+      "comparison_only_M2_bound": 8,
+      "distinct_collision_roots_count": 8,
+      "exact_solved_every_sigma": 9,
+      "exceeds_M2_bound": true,
+      "forms": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          12,
+          11
+        ]
+      ],
+      "r": 13,
+      "shoup_bound": 11
+    },
+    {
+      "M": 2,
+      "T": 4,
+      "comparison_only_M2_bound": 10,
+      "distinct_collision_roots_count": 11,
+      "exact_solved_every_sigma": 12,
+      "exceeds_M2_bound": true,
+      "forms": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          13,
+          16
+        ]
+      ],
+      "r": 17,
+      "shoup_bound": 16
+    }
+  ],
+  "companion_o1_classical_floyd_r4001_M4_T240": {
+    "M": 4,
+    "T": 240,
+    "comparison_only_M4_bound_count": 959,
+    "comparison_only_M4_bound_prob": 0.2397,
+    "empirical_success_prob": 0.566,
+    "exceeds_M4_bound": true,
+    "n_trials": 500,
+    "r": 4001,
+    "shoup_bound_count": 29162,
+    "solved_within_T": 283
+  },
+  "exact_comparison_only_M2_opt_r11_T3": 6,
+  "lean_file": "LabelReadingGGM.lean",
+  "lean_sha256": "7ac762cf56772a0ac86986c2e4842ad0c57b37f337f1af92214a97a89877ceae",
+  "primary_witness_r11_M2_T3": {
+    "K_bijections": 39916800,
+    "M": 2,
+    "T": 3,
+    "comparison_only_M2_bound": 8,
+    "distinct_collision_roots": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      7,
+      9,
+      10
+    ],
+    "exact_average_over_all_bijections": 9.0,
+    "exact_solved_every_sigma": 9,
+    "exceeds_M2_bound": true,
+    "forms": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        10,
+        9
+      ]
+    ],
+    "generic_guess": 4,
+    "obeys_shoup_bound": true,
+    "pairwise_collision_roots": {
+      "(0,1)": 1,
+      "(0,2)": 0,
+      "(0,3)": 5,
+      "(0,4)": 10,
+      "(1,3)": 9,
+      "(1,4)": 7,
+      "(2,3)": 10,
+      "(2,4)": 3,
+      "(3,4)": 2
+    },
+    "r": 11,
+    "random_bijections_checked": 201,
+    "shoup_bound": 11,
+    "solved_set": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      9,
+      10
+    ]
+  },
+  "task": "T-1148"
+}
