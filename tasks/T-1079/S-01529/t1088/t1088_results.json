@@ -1,0 +1,174 @@
+{
+  "r": 5,
+  "guess": {
+    "M1": [
+      2,
+      4,
+      5,
+      5,
+      5
+    ],
+    "M2": [
+      5,
+      14,
+      25,
+      25,
+      25
+    ],
+    "M3": [
+      15,
+      51,
+      121,
+      125,
+      125
+    ]
+  },
+  "single": {
+    "M1": [
+      1,
+      3,
+      5,
+      5,
+      5
+    ],
+    "M2": [
+      1,
+      7,
+      25,
+      25,
+      25
+    ],
+    "M3": [
+      1,
+      15,
+      117,
+      125,
+      125
+    ]
+  },
+  "engine1_states_visited": {
+    "guess_M1": 9,
+    "guess_M2": 62,
+    "guess_M3": 569,
+    "single_M1": 9,
+    "single_M2": 62,
+    "single_M3": 569
+  },
+  "m1_multi_r_check": {
+    "r5": {
+      "computed": [
+        2,
+        4,
+        5,
+        5,
+        5
+      ],
+      "formula": [
+        2,
+        4,
+        5,
+        5,
+        5
+      ],
+      "exact_match": true
+    },
+    "r7": {
+      "computed": [
+        2,
+        4,
+        7,
+        7,
+        7
+      ],
+      "formula": [
+        2,
+        4,
+        7,
+        7,
+        7
+      ],
+      "exact_match": true
+    },
+    "r11": {
+      "computed": [
+        2,
+        4,
+        7,
+        11,
+        11
+      ],
+      "formula": [
+        2,
+        4,
+        7,
+        11,
+        11
+      ],
+      "exact_match": true
+    }
+  },
+  "brute_force_checks": {
+    "guess_M1_t0..3": [
+      2,
+      4,
+      5,
+      5
+    ],
+    "guess_M2_t0..2": [
+      5,
+      14,
+      25
+    ],
+    "guess_M3_t0..1": [
+      15,
+      51
+    ],
+    "single_M1_t0..3": [
+      1,
+      3,
+      5,
+      5
+    ],
+    "single_M2_t0..2": [
+      1,
+      7,
+      25
+    ],
+    "single_M3_t0..1": [
+      1,
+      15
+    ]
+  },
+  "no_nonsplit_pruning_checks": {
+    "guess_M2_t0..3": [
+      5,
+      14,
+      25,
+      25
+    ],
+    "guess_M3_t0..2": [
+      15,
+      51,
+      121
+    ],
+    "single_M2_t0..3": [
+      1,
+      7,
+      25,
+      25
+    ],
+    "single_M3_t0..2": [
+      1,
+      15,
+      117
+    ]
+  },
+  "strategy_replay_checks": 30,
+  "all_30_cells_two_routes_exact": true,
+  "m1_formula_verified_r5_r7_r11": true,
+  "all_brute_checks_matched": true,
+  "all_pruning_checks_matched": true,
+  "all_30_strategy_replays_matched": true,
+  "seconds": 7.48,
+  "under_60s": true
+}
