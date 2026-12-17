@@ -1,0 +1,1028 @@
+{
+ "partA": [
+  {
+   "M": 1,
+   "D": 2047,
+   "Wj": 2895,
+   "T_total": 4942,
+   "trials": 60,
+   "solved": 16,
+   "frac": 0.26666666666666666,
+   "verify_ok": true
+  },
+  {
+   "M": 1,
+   "D": 2047,
+   "Wj": 4095,
+   "T_total": 6142,
+   "trials": 60,
+   "solved": 31,
+   "frac": 0.5166666666666667,
+   "verify_ok": true
+  },
+  {
+   "M": 1,
+   "D": 2047,
+   "Wj": 5791,
+   "T_total": 7838,
+   "trials": 60,
+   "solved": 43,
+   "frac": 0.7166666666666667,
+   "verify_ok": true
+  },
+  {
+   "M": 1,
+   "D": 2047,
+   "Wj": 8190,
+   "T_total": 10237,
+   "trials": 60,
+   "solved": 59,
+   "frac": 0.9833333333333333,
+   "verify_ok": true
+  },
+  {
+   "M": 1,
+   "D": 2895,
+   "Wj": 2895,
+   "T_total": 5790,
+   "trials": 60,
+   "solved": 31,
+   "frac": 0.5166666666666667,
+   "verify_ok": true
+  },
+  {
+   "M": 1,
+   "D": 2895,
+   "Wj": 4095,
+   "T_total": 6990,
+   "trials": 60,
+   "solved": 41,
+   "frac": 0.6833333333333333,
+   "verify_ok": true
+  },
+  {
+   "M": 1,
+   "D": 2895,
+   "Wj": 5791,
+   "T_total": 8686,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 1,
+   "D": 2895,
+   "Wj": 8190,
+   "T_total": 11085,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 1,
+   "D": 4095,
+   "Wj": 2895,
+   "T_total": 6990,
+   "trials": 60,
+   "solved": 41,
+   "frac": 0.6833333333333333,
+   "verify_ok": true
+  },
+  {
+   "M": 1,
+   "D": 4095,
+   "Wj": 4095,
+   "T_total": 8190,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 1,
+   "D": 4095,
+   "Wj": 5791,
+   "T_total": 9886,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 1,
+   "D": 4095,
+   "Wj": 8190,
+   "T_total": 12285,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 1,
+   "D": 5791,
+   "Wj": 2895,
+   "T_total": 8686,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 1,
+   "D": 5791,
+   "Wj": 4095,
+   "T_total": 9886,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 1,
+   "D": 5791,
+   "Wj": 5791,
+   "T_total": 11582,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 1,
+   "D": 5791,
+   "Wj": 8190,
+   "T_total": 13981,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 1,
+   "D": 8190,
+   "Wj": 2895,
+   "T_total": 11085,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 1,
+   "D": 8190,
+   "Wj": 4095,
+   "T_total": 12285,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 1,
+   "D": 8190,
+   "Wj": 5791,
+   "T_total": 13981,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 1,
+   "D": 8190,
+   "Wj": 8190,
+   "T_total": 16380,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 4,
+   "D": 4095,
+   "Wj": 1447,
+   "T_total": 9883,
+   "trials": 60,
+   "solved": 25,
+   "frac": 0.4166666666666667,
+   "verify_ok": true
+  },
+  {
+   "M": 4,
+   "D": 4095,
+   "Wj": 2047,
+   "T_total": 12283,
+   "trials": 60,
+   "solved": 24,
+   "frac": 0.4,
+   "verify_ok": true
+  },
+  {
+   "M": 4,
+   "D": 4095,
+   "Wj": 2895,
+   "T_total": 15675,
+   "trials": 60,
+   "solved": 40,
+   "frac": 0.6666666666666666,
+   "verify_ok": true
+  },
+  {
+   "M": 4,
+   "D": 4095,
+   "Wj": 4095,
+   "T_total": 20475,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 4,
+   "D": 5791,
+   "Wj": 1447,
+   "T_total": 11579,
+   "trials": 60,
+   "solved": 36,
+   "frac": 0.6,
+   "verify_ok": true
+  },
+  {
+   "M": 4,
+   "D": 5791,
+   "Wj": 2047,
+   "T_total": 13979,
+   "trials": 60,
+   "solved": 45,
+   "frac": 0.75,
+   "verify_ok": true
+  },
+  {
+   "M": 4,
+   "D": 5791,
+   "Wj": 2895,
+   "T_total": 17371,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 4,
+   "D": 5791,
+   "Wj": 4095,
+   "T_total": 22171,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 4,
+   "D": 8190,
+   "Wj": 1447,
+   "T_total": 13978,
+   "trials": 60,
+   "solved": 45,
+   "frac": 0.75,
+   "verify_ok": true
+  },
+  {
+   "M": 4,
+   "D": 8190,
+   "Wj": 2047,
+   "T_total": 16378,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 4,
+   "D": 8190,
+   "Wj": 2895,
+   "T_total": 19770,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 4,
+   "D": 8190,
+   "Wj": 4095,
+   "T_total": 24570,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 4,
+   "D": 11582,
+   "Wj": 1447,
+   "T_total": 17370,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 4,
+   "D": 11582,
+   "Wj": 2047,
+   "T_total": 19770,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 4,
+   "D": 11582,
+   "Wj": 2895,
+   "T_total": 23162,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 4,
+   "D": 11582,
+   "Wj": 4095,
+   "T_total": 27962,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 4,
+   "D": 16380,
+   "Wj": 1447,
+   "T_total": 22168,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 4,
+   "D": 16380,
+   "Wj": 2047,
+   "T_total": 24568,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 4,
+   "D": 16380,
+   "Wj": 2895,
+   "T_total": 27960,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 4,
+   "D": 16380,
+   "Wj": 4095,
+   "T_total": 32760,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 16,
+   "D": 8190,
+   "Wj": 723,
+   "T_total": 19758,
+   "trials": 60,
+   "solved": 16,
+   "frac": 0.26666666666666666,
+   "verify_ok": true
+  },
+  {
+   "M": 16,
+   "D": 8190,
+   "Wj": 1023,
+   "T_total": 24558,
+   "trials": 60,
+   "solved": 32,
+   "frac": 0.5333333333333333,
+   "verify_ok": true
+  },
+  {
+   "M": 16,
+   "D": 8190,
+   "Wj": 1447,
+   "T_total": 31342,
+   "trials": 60,
+   "solved": 40,
+   "frac": 0.6666666666666666,
+   "verify_ok": true
+  },
+  {
+   "M": 16,
+   "D": 8190,
+   "Wj": 2047,
+   "T_total": 40942,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 16,
+   "D": 11582,
+   "Wj": 723,
+   "T_total": 23150,
+   "trials": 60,
+   "solved": 23,
+   "frac": 0.38333333333333336,
+   "verify_ok": true
+  },
+  {
+   "M": 16,
+   "D": 11582,
+   "Wj": 1023,
+   "T_total": 27950,
+   "trials": 60,
+   "solved": 44,
+   "frac": 0.7333333333333333,
+   "verify_ok": true
+  },
+  {
+   "M": 16,
+   "D": 11582,
+   "Wj": 1447,
+   "T_total": 34734,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 16,
+   "D": 11582,
+   "Wj": 2047,
+   "T_total": 44334,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 16,
+   "D": 16380,
+   "Wj": 723,
+   "T_total": 27948,
+   "trials": 60,
+   "solved": 44,
+   "frac": 0.7333333333333333,
+   "verify_ok": true
+  },
+  {
+   "M": 16,
+   "D": 16380,
+   "Wj": 1023,
+   "T_total": 32748,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 16,
+   "D": 16380,
+   "Wj": 1447,
+   "T_total": 39532,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 16,
+   "D": 16380,
+   "Wj": 2047,
+   "T_total": 49132,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 16,
+   "D": 23165,
+   "Wj": 723,
+   "T_total": 34733,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 16,
+   "D": 23165,
+   "Wj": 1023,
+   "T_total": 39533,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 16,
+   "D": 23165,
+   "Wj": 1447,
+   "T_total": 46317,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 16,
+   "D": 23165,
+   "Wj": 2047,
+   "T_total": 55917,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 16,
+   "D": 32761,
+   "Wj": 723,
+   "T_total": 44329,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 16,
+   "D": 32761,
+   "Wj": 1023,
+   "T_total": 49129,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 16,
+   "D": 32761,
+   "Wj": 1447,
+   "T_total": 55913,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 16,
+   "D": 32761,
+   "Wj": 2047,
+   "T_total": 65513,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 32,
+   "D": 11582,
+   "Wj": 511,
+   "T_total": 27934,
+   "trials": 60,
+   "solved": 18,
+   "frac": 0.3,
+   "verify_ok": true
+  },
+  {
+   "M": 32,
+   "D": 11582,
+   "Wj": 723,
+   "T_total": 34718,
+   "trials": 60,
+   "solved": 28,
+   "frac": 0.4666666666666667,
+   "verify_ok": true
+  },
+  {
+   "M": 32,
+   "D": 11582,
+   "Wj": 1023,
+   "T_total": 44318,
+   "trials": 60,
+   "solved": 41,
+   "frac": 0.6833333333333333,
+   "verify_ok": true
+  },
+  {
+   "M": 32,
+   "D": 11582,
+   "Wj": 1447,
+   "T_total": 57886,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 32,
+   "D": 16380,
+   "Wj": 511,
+   "T_total": 32732,
+   "trials": 60,
+   "solved": 35,
+   "frac": 0.5833333333333334,
+   "verify_ok": true
+  },
+  {
+   "M": 32,
+   "D": 16380,
+   "Wj": 723,
+   "T_total": 39516,
+   "trials": 60,
+   "solved": 45,
+   "frac": 0.75,
+   "verify_ok": true
+  },
+  {
+   "M": 32,
+   "D": 16380,
+   "Wj": 1023,
+   "T_total": 49116,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 32,
+   "D": 16380,
+   "Wj": 1447,
+   "T_total": 62684,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 32,
+   "D": 23165,
+   "Wj": 511,
+   "T_total": 39517,
+   "trials": 60,
+   "solved": 45,
+   "frac": 0.75,
+   "verify_ok": true
+  },
+  {
+   "M": 32,
+   "D": 23165,
+   "Wj": 723,
+   "T_total": 46301,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 32,
+   "D": 23165,
+   "Wj": 1023,
+   "T_total": 55901,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 32,
+   "D": 23165,
+   "Wj": 1447,
+   "T_total": 69469,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 32,
+   "D": 32761,
+   "Wj": 511,
+   "T_total": 49113,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 32,
+   "D": 32761,
+   "Wj": 723,
+   "T_total": 55897,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 32,
+   "D": 32761,
+   "Wj": 1023,
+   "T_total": 65497,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 32,
+   "D": 32761,
+   "Wj": 1447,
+   "T_total": 79065,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 32,
+   "D": 46331,
+   "Wj": 511,
+   "T_total": 62683,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 32,
+   "D": 46331,
+   "Wj": 723,
+   "T_total": 69467,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 32,
+   "D": 46331,
+   "Wj": 1023,
+   "T_total": 79067,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  },
+  {
+   "M": 32,
+   "D": 46331,
+   "Wj": 1447,
+   "T_total": 92635,
+   "trials": 60,
+   "solved": 60,
+   "frac": 1.0,
+   "verify_ok": true
+  }
+ ],
+ "partB": [
+  {
+   "a": 0.0001,
+   "M": 4,
+   "T": 100.0,
+   "even": 0.25,
+   "conc": 1.0,
+   "bound": 1.0
+  },
+  {
+   "a": 0.0001,
+   "M": 4,
+   "T": 400.0,
+   "even": 4.0,
+   "conc": 4.0,
+   "bound": 4.0
+  },
+  {
+   "a": 0.0001,
+   "M": 4,
+   "T": 1600.0,
+   "even": 4.0,
+   "conc": 4.0,
+   "bound": 16.0
+  },
+  {
+   "a": 0.0001,
+   "M": 16,
+   "T": 400.0,
+   "even": 1.0,
+   "conc": 4.0,
+   "bound": 4.0
+  },
+  {
+   "a": 0.0001,
+   "M": 16,
+   "T": 1600.0,
+   "even": 16.0,
+   "conc": 16.0,
+   "bound": 16.0
+  },
+  {
+   "a": 0.0001,
+   "M": 16,
+   "T": 6400.0,
+   "even": 16.0,
+   "conc": 16.0,
+   "bound": 64.0
+  },
+  {
+   "a": 0.0001,
+   "M": 64,
+   "T": 1600.0,
+   "even": 4.0,
+   "conc": 16.0,
+   "bound": 16.0
+  },
+  {
+   "a": 0.0001,
+   "M": 64,
+   "T": 6400.0,
+   "even": 64.0,
+   "conc": 64.0,
+   "bound": 64.0
+  },
+  {
+   "a": 0.0001,
+   "M": 64,
+   "T": 25600.0,
+   "even": 64.0,
+   "conc": 64.0,
+   "bound": 256.0
+  },
+  {
+   "a": 0.001,
+   "M": 4,
+   "T": 31.622776601683796,
+   "even": 0.25000000000000006,
+   "conc": 1.0,
+   "bound": 1.0
+  },
+  {
+   "a": 0.001,
+   "M": 4,
+   "T": 126.49110640673518,
+   "even": 4.0,
+   "conc": 4.0,
+   "bound": 4.0
+  },
+  {
+   "a": 0.001,
+   "M": 4,
+   "T": 505.96442562694074,
+   "even": 4.0,
+   "conc": 4.0,
+   "bound": 16.0
+  },
+  {
+   "a": 0.001,
+   "M": 16,
+   "T": 126.49110640673518,
+   "even": 1.0000000000000002,
+   "conc": 4.0,
+   "bound": 4.0
+  },
+  {
+   "a": 0.001,
+   "M": 16,
+   "T": 505.96442562694074,
+   "even": 16.0,
+   "conc": 16.0,
+   "bound": 16.0
+  },
+  {
+   "a": 0.001,
+   "M": 16,
+   "T": 2023.857702507763,
+   "even": 16.0,
+   "conc": 16.0,
+   "bound": 64.0
+  },
+  {
+   "a": 0.001,
+   "M": 64,
+   "T": 505.96442562694074,
+   "even": 4.000000000000001,
+   "conc": 16.0,
+   "bound": 16.0
+  },
+  {
+   "a": 0.001,
+   "M": 64,
+   "T": 2023.857702507763,
+   "even": 64.0,
+   "conc": 64.0,
+   "bound": 64.0
+  },
+  {
+   "a": 0.001,
+   "M": 64,
+   "T": 8095.430810031052,
+   "even": 64.0,
+   "conc": 64.0,
+   "bound": 256.0
+  },
+  {
+   "a": 0.01,
+   "M": 4,
+   "T": 10.0,
+   "even": 0.25,
+   "conc": 1.0,
+   "bound": 1.0
+  },
+  {
+   "a": 0.01,
+   "M": 4,
+   "T": 40.0,
+   "even": 4.0,
+   "conc": 4.0,
+   "bound": 4.0
+  },
+  {
+   "a": 0.01,
+   "M": 4,
+   "T": 160.0,
+   "even": 4.0,
+   "conc": 4.0,
+   "bound": 16.0
+  },
+  {
+   "a": 0.01,
+   "M": 16,
+   "T": 40.0,
+   "even": 1.0,
+   "conc": 4.0,
+   "bound": 4.0
+  },
+  {
+   "a": 0.01,
+   "M": 16,
+   "T": 160.0,
+   "even": 16.0,
+   "conc": 16.0,
+   "bound": 16.0
+  },
+  {
+   "a": 0.01,
+   "M": 16,
+   "T": 640.0,
+   "even": 16.0,
+   "conc": 16.0,
+   "bound": 64.0
+  },
+  {
+   "a": 0.01,
+   "M": 64,
+   "T": 160.0,
+   "even": 4.0,
+   "conc": 16.0,
+   "bound": 16.0
+  },
+  {
+   "a": 0.01,
+   "M": 64,
+   "T": 640.0,
+   "even": 64.0,
+   "conc": 64.0,
+   "bound": 64.0
+  },
+  {
+   "a": 0.01,
+   "M": 64,
+   "T": 2560.0,
+   "even": 64.0,
+   "conc": 64.0,
+   "bound": 256.0
+  }
+ ],
+ "best_by_M": {
+  "1": 5790,
+  "4": 11579,
+  "16": 24558,
+  "32": 32732
+ }
+}
