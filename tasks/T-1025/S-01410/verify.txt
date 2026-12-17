@@ -1,0 +1,2 @@
+ALL CERTIFICATES VERIFIED; second-order crosscheck optimum = 8/11
+ECDLP_RESULT_JSON: {"cells": 64, "certificates": 159, "checked_branches": 159, "crosscheck_cell": "r=11,T=3,S=1", "crosscheck_collision_masks": 232, "crosscheck_den": 11, "crosscheck_num": 8, "crosscheck_options": 561, "ok": true, "zero_advice_cells": 16}

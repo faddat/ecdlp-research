@@ -1,0 +1,183 @@
+{
+ "rows": [
+  {
+   "r": 5,
+   "T": 1,
+   "arrangements_C": 25,
+   "distinct_collision_masks": 1,
+   "mask_size_hist": {
+    "0": 1
+   },
+   "subsets_at_or_below_C_of_T_2": 1,
+   "covers_all_subsets_le_C": true
+  },
+  {
+   "r": 5,
+   "T": 2,
+   "arrangements_C": 300,
+   "distinct_collision_masks": 6,
+   "mask_size_hist": {
+    "0": 1,
+    "1": 5
+   },
+   "subsets_at_or_below_C_of_T_2": 6,
+   "covers_all_subsets_le_C": true
+  },
+  {
+   "r": 5,
+   "T": 3,
+   "arrangements_C": 2300,
+   "distinct_collision_masks": 26,
+   "mask_size_hist": {
+    "0": 1,
+    "1": 5,
+    "2": 10,
+    "3": 10
+   },
+   "subsets_at_or_below_C_of_T_2": 26,
+   "covers_all_subsets_le_C": true
+  },
+  {
+   "r": 5,
+   "T": 4,
+   "arrangements_C": 12650,
+   "distinct_collision_masks": 22,
+   "mask_size_hist": {
+    "0": 1,
+    "1": 5,
+    "3": 10,
+    "4": 5,
+    "5": 1
+   },
+   "subsets_at_or_below_C_of_T_2": 32,
+   "covers_all_subsets_le_C": false
+  },
+  {
+   "r": 7,
+   "T": 1,
+   "arrangements_C": 49,
+   "distinct_collision_masks": 1,
+   "mask_size_hist": {
+    "0": 1
+   },
+   "subsets_at_or_below_C_of_T_2": 1,
+   "covers_all_subsets_le_C": true
+  },
+  {
+   "r": 7,
+   "T": 2,
+   "arrangements_C": 1176,
+   "distinct_collision_masks": 8,
+   "mask_size_hist": {
+    "0": 1,
+    "1": 7
+   },
+   "subsets_at_or_below_C_of_T_2": 8,
+   "covers_all_subsets_le_C": true
+  },
+  {
+   "r": 7,
+   "T": 3,
+   "arrangements_C": 18424,
+   "distinct_collision_masks": 64,
+   "mask_size_hist": {
+    "0": 1,
+    "1": 7,
+    "2": 21,
+    "3": 35
+   },
+   "subsets_at_or_below_C_of_T_2": 64,
+   "covers_all_subsets_le_C": true
+  },
+  {
+   "r": 7,
+   "T": 4,
+   "arrangements_C": 211876,
+   "distinct_collision_masks": 106,
+   "mask_size_hist": {
+    "0": 1,
+    "1": 7,
+    "3": 35,
+    "4": 35,
+    "5": 21,
+    "6": 7
+   },
+   "subsets_at_or_below_C_of_T_2": 127,
+   "covers_all_subsets_le_C": false
+  },
+  {
+   "r": 11,
+   "T": 1,
+   "arrangements_C": 121,
+   "distinct_collision_masks": 1,
+   "mask_size_hist": {
+    "0": 1
+   },
+   "subsets_at_or_below_C_of_T_2": 1,
+   "covers_all_subsets_le_C": true
+  },
+  {
+   "r": 11,
+   "T": 2,
+   "arrangements_C": 7260,
+   "distinct_collision_masks": 12,
+   "mask_size_hist": {
+    "0": 1,
+    "1": 11
+   },
+   "subsets_at_or_below_C_of_T_2": 12,
+   "covers_all_subsets_le_C": true
+  },
+  {
+   "r": 11,
+   "T": 3,
+   "arrangements_C": 287980,
+   "distinct_collision_masks": 232,
+   "mask_size_hist": {
+    "0": 1,
+    "1": 11,
+    "2": 55,
+    "3": 165
+   },
+   "subsets_at_or_below_C_of_T_2": 232,
+   "covers_all_subsets_le_C": true
+  },
+  {
+   "r": 13,
+   "T": 1,
+   "arrangements_C": 169,
+   "distinct_collision_masks": 1,
+   "mask_size_hist": {
+    "0": 1
+   },
+   "subsets_at_or_below_C_of_T_2": 1,
+   "covers_all_subsets_le_C": true
+  },
+  {
+   "r": 13,
+   "T": 2,
+   "arrangements_C": 14196,
+   "distinct_collision_masks": 14,
+   "mask_size_hist": {
+    "0": 1,
+    "1": 13
+   },
+   "subsets_at_or_below_C_of_T_2": 14,
+   "covers_all_subsets_le_C": true
+  },
+  {
+   "r": 13,
+   "T": 3,
+   "arrangements_C": 790244,
+   "distinct_collision_masks": 378,
+   "mask_size_hist": {
+    "0": 1,
+    "1": 13,
+    "2": 78,
+    "3": 286
+   },
+   "subsets_at_or_below_C_of_T_2": 378,
+   "covers_all_subsets_le_C": true
+  }
+ ]
+}

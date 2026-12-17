@@ -1,0 +1,4790 @@
+{
+ "model": "nonadaptive affine-query advice-selector / union relaxation",
+ "note": "All numerical optima are exact; witnesses are explicit query plans and decoders in branches.",
+ "rows": [
+  {
+   "S": 0,
+   "T": 1,
+   "branch_count": 1,
+   "branches": [
+    {
+     "covers": [
+      0
+     ],
+     "guesses": {
+      "0": 0
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": null,
+   "denominator": 5,
+   "numerator": 1,
+   "r": 5,
+   "success": "1/5",
+   "union_bound_num": 1,
+   "zero_advice_num": 1
+  },
+  {
+   "S": 1,
+   "T": 1,
+   "branch_count": 2,
+   "branches": [
+    {
+     "covers": [
+      0
+     ],
+     "guesses": {
+      "0": 0
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      1
+     ],
+     "guesses": {
+      "0": 1
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "1/2",
+   "denominator": 5,
+   "numerator": 2,
+   "r": 5,
+   "success": "2/5",
+   "union_bound_num": 2,
+   "zero_advice_num": 1
+  },
+  {
+   "S": 2,
+   "T": 1,
+   "branch_count": 4,
+   "branches": [
+    {
+     "covers": [
+      0
+     ],
+     "guesses": {
+      "0": 0
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      1
+     ],
+     "guesses": {
+      "0": 1
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      2
+     ],
+     "guesses": {
+      "0": 2
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      3
+     ],
+     "guesses": {
+      "0": 3
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "2/4",
+   "denominator": 5,
+   "numerator": 4,
+   "r": 5,
+   "success": "4/5",
+   "union_bound_num": 4,
+   "zero_advice_num": 1
+  },
+  {
+   "S": 3,
+   "T": 1,
+   "branch_count": 5,
+   "branches": [
+    {
+     "covers": [
+      0
+     ],
+     "guesses": {
+      "0": 0
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      1
+     ],
+     "guesses": {
+      "0": 1
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      2
+     ],
+     "guesses": {
+      "0": 2
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      3
+     ],
+     "guesses": {
+      "0": 3
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      4
+     ],
+     "guesses": {
+      "0": 4
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "3/5",
+   "denominator": 5,
+   "numerator": 5,
+   "r": 5,
+   "success": "1",
+   "union_bound_num": 5,
+   "zero_advice_num": 1
+  },
+  {
+   "S": 0,
+   "T": 2,
+   "branch_count": 1,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1
+     ],
+     "guesses": {
+      "0,0": 0,
+      "0,1": 1
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": null,
+   "denominator": 5,
+   "numerator": 2,
+   "r": 5,
+   "success": "2/5",
+   "union_bound_num": 2,
+   "zero_advice_num": 2
+  },
+  {
+   "S": 1,
+   "T": 2,
+   "branch_count": 2,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1
+     ],
+     "guesses": {
+      "0,0": 0,
+      "0,1": 1
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      2,
+      3
+     ],
+     "guesses": {
+      "0,0": 2,
+      "0,1": 3
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       3
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "4/4",
+   "denominator": 5,
+   "numerator": 4,
+   "r": 5,
+   "success": "4/5",
+   "union_bound_num": 4,
+   "zero_advice_num": 2
+  },
+  {
+   "S": 2,
+   "T": 2,
+   "branch_count": 3,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1
+     ],
+     "guesses": {
+      "0,0": 0,
+      "0,1": 1
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      2,
+      3
+     ],
+     "guesses": {
+      "0,0": 2,
+      "0,1": 3
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "covers": [
+      4
+     ],
+     "guesses": {
+      "0,1": 4
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "8/5",
+   "denominator": 5,
+   "numerator": 5,
+   "r": 5,
+   "success": "1",
+   "union_bound_num": 5,
+   "zero_advice_num": 2
+  },
+  {
+   "S": 3,
+   "T": 2,
+   "branch_count": 3,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1
+     ],
+     "guesses": {
+      "0,0": 0,
+      "0,1": 1
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      2,
+      3
+     ],
+     "guesses": {
+      "0,0": 2,
+      "0,1": 3
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "covers": [
+      4
+     ],
+     "guesses": {
+      "0,1": 4
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "12/5",
+   "denominator": 5,
+   "numerator": 5,
+   "r": 5,
+   "success": "1",
+   "union_bound_num": 5,
+   "zero_advice_num": 2
+  },
+  {
+   "S": 0,
+   "T": 3,
+   "branch_count": 1,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "guesses": {
+      "0,0,1": 0,
+      "0,1,0": 1,
+      "0,1,1": 2,
+      "0,1,2": 3
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       3
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": null,
+   "denominator": 5,
+   "numerator": 4,
+   "r": 5,
+   "success": "4/5",
+   "union_bound_num": 4,
+   "zero_advice_num": 4
+  },
+  {
+   "S": 1,
+   "T": 3,
+   "branch_count": 2,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "guesses": {
+      "0,0,1": 0,
+      "0,1,0": 1,
+      "0,1,1": 2,
+      "0,1,2": 3
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       3
+      ]
+     ]
+    },
+    {
+     "covers": [
+      4
+     ],
+     "guesses": {
+      "0,1,2": 4
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "9/5",
+   "denominator": 5,
+   "numerator": 5,
+   "r": 5,
+   "success": "1",
+   "union_bound_num": 5,
+   "zero_advice_num": 4
+  },
+  {
+   "S": 2,
+   "T": 3,
+   "branch_count": 2,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "guesses": {
+      "0,0,1": 0,
+      "0,1,0": 1,
+      "0,1,1": 2,
+      "0,1,2": 3
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       3
+      ]
+     ]
+    },
+    {
+     "covers": [
+      4
+     ],
+     "guesses": {
+      "0,1,2": 4
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "18/5",
+   "denominator": 5,
+   "numerator": 5,
+   "r": 5,
+   "success": "1",
+   "union_bound_num": 5,
+   "zero_advice_num": 4
+  },
+  {
+   "S": 3,
+   "T": 3,
+   "branch_count": 2,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "guesses": {
+      "0,0,1": 0,
+      "0,1,0": 1,
+      "0,1,1": 2,
+      "0,1,2": 3
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       3
+      ]
+     ]
+    },
+    {
+     "covers": [
+      4
+     ],
+     "guesses": {
+      "0,1,2": 4
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "27/5",
+   "denominator": 5,
+   "numerator": 5,
+   "r": 5,
+   "success": "1",
+   "union_bound_num": 5,
+   "zero_advice_num": 4
+  },
+  {
+   "S": 0,
+   "T": 4,
+   "branch_count": 1,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "guesses": {
+      "0,1,0,2": 0,
+      "0,1,1,2": 1,
+      "0,1,2,0": 4,
+      "0,1,2,1": 2,
+      "0,1,2,2": 3
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       2
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": null,
+   "denominator": 5,
+   "numerator": 5,
+   "r": 5,
+   "success": "1",
+   "union_bound_num": 5,
+   "zero_advice_num": 5
+  },
+  {
+   "S": 1,
+   "T": 4,
+   "branch_count": 1,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "guesses": {
+      "0,1,0,2": 0,
+      "0,1,1,2": 1,
+      "0,1,2,0": 4,
+      "0,1,2,1": 2,
+      "0,1,2,2": 3
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       2
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "16/5",
+   "denominator": 5,
+   "numerator": 5,
+   "r": 5,
+   "success": "1",
+   "union_bound_num": 5,
+   "zero_advice_num": 5
+  },
+  {
+   "S": 2,
+   "T": 4,
+   "branch_count": 1,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "guesses": {
+      "0,1,0,2": 0,
+      "0,1,1,2": 1,
+      "0,1,2,0": 4,
+      "0,1,2,1": 2,
+      "0,1,2,2": 3
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       2
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "32/5",
+   "denominator": 5,
+   "numerator": 5,
+   "r": 5,
+   "success": "1",
+   "union_bound_num": 5,
+   "zero_advice_num": 5
+  },
+  {
+   "S": 3,
+   "T": 4,
+   "branch_count": 1,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "guesses": {
+      "0,1,0,2": 0,
+      "0,1,1,2": 1,
+      "0,1,2,0": 4,
+      "0,1,2,1": 2,
+      "0,1,2,2": 3
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       2
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "48/5",
+   "denominator": 5,
+   "numerator": 5,
+   "r": 5,
+   "success": "1",
+   "union_bound_num": 5,
+   "zero_advice_num": 5
+  },
+  {
+   "S": 0,
+   "T": 1,
+   "branch_count": 1,
+   "branches": [
+    {
+     "covers": [
+      0
+     ],
+     "guesses": {
+      "0": 0
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": null,
+   "denominator": 7,
+   "numerator": 1,
+   "r": 7,
+   "success": "1/7",
+   "union_bound_num": 1,
+   "zero_advice_num": 1
+  },
+  {
+   "S": 1,
+   "T": 1,
+   "branch_count": 2,
+   "branches": [
+    {
+     "covers": [
+      0
+     ],
+     "guesses": {
+      "0": 0
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      1
+     ],
+     "guesses": {
+      "0": 1
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "1/2",
+   "denominator": 7,
+   "numerator": 2,
+   "r": 7,
+   "success": "2/7",
+   "union_bound_num": 2,
+   "zero_advice_num": 1
+  },
+  {
+   "S": 2,
+   "T": 1,
+   "branch_count": 4,
+   "branches": [
+    {
+     "covers": [
+      0
+     ],
+     "guesses": {
+      "0": 0
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      1
+     ],
+     "guesses": {
+      "0": 1
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      2
+     ],
+     "guesses": {
+      "0": 2
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      3
+     ],
+     "guesses": {
+      "0": 3
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "2/4",
+   "denominator": 7,
+   "numerator": 4,
+   "r": 7,
+   "success": "4/7",
+   "union_bound_num": 4,
+   "zero_advice_num": 1
+  },
+  {
+   "S": 3,
+   "T": 1,
+   "branch_count": 7,
+   "branches": [
+    {
+     "covers": [
+      0
+     ],
+     "guesses": {
+      "0": 0
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      1
+     ],
+     "guesses": {
+      "0": 1
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      2
+     ],
+     "guesses": {
+      "0": 2
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      3
+     ],
+     "guesses": {
+      "0": 3
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      4
+     ],
+     "guesses": {
+      "0": 4
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      5
+     ],
+     "guesses": {
+      "0": 5
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      6
+     ],
+     "guesses": {
+      "0": 6
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "3/7",
+   "denominator": 7,
+   "numerator": 7,
+   "r": 7,
+   "success": "1",
+   "union_bound_num": 7,
+   "zero_advice_num": 1
+  },
+  {
+   "S": 0,
+   "T": 2,
+   "branch_count": 1,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1
+     ],
+     "guesses": {
+      "0,0": 0,
+      "0,1": 1
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": null,
+   "denominator": 7,
+   "numerator": 2,
+   "r": 7,
+   "success": "2/7",
+   "union_bound_num": 2,
+   "zero_advice_num": 2
+  },
+  {
+   "S": 1,
+   "T": 2,
+   "branch_count": 2,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1
+     ],
+     "guesses": {
+      "0,0": 0,
+      "0,1": 1
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      2,
+      3
+     ],
+     "guesses": {
+      "0,0": 2,
+      "0,1": 3
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       5
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "4/4",
+   "denominator": 7,
+   "numerator": 4,
+   "r": 7,
+   "success": "4/7",
+   "union_bound_num": 4,
+   "zero_advice_num": 2
+  },
+  {
+   "S": 2,
+   "T": 2,
+   "branch_count": 4,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1
+     ],
+     "guesses": {
+      "0,0": 0,
+      "0,1": 1
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      2,
+      3
+     ],
+     "guesses": {
+      "0,0": 2,
+      "0,1": 3
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       5
+      ]
+     ]
+    },
+    {
+     "covers": [
+      4,
+      5
+     ],
+     "guesses": {
+      "0,0": 4,
+      "0,1": 5
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "covers": [
+      6
+     ],
+     "guesses": {
+      "0,1": 6
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "8/7",
+   "denominator": 7,
+   "numerator": 7,
+   "r": 7,
+   "success": "1",
+   "union_bound_num": 7,
+   "zero_advice_num": 2
+  },
+  {
+   "S": 3,
+   "T": 2,
+   "branch_count": 4,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1
+     ],
+     "guesses": {
+      "0,0": 0,
+      "0,1": 1
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      2,
+      3
+     ],
+     "guesses": {
+      "0,0": 2,
+      "0,1": 3
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       5
+      ]
+     ]
+    },
+    {
+     "covers": [
+      4,
+      5
+     ],
+     "guesses": {
+      "0,0": 4,
+      "0,1": 5
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "covers": [
+      6
+     ],
+     "guesses": {
+      "0,1": 6
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "12/7",
+   "denominator": 7,
+   "numerator": 7,
+   "r": 7,
+   "success": "1",
+   "union_bound_num": 7,
+   "zero_advice_num": 2
+  },
+  {
+   "S": 0,
+   "T": 3,
+   "branch_count": 1,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "guesses": {
+      "0,0,1": 0,
+      "0,1,0": 1,
+      "0,1,1": 2,
+      "0,1,2": 3
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       5
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": null,
+   "denominator": 7,
+   "numerator": 4,
+   "r": 7,
+   "success": "4/7",
+   "union_bound_num": 4,
+   "zero_advice_num": 4
+  },
+  {
+   "S": 1,
+   "T": 3,
+   "branch_count": 2,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "guesses": {
+      "0,0,1": 0,
+      "0,1,0": 1,
+      "0,1,1": 2,
+      "0,1,2": 3
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       5
+      ]
+     ]
+    },
+    {
+     "covers": [
+      4,
+      5,
+      6
+     ],
+     "guesses": {
+      "0,0,1": 4,
+      "0,1,1": 5,
+      "0,1,2": 6
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "9/7",
+   "denominator": 7,
+   "numerator": 7,
+   "r": 7,
+   "success": "1",
+   "union_bound_num": 7,
+   "zero_advice_num": 4
+  },
+  {
+   "S": 2,
+   "T": 3,
+   "branch_count": 2,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "guesses": {
+      "0,0,1": 0,
+      "0,1,0": 1,
+      "0,1,1": 2,
+      "0,1,2": 3
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       5
+      ]
+     ]
+    },
+    {
+     "covers": [
+      4,
+      5,
+      6
+     ],
+     "guesses": {
+      "0,0,1": 4,
+      "0,1,1": 5,
+      "0,1,2": 6
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "18/7",
+   "denominator": 7,
+   "numerator": 7,
+   "r": 7,
+   "success": "1",
+   "union_bound_num": 7,
+   "zero_advice_num": 4
+  },
+  {
+   "S": 3,
+   "T": 3,
+   "branch_count": 2,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "guesses": {
+      "0,0,1": 0,
+      "0,1,0": 1,
+      "0,1,1": 2,
+      "0,1,2": 3
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       5
+      ]
+     ]
+    },
+    {
+     "covers": [
+      4,
+      5,
+      6
+     ],
+     "guesses": {
+      "0,0,1": 4,
+      "0,1,1": 5,
+      "0,1,2": 6
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "27/7",
+   "denominator": 7,
+   "numerator": 7,
+   "r": 7,
+   "success": "1",
+   "union_bound_num": 7,
+   "zero_advice_num": 4
+  },
+  {
+   "S": 0,
+   "T": 4,
+   "branch_count": 1,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guesses": {
+      "0,0,1,2": 0,
+      "0,1,0,2": 3,
+      "0,1,1,2": 6,
+      "0,1,2,0": 1,
+      "0,1,2,1": 5,
+      "0,1,2,2": 4,
+      "0,1,2,3": 2
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       4
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": null,
+   "denominator": 7,
+   "numerator": 7,
+   "r": 7,
+   "success": "1",
+   "union_bound_num": 7,
+   "zero_advice_num": 7
+  },
+  {
+   "S": 1,
+   "T": 4,
+   "branch_count": 1,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guesses": {
+      "0,0,1,2": 0,
+      "0,1,0,2": 3,
+      "0,1,1,2": 6,
+      "0,1,2,0": 1,
+      "0,1,2,1": 5,
+      "0,1,2,2": 4,
+      "0,1,2,3": 2
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       4
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "16/7",
+   "denominator": 7,
+   "numerator": 7,
+   "r": 7,
+   "success": "1",
+   "union_bound_num": 7,
+   "zero_advice_num": 7
+  },
+  {
+   "S": 2,
+   "T": 4,
+   "branch_count": 1,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guesses": {
+      "0,0,1,2": 0,
+      "0,1,0,2": 3,
+      "0,1,1,2": 6,
+      "0,1,2,0": 1,
+      "0,1,2,1": 5,
+      "0,1,2,2": 4,
+      "0,1,2,3": 2
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       4
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "32/7",
+   "denominator": 7,
+   "numerator": 7,
+   "r": 7,
+   "success": "1",
+   "union_bound_num": 7,
+   "zero_advice_num": 7
+  },
+  {
+   "S": 3,
+   "T": 4,
+   "branch_count": 1,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guesses": {
+      "0,0,1,2": 0,
+      "0,1,0,2": 3,
+      "0,1,1,2": 6,
+      "0,1,2,0": 1,
+      "0,1,2,1": 5,
+      "0,1,2,2": 4,
+      "0,1,2,3": 2
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       4
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "48/7",
+   "denominator": 7,
+   "numerator": 7,
+   "r": 7,
+   "success": "1",
+   "union_bound_num": 7,
+   "zero_advice_num": 7
+  },
+  {
+   "S": 0,
+   "T": 1,
+   "branch_count": 1,
+   "branches": [
+    {
+     "covers": [
+      0
+     ],
+     "guesses": {
+      "0": 0
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": null,
+   "denominator": 11,
+   "numerator": 1,
+   "r": 11,
+   "success": "1/11",
+   "union_bound_num": 1,
+   "zero_advice_num": 1
+  },
+  {
+   "S": 1,
+   "T": 1,
+   "branch_count": 2,
+   "branches": [
+    {
+     "covers": [
+      0
+     ],
+     "guesses": {
+      "0": 0
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      1
+     ],
+     "guesses": {
+      "0": 1
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "1/2",
+   "denominator": 11,
+   "numerator": 2,
+   "r": 11,
+   "success": "2/11",
+   "union_bound_num": 2,
+   "zero_advice_num": 1
+  },
+  {
+   "S": 2,
+   "T": 1,
+   "branch_count": 4,
+   "branches": [
+    {
+     "covers": [
+      0
+     ],
+     "guesses": {
+      "0": 0
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      1
+     ],
+     "guesses": {
+      "0": 1
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      2
+     ],
+     "guesses": {
+      "0": 2
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      3
+     ],
+     "guesses": {
+      "0": 3
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "2/4",
+   "denominator": 11,
+   "numerator": 4,
+   "r": 11,
+   "success": "4/11",
+   "union_bound_num": 4,
+   "zero_advice_num": 1
+  },
+  {
+   "S": 3,
+   "T": 1,
+   "branch_count": 8,
+   "branches": [
+    {
+     "covers": [
+      0
+     ],
+     "guesses": {
+      "0": 0
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      1
+     ],
+     "guesses": {
+      "0": 1
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      2
+     ],
+     "guesses": {
+      "0": 2
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      3
+     ],
+     "guesses": {
+      "0": 3
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      4
+     ],
+     "guesses": {
+      "0": 4
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      5
+     ],
+     "guesses": {
+      "0": 5
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      6
+     ],
+     "guesses": {
+      "0": 6
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      7
+     ],
+     "guesses": {
+      "0": 7
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "3/8",
+   "denominator": 11,
+   "numerator": 8,
+   "r": 11,
+   "success": "8/11",
+   "union_bound_num": 8,
+   "zero_advice_num": 1
+  },
+  {
+   "S": 0,
+   "T": 2,
+   "branch_count": 1,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1
+     ],
+     "guesses": {
+      "0,0": 0,
+      "0,1": 1
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": null,
+   "denominator": 11,
+   "numerator": 2,
+   "r": 11,
+   "success": "2/11",
+   "union_bound_num": 2,
+   "zero_advice_num": 2
+  },
+  {
+   "S": 1,
+   "T": 2,
+   "branch_count": 2,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1
+     ],
+     "guesses": {
+      "0,0": 0,
+      "0,1": 1
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      2,
+      3
+     ],
+     "guesses": {
+      "0,0": 2,
+      "0,1": 3
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       9
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "4/4",
+   "denominator": 11,
+   "numerator": 4,
+   "r": 11,
+   "success": "4/11",
+   "union_bound_num": 4,
+   "zero_advice_num": 2
+  },
+  {
+   "S": 2,
+   "T": 2,
+   "branch_count": 4,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1
+     ],
+     "guesses": {
+      "0,0": 0,
+      "0,1": 1
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      2,
+      3
+     ],
+     "guesses": {
+      "0,0": 2,
+      "0,1": 3
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       9
+      ]
+     ]
+    },
+    {
+     "covers": [
+      4,
+      5
+     ],
+     "guesses": {
+      "0,0": 4,
+      "0,1": 5
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       7
+      ]
+     ]
+    },
+    {
+     "covers": [
+      6,
+      7
+     ],
+     "guesses": {
+      "0,0": 6,
+      "0,1": 7
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       5
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "8/8",
+   "denominator": 11,
+   "numerator": 8,
+   "r": 11,
+   "success": "8/11",
+   "union_bound_num": 8,
+   "zero_advice_num": 2
+  },
+  {
+   "S": 3,
+   "T": 2,
+   "branch_count": 6,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1
+     ],
+     "guesses": {
+      "0,0": 0,
+      "0,1": 1
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      2,
+      3
+     ],
+     "guesses": {
+      "0,0": 2,
+      "0,1": 3
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       9
+      ]
+     ]
+    },
+    {
+     "covers": [
+      4,
+      5
+     ],
+     "guesses": {
+      "0,0": 4,
+      "0,1": 5
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       7
+      ]
+     ]
+    },
+    {
+     "covers": [
+      6,
+      7
+     ],
+     "guesses": {
+      "0,0": 6,
+      "0,1": 7
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       5
+      ]
+     ]
+    },
+    {
+     "covers": [
+      8,
+      9
+     ],
+     "guesses": {
+      "0,0": 8,
+      "0,1": 9
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "covers": [
+      10
+     ],
+     "guesses": {
+      "0,1": 10
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "12/11",
+   "denominator": 11,
+   "numerator": 11,
+   "r": 11,
+   "success": "1",
+   "union_bound_num": 11,
+   "zero_advice_num": 2
+  },
+  {
+   "S": 0,
+   "T": 3,
+   "branch_count": 1,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "guesses": {
+      "0,0,1": 0,
+      "0,1,0": 1,
+      "0,1,1": 2,
+      "0,1,2": 3
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       9
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": null,
+   "denominator": 11,
+   "numerator": 4,
+   "r": 11,
+   "success": "4/11",
+   "union_bound_num": 4,
+   "zero_advice_num": 4
+  },
+  {
+   "S": 1,
+   "T": 3,
+   "branch_count": 2,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "guesses": {
+      "0,0,1": 0,
+      "0,1,0": 1,
+      "0,1,1": 2,
+      "0,1,2": 3
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       9
+      ]
+     ]
+    },
+    {
+     "covers": [
+      4,
+      5,
+      6,
+      7
+     ],
+     "guesses": {
+      "0,0,1": 4,
+      "0,1,0": 5,
+      "0,1,1": 6,
+      "0,1,2": 7
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       7
+      ],
+      [
+       2,
+       1
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "9/8",
+   "denominator": 11,
+   "numerator": 8,
+   "r": 11,
+   "success": "8/11",
+   "union_bound_num": 8,
+   "zero_advice_num": 4
+  },
+  {
+   "S": 2,
+   "T": 3,
+   "branch_count": 3,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "guesses": {
+      "0,0,1": 0,
+      "0,1,0": 1,
+      "0,1,1": 2,
+      "0,1,2": 3
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       9
+      ]
+     ]
+    },
+    {
+     "covers": [
+      4,
+      5,
+      6,
+      7
+     ],
+     "guesses": {
+      "0,0,1": 4,
+      "0,1,0": 5,
+      "0,1,1": 6,
+      "0,1,2": 7
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       7
+      ],
+      [
+       2,
+       1
+      ]
+     ]
+    },
+    {
+     "covers": [
+      8,
+      9,
+      10
+     ],
+     "guesses": {
+      "0,0,1": 8,
+      "0,1,1": 9,
+      "0,1,2": 10
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "18/11",
+   "denominator": 11,
+   "numerator": 11,
+   "r": 11,
+   "success": "1",
+   "union_bound_num": 11,
+   "zero_advice_num": 4
+  },
+  {
+   "S": 3,
+   "T": 3,
+   "branch_count": 3,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "guesses": {
+      "0,0,1": 0,
+      "0,1,0": 1,
+      "0,1,1": 2,
+      "0,1,2": 3
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       9
+      ]
+     ]
+    },
+    {
+     "covers": [
+      4,
+      5,
+      6,
+      7
+     ],
+     "guesses": {
+      "0,0,1": 4,
+      "0,1,0": 5,
+      "0,1,1": 6,
+      "0,1,2": 7
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       7
+      ],
+      [
+       2,
+       1
+      ]
+     ]
+    },
+    {
+     "covers": [
+      8,
+      9,
+      10
+     ],
+     "guesses": {
+      "0,0,1": 8,
+      "0,1,1": 9,
+      "0,1,2": 10
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "27/11",
+   "denominator": 11,
+   "numerator": 11,
+   "r": 11,
+   "success": "1",
+   "union_bound_num": 11,
+   "zero_advice_num": 4
+  },
+  {
+   "S": 0,
+   "T": 4,
+   "branch_count": 1,
+   "branches": [
+    {
+     "covers": [
+      0,
+      2,
+      3,
+      5,
+      7,
+      9,
+      10
+     ],
+     "guesses": {
+      "0,0,1,2": 7,
+      "0,1,0,2": 0,
+      "0,1,1,2": 5,
+      "0,1,2,0": 9,
+      "0,1,2,1": 2,
+      "0,1,2,2": 10,
+      "0,1,2,3": 3
+     },
+     "queries": [
+      [
+       4,
+       7
+      ],
+      [
+       8,
+       1
+      ],
+      [
+       9,
+       7
+      ],
+      [
+       10,
+       8
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": null,
+   "denominator": 11,
+   "numerator": 7,
+   "r": 11,
+   "success": "7/11",
+   "union_bound_num": 7,
+   "zero_advice_num": 7
+  },
+  {
+   "S": 1,
+   "T": 4,
+   "branch_count": 2,
+   "branches": [
+    {
+     "covers": [
+      0,
+      2,
+      3,
+      5,
+      7,
+      9,
+      10
+     ],
+     "guesses": {
+      "0,0,1,2": 7,
+      "0,1,0,2": 0,
+      "0,1,1,2": 5,
+      "0,1,2,0": 9,
+      "0,1,2,1": 2,
+      "0,1,2,2": 10,
+      "0,1,2,3": 3
+     },
+     "queries": [
+      [
+       4,
+       7
+      ],
+      [
+       8,
+       1
+      ],
+      [
+       9,
+       7
+      ],
+      [
+       10,
+       8
+      ]
+     ]
+    },
+    {
+     "covers": [
+      0,
+      1,
+      4,
+      6,
+      8,
+      10
+     ],
+     "guesses": {
+      "0,1,0,2": 1,
+      "0,1,1,2": 6,
+      "0,1,2,0": 4,
+      "0,1,2,1": 10,
+      "0,1,2,2": 8,
+      "0,1,2,3": 0
+     },
+     "queries": [
+      [
+       2,
+       2
+      ],
+      [
+       2,
+       5
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       8,
+       0
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "16/11",
+   "denominator": 11,
+   "numerator": 11,
+   "r": 11,
+   "success": "1",
+   "union_bound_num": 11,
+   "zero_advice_num": 7
+  },
+  {
+   "S": 2,
+   "T": 4,
+   "branch_count": 2,
+   "branches": [
+    {
+     "covers": [
+      0,
+      2,
+      3,
+      5,
+      7,
+      9,
+      10
+     ],
+     "guesses": {
+      "0,0,1,2": 7,
+      "0,1,0,2": 0,
+      "0,1,1,2": 5,
+      "0,1,2,0": 9,
+      "0,1,2,1": 2,
+      "0,1,2,2": 10,
+      "0,1,2,3": 3
+     },
+     "queries": [
+      [
+       4,
+       7
+      ],
+      [
+       8,
+       1
+      ],
+      [
+       9,
+       7
+      ],
+      [
+       10,
+       8
+      ]
+     ]
+    },
+    {
+     "covers": [
+      0,
+      1,
+      4,
+      6,
+      8,
+      10
+     ],
+     "guesses": {
+      "0,1,0,2": 1,
+      "0,1,1,2": 6,
+      "0,1,2,0": 4,
+      "0,1,2,1": 10,
+      "0,1,2,2": 8,
+      "0,1,2,3": 0
+     },
+     "queries": [
+      [
+       2,
+       2
+      ],
+      [
+       2,
+       5
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       8,
+       0
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "32/11",
+   "denominator": 11,
+   "numerator": 11,
+   "r": 11,
+   "success": "1",
+   "union_bound_num": 11,
+   "zero_advice_num": 7
+  },
+  {
+   "S": 3,
+   "T": 4,
+   "branch_count": 2,
+   "branches": [
+    {
+     "covers": [
+      0,
+      2,
+      3,
+      5,
+      7,
+      9,
+      10
+     ],
+     "guesses": {
+      "0,0,1,2": 7,
+      "0,1,0,2": 0,
+      "0,1,1,2": 5,
+      "0,1,2,0": 9,
+      "0,1,2,1": 2,
+      "0,1,2,2": 10,
+      "0,1,2,3": 3
+     },
+     "queries": [
+      [
+       4,
+       7
+      ],
+      [
+       8,
+       1
+      ],
+      [
+       9,
+       7
+      ],
+      [
+       10,
+       8
+      ]
+     ]
+    },
+    {
+     "covers": [
+      0,
+      1,
+      4,
+      6,
+      8,
+      10
+     ],
+     "guesses": {
+      "0,1,0,2": 1,
+      "0,1,1,2": 6,
+      "0,1,2,0": 4,
+      "0,1,2,1": 10,
+      "0,1,2,2": 8,
+      "0,1,2,3": 0
+     },
+     "queries": [
+      [
+       2,
+       2
+      ],
+      [
+       2,
+       5
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       8,
+       0
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "48/11",
+   "denominator": 11,
+   "numerator": 11,
+   "r": 11,
+   "success": "1",
+   "union_bound_num": 11,
+   "zero_advice_num": 7
+  },
+  {
+   "S": 0,
+   "T": 1,
+   "branch_count": 1,
+   "branches": [
+    {
+     "covers": [
+      0
+     ],
+     "guesses": {
+      "0": 0
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": null,
+   "denominator": 13,
+   "numerator": 1,
+   "r": 13,
+   "success": "1/13",
+   "union_bound_num": 1,
+   "zero_advice_num": 1
+  },
+  {
+   "S": 1,
+   "T": 1,
+   "branch_count": 2,
+   "branches": [
+    {
+     "covers": [
+      0
+     ],
+     "guesses": {
+      "0": 0
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      1
+     ],
+     "guesses": {
+      "0": 1
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "1/2",
+   "denominator": 13,
+   "numerator": 2,
+   "r": 13,
+   "success": "2/13",
+   "union_bound_num": 2,
+   "zero_advice_num": 1
+  },
+  {
+   "S": 2,
+   "T": 1,
+   "branch_count": 4,
+   "branches": [
+    {
+     "covers": [
+      0
+     ],
+     "guesses": {
+      "0": 0
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      1
+     ],
+     "guesses": {
+      "0": 1
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      2
+     ],
+     "guesses": {
+      "0": 2
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      3
+     ],
+     "guesses": {
+      "0": 3
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "2/4",
+   "denominator": 13,
+   "numerator": 4,
+   "r": 13,
+   "success": "4/13",
+   "union_bound_num": 4,
+   "zero_advice_num": 1
+  },
+  {
+   "S": 3,
+   "T": 1,
+   "branch_count": 8,
+   "branches": [
+    {
+     "covers": [
+      0
+     ],
+     "guesses": {
+      "0": 0
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      1
+     ],
+     "guesses": {
+      "0": 1
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      2
+     ],
+     "guesses": {
+      "0": 2
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      3
+     ],
+     "guesses": {
+      "0": 3
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      4
+     ],
+     "guesses": {
+      "0": 4
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      5
+     ],
+     "guesses": {
+      "0": 5
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      6
+     ],
+     "guesses": {
+      "0": 6
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      7
+     ],
+     "guesses": {
+      "0": 7
+     },
+     "queries": [
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "3/8",
+   "denominator": 13,
+   "numerator": 8,
+   "r": 13,
+   "success": "8/13",
+   "union_bound_num": 8,
+   "zero_advice_num": 1
+  },
+  {
+   "S": 0,
+   "T": 2,
+   "branch_count": 1,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1
+     ],
+     "guesses": {
+      "0,0": 0,
+      "0,1": 1
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": null,
+   "denominator": 13,
+   "numerator": 2,
+   "r": 13,
+   "success": "2/13",
+   "union_bound_num": 2,
+   "zero_advice_num": 2
+  },
+  {
+   "S": 1,
+   "T": 2,
+   "branch_count": 2,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1
+     ],
+     "guesses": {
+      "0,0": 0,
+      "0,1": 1
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      2,
+      3
+     ],
+     "guesses": {
+      "0,0": 2,
+      "0,1": 3
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       11
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "4/4",
+   "denominator": 13,
+   "numerator": 4,
+   "r": 13,
+   "success": "4/13",
+   "union_bound_num": 4,
+   "zero_advice_num": 2
+  },
+  {
+   "S": 2,
+   "T": 2,
+   "branch_count": 4,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1
+     ],
+     "guesses": {
+      "0,0": 0,
+      "0,1": 1
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      2,
+      3
+     ],
+     "guesses": {
+      "0,0": 2,
+      "0,1": 3
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       11
+      ]
+     ]
+    },
+    {
+     "covers": [
+      4,
+      5
+     ],
+     "guesses": {
+      "0,0": 4,
+      "0,1": 5
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       9
+      ]
+     ]
+    },
+    {
+     "covers": [
+      6,
+      7
+     ],
+     "guesses": {
+      "0,0": 6,
+      "0,1": 7
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       7
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "8/8",
+   "denominator": 13,
+   "numerator": 8,
+   "r": 13,
+   "success": "8/13",
+   "union_bound_num": 8,
+   "zero_advice_num": 2
+  },
+  {
+   "S": 3,
+   "T": 2,
+   "branch_count": 7,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1
+     ],
+     "guesses": {
+      "0,0": 0,
+      "0,1": 1
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ]
+    },
+    {
+     "covers": [
+      2,
+      3
+     ],
+     "guesses": {
+      "0,0": 2,
+      "0,1": 3
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       11
+      ]
+     ]
+    },
+    {
+     "covers": [
+      4,
+      5
+     ],
+     "guesses": {
+      "0,0": 4,
+      "0,1": 5
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       9
+      ]
+     ]
+    },
+    {
+     "covers": [
+      6,
+      7
+     ],
+     "guesses": {
+      "0,0": 6,
+      "0,1": 7
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       7
+      ]
+     ]
+    },
+    {
+     "covers": [
+      8,
+      9
+     ],
+     "guesses": {
+      "0,0": 8,
+      "0,1": 9
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       5
+      ]
+     ]
+    },
+    {
+     "covers": [
+      10,
+      11
+     ],
+     "guesses": {
+      "0,0": 10,
+      "0,1": 11
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "covers": [
+      12
+     ],
+     "guesses": {
+      "0,1": 12
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "12/13",
+   "denominator": 13,
+   "numerator": 13,
+   "r": 13,
+   "success": "1",
+   "union_bound_num": 13,
+   "zero_advice_num": 2
+  },
+  {
+   "S": 0,
+   "T": 3,
+   "branch_count": 1,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "guesses": {
+      "0,0,1": 0,
+      "0,1,0": 1,
+      "0,1,1": 2,
+      "0,1,2": 3
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       11
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": null,
+   "denominator": 13,
+   "numerator": 4,
+   "r": 13,
+   "success": "4/13",
+   "union_bound_num": 4,
+   "zero_advice_num": 4
+  },
+  {
+   "S": 1,
+   "T": 3,
+   "branch_count": 2,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "guesses": {
+      "0,0,1": 0,
+      "0,1,0": 1,
+      "0,1,1": 2,
+      "0,1,2": 3
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       11
+      ]
+     ]
+    },
+    {
+     "covers": [
+      4,
+      5,
+      6,
+      7
+     ],
+     "guesses": {
+      "0,0,1": 4,
+      "0,1,0": 5,
+      "0,1,1": 6,
+      "0,1,2": 7
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       9
+      ],
+      [
+       2,
+       3
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "9/8",
+   "denominator": 13,
+   "numerator": 8,
+   "r": 13,
+   "success": "8/13",
+   "union_bound_num": 8,
+   "zero_advice_num": 4
+  },
+  {
+   "S": 2,
+   "T": 3,
+   "branch_count": 4,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "guesses": {
+      "0,0,1": 0,
+      "0,1,0": 1,
+      "0,1,1": 2,
+      "0,1,2": 3
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       11
+      ]
+     ]
+    },
+    {
+     "covers": [
+      4,
+      5,
+      6,
+      7
+     ],
+     "guesses": {
+      "0,0,1": 4,
+      "0,1,0": 5,
+      "0,1,1": 6,
+      "0,1,2": 7
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       9
+      ],
+      [
+       2,
+       3
+      ]
+     ]
+    },
+    {
+     "covers": [
+      8,
+      9,
+      10,
+      11
+     ],
+     "guesses": {
+      "0,0,1": 8,
+      "0,1,0": 9,
+      "0,1,1": 10,
+      "0,1,2": 11
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       2,
+       8
+      ]
+     ]
+    },
+    {
+     "covers": [
+      12
+     ],
+     "guesses": {
+      "0,1,2": 12
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "18/13",
+   "denominator": 13,
+   "numerator": 13,
+   "r": 13,
+   "success": "1",
+   "union_bound_num": 13,
+   "zero_advice_num": 4
+  },
+  {
+   "S": 3,
+   "T": 3,
+   "branch_count": 4,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "guesses": {
+      "0,0,1": 0,
+      "0,1,0": 1,
+      "0,1,1": 2,
+      "0,1,2": 3
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       11
+      ]
+     ]
+    },
+    {
+     "covers": [
+      4,
+      5,
+      6,
+      7
+     ],
+     "guesses": {
+      "0,0,1": 4,
+      "0,1,0": 5,
+      "0,1,1": 6,
+      "0,1,2": 7
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       9
+      ],
+      [
+       2,
+       3
+      ]
+     ]
+    },
+    {
+     "covers": [
+      8,
+      9,
+      10,
+      11
+     ],
+     "guesses": {
+      "0,0,1": 8,
+      "0,1,0": 9,
+      "0,1,1": 10,
+      "0,1,2": 11
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       2,
+       8
+      ]
+     ]
+    },
+    {
+     "covers": [
+      12
+     ],
+     "guesses": {
+      "0,1,2": 12
+     },
+     "queries": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "27/13",
+   "denominator": 13,
+   "numerator": 13,
+   "r": 13,
+   "success": "1",
+   "union_bound_num": 13,
+   "zero_advice_num": 4
+  },
+  {
+   "S": 0,
+   "T": 4,
+   "branch_count": 1,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      9,
+      11
+     ],
+     "guesses": {
+      "0,0,1,2": 11,
+      "0,1,0,2": 9,
+      "0,1,1,2": 0,
+      "0,1,2,0": 8,
+      "0,1,2,1": 2,
+      "0,1,2,2": 1,
+      "0,1,2,3": 4
+     },
+     "queries": [
+      [
+       1,
+       8
+      ],
+      [
+       2,
+       10
+      ],
+      [
+       8,
+       10
+      ],
+      [
+       9,
+       9
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": null,
+   "denominator": 13,
+   "numerator": 7,
+   "r": 13,
+   "success": "7/13",
+   "union_bound_num": 7,
+   "zero_advice_num": 7
+  },
+  {
+   "S": 1,
+   "T": 4,
+   "branch_count": 2,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      9,
+      11
+     ],
+     "guesses": {
+      "0,0,1,2": 11,
+      "0,1,0,2": 9,
+      "0,1,1,2": 0,
+      "0,1,2,0": 8,
+      "0,1,2,1": 2,
+      "0,1,2,2": 1,
+      "0,1,2,3": 4
+     },
+     "queries": [
+      [
+       1,
+       8
+      ],
+      [
+       2,
+       10
+      ],
+      [
+       8,
+       10
+      ],
+      [
+       9,
+       9
+      ]
+     ]
+    },
+    {
+     "covers": [
+      2,
+      3,
+      5,
+      6,
+      7,
+      10,
+      12
+     ],
+     "guesses": {
+      "0,0,1,2": 12,
+      "0,1,0,2": 2,
+      "0,1,1,2": 7,
+      "0,1,2,0": 5,
+      "0,1,2,1": 6,
+      "0,1,2,2": 3,
+      "0,1,2,3": 10
+     },
+     "queries": [
+      [
+       1,
+       9
+      ],
+      [
+       6,
+       1
+      ],
+      [
+       9,
+       6
+      ],
+      [
+       10,
+       3
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "16/13",
+   "denominator": 13,
+   "numerator": 13,
+   "r": 13,
+   "success": "1",
+   "union_bound_num": 13,
+   "zero_advice_num": 7
+  },
+  {
+   "S": 2,
+   "T": 4,
+   "branch_count": 2,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      9,
+      11
+     ],
+     "guesses": {
+      "0,0,1,2": 11,
+      "0,1,0,2": 9,
+      "0,1,1,2": 0,
+      "0,1,2,0": 8,
+      "0,1,2,1": 2,
+      "0,1,2,2": 1,
+      "0,1,2,3": 4
+     },
+     "queries": [
+      [
+       1,
+       8
+      ],
+      [
+       2,
+       10
+      ],
+      [
+       8,
+       10
+      ],
+      [
+       9,
+       9
+      ]
+     ]
+    },
+    {
+     "covers": [
+      2,
+      3,
+      5,
+      6,
+      7,
+      10,
+      12
+     ],
+     "guesses": {
+      "0,0,1,2": 12,
+      "0,1,0,2": 2,
+      "0,1,1,2": 7,
+      "0,1,2,0": 5,
+      "0,1,2,1": 6,
+      "0,1,2,2": 3,
+      "0,1,2,3": 10
+     },
+     "queries": [
+      [
+       1,
+       9
+      ],
+      [
+       6,
+       1
+      ],
+      [
+       9,
+       6
+      ],
+      [
+       10,
+       3
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "32/13",
+   "denominator": 13,
+   "numerator": 13,
+   "r": 13,
+   "success": "1",
+   "union_bound_num": 13,
+   "zero_advice_num": 7
+  },
+  {
+   "S": 3,
+   "T": 4,
+   "branch_count": 2,
+   "branches": [
+    {
+     "covers": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      9,
+      11
+     ],
+     "guesses": {
+      "0,0,1,2": 11,
+      "0,1,0,2": 9,
+      "0,1,1,2": 0,
+      "0,1,2,0": 8,
+      "0,1,2,1": 2,
+      "0,1,2,2": 1,
+      "0,1,2,3": 4
+     },
+     "queries": [
+      [
+       1,
+       8
+      ],
+      [
+       2,
+       10
+      ],
+      [
+       8,
+       10
+      ],
+      [
+       9,
+       9
+      ]
+     ]
+    },
+    {
+     "covers": [
+      2,
+      3,
+      5,
+      6,
+      7,
+      10,
+      12
+     ],
+     "guesses": {
+      "0,0,1,2": 12,
+      "0,1,0,2": 2,
+      "0,1,1,2": 7,
+      "0,1,2,0": 5,
+      "0,1,2,1": 6,
+      "0,1,2,2": 3,
+      "0,1,2,3": 10
+     },
+     "queries": [
+      [
+       1,
+       9
+      ],
+      [
+       6,
+       1
+      ],
+      [
+       9,
+       6
+      ],
+      [
+       10,
+       3
+      ]
+     ]
+    }
+   ],
+   "cgk_scaled_ratio": "48/13",
+   "denominator": 13,
+   "numerator": 13,
+   "r": 13,
+   "success": "1",
+   "union_bound_num": 13,
+   "zero_advice_num": 7
+  }
+ ],
+ "summary": [
+  [
+   5,
+   1,
+   0,
+   1,
+   5
+  ],
+  [
+   5,
+   1,
+   1,
+   2,
+   5
+  ],
+  [
+   5,
+   1,
+   2,
+   4,
+   5
+  ],
+  [
+   5,
+   1,
+   3,
+   5,
+   5
+  ],
+  [
+   5,
+   2,
+   0,
+   2,
+   5
+  ],
+  [
+   5,
+   2,
+   1,
+   4,
+   5
+  ],
+  [
+   5,
+   2,
+   2,
+   5,
+   5
+  ],
+  [
+   5,
+   2,
+   3,
+   5,
+   5
+  ],
+  [
+   5,
+   3,
+   0,
+   4,
+   5
+  ],
+  [
+   5,
+   3,
+   1,
+   5,
+   5
+  ],
+  [
+   5,
+   3,
+   2,
+   5,
+   5
+  ],
+  [
+   5,
+   3,
+   3,
+   5,
+   5
+  ],
+  [
+   5,
+   4,
+   0,
+   5,
+   5
+  ],
+  [
+   5,
+   4,
+   1,
+   5,
+   5
+  ],
+  [
+   5,
+   4,
+   2,
+   5,
+   5
+  ],
+  [
+   5,
+   4,
+   3,
+   5,
+   5
+  ],
+  [
+   7,
+   1,
+   0,
+   1,
+   7
+  ],
+  [
+   7,
+   1,
+   1,
+   2,
+   7
+  ],
+  [
+   7,
+   1,
+   2,
+   4,
+   7
+  ],
+  [
+   7,
+   1,
+   3,
+   7,
+   7
+  ],
+  [
+   7,
+   2,
+   0,
+   2,
+   7
+  ],
+  [
+   7,
+   2,
+   1,
+   4,
+   7
+  ],
+  [
+   7,
+   2,
+   2,
+   7,
+   7
+  ],
+  [
+   7,
+   2,
+   3,
+   7,
+   7
+  ],
+  [
+   7,
+   3,
+   0,
+   4,
+   7
+  ],
+  [
+   7,
+   3,
+   1,
+   7,
+   7
+  ],
+  [
+   7,
+   3,
+   2,
+   7,
+   7
+  ],
+  [
+   7,
+   3,
+   3,
+   7,
+   7
+  ],
+  [
+   7,
+   4,
+   0,
+   7,
+   7
+  ],
+  [
+   7,
+   4,
+   1,
+   7,
+   7
+  ],
+  [
+   7,
+   4,
+   2,
+   7,
+   7
+  ],
+  [
+   7,
+   4,
+   3,
+   7,
+   7
+  ],
+  [
+   11,
+   1,
+   0,
+   1,
+   11
+  ],
+  [
+   11,
+   1,
+   1,
+   2,
+   11
+  ],
+  [
+   11,
+   1,
+   2,
+   4,
+   11
+  ],
+  [
+   11,
+   1,
+   3,
+   8,
+   11
+  ],
+  [
+   11,
+   2,
+   0,
+   2,
+   11
+  ],
+  [
+   11,
+   2,
+   1,
+   4,
+   11
+  ],
+  [
+   11,
+   2,
+   2,
+   8,
+   11
+  ],
+  [
+   11,
+   2,
+   3,
+   11,
+   11
+  ],
+  [
+   11,
+   3,
+   0,
+   4,
+   11
+  ],
+  [
+   11,
+   3,
+   1,
+   8,
+   11
+  ],
+  [
+   11,
+   3,
+   2,
+   11,
+   11
+  ],
+  [
+   11,
+   3,
+   3,
+   11,
+   11
+  ],
+  [
+   11,
+   4,
+   0,
+   7,
+   11
+  ],
+  [
+   11,
+   4,
+   1,
+   11,
+   11
+  ],
+  [
+   11,
+   4,
+   2,
+   11,
+   11
+  ],
+  [
+   11,
+   4,
+   3,
+   11,
+   11
+  ],
+  [
+   13,
+   1,
+   0,
+   1,
+   13
+  ],
+  [
+   13,
+   1,
+   1,
+   2,
+   13
+  ],
+  [
+   13,
+   1,
+   2,
+   4,
+   13
+  ],
+  [
+   13,
+   1,
+   3,
+   8,
+   13
+  ],
+  [
+   13,
+   2,
+   0,
+   2,
+   13
+  ],
+  [
+   13,
+   2,
+   1,
+   4,
+   13
+  ],
+  [
+   13,
+   2,
+   2,
+   8,
+   13
+  ],
+  [
+   13,
+   2,
+   3,
+   13,
+   13
+  ],
+  [
+   13,
+   3,
+   0,
+   4,
+   13
+  ],
+  [
+   13,
+   3,
+   1,
+   8,
+   13
+  ],
+  [
+   13,
+   3,
+   2,
+   13,
+   13
+  ],
+  [
+   13,
+   3,
+   3,
+   13,
+   13
+  ],
+  [
+   13,
+   4,
+   0,
+   7,
+   13
+  ],
+  [
+   13,
+   4,
+   1,
+   13,
+   13
+  ],
+  [
+   13,
+   4,
+   2,
+   13,
+   13
+  ],
+  [
+   13,
+   4,
+   3,
+   13,
+   13
+  ]
+ ]
+}

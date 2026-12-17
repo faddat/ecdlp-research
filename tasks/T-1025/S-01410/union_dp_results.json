@@ -1,0 +1,292 @@
+{
+ "rows": [
+  {
+   "r": 5,
+   "T": 1,
+   "S": 0,
+   "dp_max": 1,
+   "formula": 1,
+   "num_options": 5,
+   "reachable_union_masks": 5
+  },
+  {
+   "r": 5,
+   "T": 1,
+   "S": 1,
+   "dp_max": 2,
+   "formula": 2,
+   "num_options": 5,
+   "reachable_union_masks": 15
+  },
+  {
+   "r": 5,
+   "T": 1,
+   "S": 2,
+   "dp_max": 4,
+   "formula": 4,
+   "num_options": 5,
+   "reachable_union_masks": 30
+  },
+  {
+   "r": 5,
+   "T": 1,
+   "S": 3,
+   "dp_max": 5,
+   "formula": 5,
+   "num_options": 5,
+   "reachable_union_masks": 31
+  },
+  {
+   "r": 5,
+   "T": 2,
+   "S": 0,
+   "dp_max": 2,
+   "formula": 2,
+   "num_options": 15,
+   "reachable_union_masks": 15
+  },
+  {
+   "r": 5,
+   "T": 2,
+   "S": 1,
+   "dp_max": 4,
+   "formula": 4,
+   "num_options": 15,
+   "reachable_union_masks": 30
+  },
+  {
+   "r": 5,
+   "T": 2,
+   "S": 2,
+   "dp_max": 5,
+   "formula": 5,
+   "num_options": 15,
+   "reachable_union_masks": 31
+  },
+  {
+   "r": 5,
+   "T": 2,
+   "S": 3,
+   "dp_max": 5,
+   "formula": 5,
+   "num_options": 15,
+   "reachable_union_masks": 31
+  },
+  {
+   "r": 5,
+   "T": 3,
+   "S": 0,
+   "dp_max": 4,
+   "formula": 4,
+   "num_options": 30,
+   "reachable_union_masks": 30
+  },
+  {
+   "r": 5,
+   "T": 3,
+   "S": 1,
+   "dp_max": 5,
+   "formula": 5,
+   "num_options": 30,
+   "reachable_union_masks": 31
+  },
+  {
+   "r": 5,
+   "T": 3,
+   "S": 2,
+   "dp_max": 5,
+   "formula": 5,
+   "num_options": 30,
+   "reachable_union_masks": 31
+  },
+  {
+   "r": 5,
+   "T": 3,
+   "S": 3,
+   "dp_max": 5,
+   "formula": 5,
+   "num_options": 30,
+   "reachable_union_masks": 31
+  },
+  {
+   "r": 5,
+   "T": 4,
+   "S": 0,
+   "dp_max": 5,
+   "formula": 5,
+   "num_options": 21,
+   "reachable_union_masks": 21
+  },
+  {
+   "r": 5,
+   "T": 4,
+   "S": 1,
+   "dp_max": 5,
+   "formula": 5,
+   "num_options": 21,
+   "reachable_union_masks": 21
+  },
+  {
+   "r": 5,
+   "T": 4,
+   "S": 2,
+   "dp_max": 5,
+   "formula": 5,
+   "num_options": 21,
+   "reachable_union_masks": 21
+  },
+  {
+   "r": 5,
+   "T": 4,
+   "S": 3,
+   "dp_max": 5,
+   "formula": 5,
+   "num_options": 21,
+   "reachable_union_masks": 21
+  },
+  {
+   "r": 7,
+   "T": 1,
+   "S": 0,
+   "dp_max": 1,
+   "formula": 1,
+   "num_options": 7,
+   "reachable_union_masks": 7
+  },
+  {
+   "r": 7,
+   "T": 1,
+   "S": 1,
+   "dp_max": 2,
+   "formula": 2,
+   "num_options": 7,
+   "reachable_union_masks": 28
+  },
+  {
+   "r": 7,
+   "T": 1,
+   "S": 2,
+   "dp_max": 4,
+   "formula": 4,
+   "num_options": 7,
+   "reachable_union_masks": 98
+  },
+  {
+   "r": 7,
+   "T": 1,
+   "S": 3,
+   "dp_max": 7,
+   "formula": 7,
+   "num_options": 7,
+   "reachable_union_masks": 127
+  },
+  {
+   "r": 7,
+   "T": 2,
+   "S": 0,
+   "dp_max": 2,
+   "formula": 2,
+   "num_options": 28,
+   "reachable_union_masks": 28
+  },
+  {
+   "r": 7,
+   "T": 2,
+   "S": 1,
+   "dp_max": 4,
+   "formula": 4,
+   "num_options": 28,
+   "reachable_union_masks": 98
+  },
+  {
+   "r": 7,
+   "T": 2,
+   "S": 2,
+   "dp_max": 7,
+   "formula": 7,
+   "num_options": 28,
+   "reachable_union_masks": 127
+  },
+  {
+   "r": 7,
+   "T": 2,
+   "S": 3,
+   "dp_max": 7,
+   "formula": 7,
+   "num_options": 28,
+   "reachable_union_masks": 127
+  },
+  {
+   "r": 7,
+   "T": 3,
+   "S": 0,
+   "dp_max": 4,
+   "formula": 4,
+   "num_options": 98,
+   "reachable_union_masks": 98
+  },
+  {
+   "r": 7,
+   "T": 3,
+   "S": 1,
+   "dp_max": 7,
+   "formula": 7,
+   "num_options": 98,
+   "reachable_union_masks": 127
+  },
+  {
+   "r": 7,
+   "T": 3,
+   "S": 2,
+   "dp_max": 7,
+   "formula": 7,
+   "num_options": 98,
+   "reachable_union_masks": 127
+  },
+  {
+   "r": 7,
+   "T": 3,
+   "S": 3,
+   "dp_max": 7,
+   "formula": 7,
+   "num_options": 98,
+   "reachable_union_masks": 127
+  },
+  {
+   "r": 7,
+   "T": 4,
+   "S": 0,
+   "dp_max": 7,
+   "formula": 7,
+   "num_options": 92,
+   "reachable_union_masks": 92
+  },
+  {
+   "r": 7,
+   "T": 4,
+   "S": 1,
+   "dp_max": 7,
+   "formula": 7,
+   "num_options": 92,
+   "reachable_union_masks": 92
+  },
+  {
+   "r": 7,
+   "T": 4,
+   "S": 2,
+   "dp_max": 7,
+   "formula": 7,
+   "num_options": 92,
+   "reachable_union_masks": 92
+  },
+  {
+   "r": 7,
+   "T": 4,
+   "S": 3,
+   "dp_max": 7,
+   "formula": 7,
+   "num_options": 92,
+   "reachable_union_masks": 92
+  }
+ ]
+}
