@@ -1,0 +1,27 @@
+{
+ "r11": {
+  "p3_5_triples": 145200,
+  "orbits": 1452,
+  "max_patterns_after_any_fourth": 8
+ },
+ "r13": {
+  "p3_5_triples": 446160,
+  "orbits": 3099,
+  "max_patterns_after_any_fourth": 8
+ },
+ "p3_le4_upper": 10,
+ "exact_t4": {
+  "r11": 10,
+  "r13": 10
+ },
+ "log_results": [
+  [
+   11,
+   8
+  ],
+  [
+   13,
+   8
+  ]
+ ]
+}
