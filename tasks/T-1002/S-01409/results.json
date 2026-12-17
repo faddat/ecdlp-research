@@ -1,0 +1,234 @@
+{
+ "part1": {
+  "16": {
+   "n": 100,
+   "median_Bmin": 5.0,
+   "max_Bmin": 7,
+   "mean_log2_Bmin_ci": [
+    2.1129398254450216,
+    2.027720523082195,
+    2.1948248904705965
+   ],
+   "window_upper_bound": false
+  },
+  "20": {
+   "n": 100,
+   "median_Bmin": 7.0,
+   "max_Bmin": 11,
+   "mean_log2_Bmin_ci": [
+    2.651860701125886,
+    2.549475745654813,
+    2.753483846772971
+   ],
+   "window_upper_bound": false
+  },
+  "24": {
+   "n": 100,
+   "median_Bmin": 11.0,
+   "max_Bmin": 17,
+   "mean_log2_Bmin_ci": [
+    3.1315006759601807,
+    3.0106735892159247,
+    3.2438354217033023
+   ],
+   "window_upper_bound": false
+  },
+  "28": {
+   "n": 100,
+   "median_Bmin": 13.0,
+   "max_Bmin": 23,
+   "mean_log2_Bmin_ci": [
+    3.58682796885643,
+    3.4831475637549305,
+    3.6848723145964817
+   ],
+   "window_upper_bound": false
+  },
+  "32": {
+   "n": 100,
+   "median_Bmin": 17.0,
+   "max_Bmin": 23,
+   "mean_log2_Bmin_ci": [
+    3.86204629992351,
+    3.7743082325197364,
+    3.9467161420297887
+   ],
+   "window_upper_bound": false
+  },
+  "36": {
+   "n": 20,
+   "median_Bmin": 19.0,
+   "max_Bmin": 31,
+   "mean_log2_Bmin_ci": [
+    4.345082090654307,
+    4.2331100445679635,
+    4.467622184413402
+   ],
+   "window_upper_bound": false
+  },
+  "40": {
+   "n": 20,
+   "median_Bmin": 34.0,
+   "max_Bmin": 47,
+   "mean_log2_Bmin_ci": [
+    4.970083414350691,
+    4.739939485894274,
+    5.173605220912977
+   ],
+   "window_upper_bound": true
+  },
+  "44": {
+   "n": 20,
+   "median_Bmin": 59.0,
+   "max_Bmin": 83,
+   "mean_log2_Bmin_ci": [
+    5.749779982479927,
+    5.555396402131432,
+    5.9264265015248165
+   ],
+   "window_upper_bound": true
+  },
+  "safe": {
+   "16": {
+    "n": 30,
+    "median_Bmin": 5.0,
+    "max": 7
+   },
+   "20": {
+    "n": 30,
+    "median_Bmin": 7.0,
+    "max": 11
+   },
+   "24": {
+    "n": 30,
+    "median_Bmin": 11.0,
+    "max": 13
+   },
+   "28": {
+    "n": 30,
+    "median_Bmin": 13.0,
+    "max": 19
+   }
+  },
+  "power_fit": {
+   "slope_log2B_per_bit": 0.110166713589965,
+   "intercept": 0.4232665232304551
+  }
+ },
+ "part2": {
+  "16": {
+   "p": 64781,
+   "n_curves": 400,
+   "frac_smooth_B=p^0.3": {
+    "curves": [
+     0.055,
+     0.0325,
+     0.08
+    ],
+    "uniform": [
+     0.024,
+     0.0175,
+     0.0315
+    ]
+   },
+   "frac_smooth_B=p^0.4": {
+    "curves": [
+     0.175,
+     0.14,
+     0.2125
+    ],
+    "uniform": [
+     0.102,
+     0.0885,
+     0.1155
+    ]
+   },
+   "frac_smooth_B=p^0.5": {
+    "curves": [
+     0.31,
+     0.265,
+     0.355
+    ],
+    "uniform": [
+     0.248,
+     0.2295,
+     0.267
+    ]
+   },
+   "parity_even_frac_curves": 0.6275,
+   "parity_even_frac_uniform": 0.4895
+  },
+  "20": {
+   "p": 1047821,
+   "n_curves": 300,
+   "frac_smooth_B=p^0.3": {
+    "curves": [
+     0.04666666666666667,
+     0.023333333333333334,
+     0.07
+    ],
+    "uniform": [
+     0.027333333333333334,
+     0.019333333333333334,
+     0.036
+    ]
+   },
+   "frac_smooth_B=p^0.4": {
+    "curves": [
+     0.15333333333333332,
+     0.11333333333333333,
+     0.19333333333333333
+    ],
+    "uniform": [
+     0.11,
+     0.09466666666666666,
+     0.126
+    ]
+   },
+   "frac_smooth_B=p^0.5": {
+    "curves": [
+     0.34,
+     0.29,
+     0.3933333333333333
+    ],
+    "uniform": [
+     0.272,
+     0.24998333333333334,
+     0.2946666666666667
+    ]
+   },
+   "parity_even_frac_curves": 0.6333333333333333,
+   "parity_even_frac_uniform": 0.506
+  }
+ },
+ "part3": {
+  "32": {
+   "log2_B_star": 25.5,
+   "log2_total_cost": 20.587632866689997,
+   "log2_search": 20.37022556142649,
+   "log2_query": 17.75,
+   "generic_rho_cost_log2": 16.0
+  },
+  "64": {
+   "log2_B_star": 34.5,
+   "log2_total_cost": 25.68329899426385,
+   "log2_search": 25.387920278452086,
+   "log2_query": 23.25,
+   "generic_rho_cost_log2": 32.0
+  },
+  "128": {
+   "log2_B_star": 46.5,
+   "log2_total_cost": 32.09932331510666,
+   "log2_search": 31.63034786439903,
+   "log2_query": 30.25,
+   "generic_rho_cost_log2": 64.0
+  },
+  "256": {
+   "log2_B_star": 62.0,
+   "log2_total_cost": 40.67566692824995,
+   "log2_search": 40.13400404885511,
+   "log2_query": 39.0,
+   "generic_rho_cost_log2": 128.0
+  }
+ }
+}
