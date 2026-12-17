@@ -1,0 +1,2 @@
+all certificate pattern checks passed
+ECDLP_RESULT_JSON: {"capped_cells": 1, "certificates": 50, "crosscheck_r5_k1_t3_max": 5, "crosscheck_r7_k0_t4_max": 7, "degree_bound_nontight_cells": 16, "degree_bound_tight_cells": 34, "exact_cells": 50, "exhaust_k1_t4_max_with_p3eq5": 8, "ok": true, "unresolved_r13_k2_t4_lower": 11}
