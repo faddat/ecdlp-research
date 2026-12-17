@@ -1,0 +1,4320 @@
+{
+ "task": "T-1027",
+ "definitions": {
+  "GH": "sqrt(d/(2*pi*e))*r^(1/d)",
+  "lambda_over_root": "lambda1/r^(1/d)",
+  "hermite_invariant": "lambda1^2/r^(2/d)",
+  "lattices": {
+   "GLV_2": "coefficients [1,lambda]",
+   "AUG_3": "[1,lambda,2^k]",
+   "AUG_4": "[1,lambda,2^k,2^(2k)]",
+   "ORD3_power": "ordinary 3D powers [1,B,B^2], B=2^k mod r",
+   "CTRL3_random": "unstructured random 3D coefficients",
+   "CTRL4_random": "unstructured random 4D coefficients",
+   "CYC4": "T-0600-style cyclotomic d=4, primitive m-th root with m in {5,8,12}, phi(m)=4"
+  }
+ },
+ "summary": {
+  "all_lambda_verified": true,
+  "all_order_certified": true,
+  "all_relation_verified": true,
+  "by_lattice": {
+   "AUG_3": {
+    "below_gh": 2,
+    "lll_first_is_shortest": 16,
+    "max_lambda_over_gh": 2.303459,
+    "mean_hermite_invariant": 0.429691,
+    "mean_lambda_over_gh": 1.481841,
+    "mean_lambda_over_root": 0.621048,
+    "min_lambda_over_gh": 0.520849,
+    "n": 16
+   },
+   "AUG_4": {
+    "below_gh": 1,
+    "lll_first_is_shortest": 16,
+    "max_lambda_over_gh": 2.005193,
+    "mean_hermite_invariant": 0.482409,
+    "mean_lambda_over_gh": 1.407647,
+    "mean_lambda_over_root": 0.681219,
+    "min_lambda_over_gh": 0.967091,
+    "n": 16
+   },
+   "CTRL3_random": {
+    "below_gh": 0,
+    "lll_first_is_shortest": 16,
+    "max_lambda_over_gh": 2.24787,
+    "mean_hermite_invariant": 0.601665,
+    "mean_lambda_over_gh": 1.819536,
+    "mean_lambda_over_root": 0.762578,
+    "min_lambda_over_gh": 1.048016,
+    "n": 16
+   },
+   "CTRL4_random": {
+    "below_gh": 3,
+    "lll_first_is_shortest": 15,
+    "max_lambda_over_gh": 1.965125,
+    "mean_hermite_invariant": 0.52214,
+    "mean_lambda_over_gh": 1.44544,
+    "mean_lambda_over_root": 0.699508,
+    "min_lambda_over_gh": 0.630737,
+    "n": 16
+   },
+   "CYC4": {
+    "below_gh": 0,
+    "lll_first_is_shortest": 9,
+    "max_lambda_over_gh": 2.427251,
+    "mean_hermite_invariant": 0.984585,
+    "mean_lambda_over_gh": 2.042077,
+    "mean_lambda_over_root": 0.988246,
+    "min_lambda_over_gh": 1.864464,
+    "n": 9
+   },
+   "GLV_2": {
+    "below_gh": 0,
+    "lll_first_is_shortest": 16,
+    "max_lambda_over_gh": 2.710066,
+    "mean_hermite_invariant": 0.744239,
+    "mean_lambda_over_gh": 2.519254,
+    "mean_lambda_over_root": 0.862084,
+    "min_lambda_over_gh": 2.388545,
+    "n": 16
+   },
+   "ORD3_power": {
+    "below_gh": 1,
+    "lll_first_is_shortest": 16,
+    "max_lambda_over_gh": 2.247696,
+    "mean_hermite_invariant": 0.400983,
+    "mean_lambda_over_gh": 1.446333,
+    "mean_lambda_over_root": 0.606166,
+    "min_lambda_over_gh": 0.315674,
+    "n": 16
+   }
+  },
+  "canonical_bits_max": 53,
+  "canonical_bits_min": 12,
+  "curves": 16,
+  "distinct_p": 16,
+  "distinct_r": 16,
+  "max_abs_s_over_sqrt_r": 2.001282,
+  "max_c_over_sqrt_p": 0.030212,
+  "ok": true,
+  "primary_lll_first_are_shortest": true,
+  "s_negative": 6,
+  "s_positive": 10,
+  "signed_abs_bits_max": 27,
+  "signed_abs_bits_min": 12
+ },
+ "rows": [
+  {
+   "curve": {
+    "k": 24,
+    "c": 3,
+    "p": 16777213,
+    "b": 7,
+    "r": 16770451,
+    "t": 6763,
+    "point": [
+     6,
+     8949508
+    ],
+    "beta": 5097910,
+    "lam": 14401602,
+    "B": 6765,
+    "s": 6765,
+    "p_bits": 24,
+    "r_bits": 24,
+    "s_abs_bits": 13,
+    "canonical_bits": 13,
+    "hasse_bound": 8193,
+    "phiP": [
+     13810247,
+     8949508
+    ]
+   },
+   "lattices": {
+    "GLV_2": {
+     "d": 2,
+     "volume": 16770451,
+     "lll_basis": [
+      [
+       -2046,
+       2669
+      ],
+      [
+       -4715,
+       -2046
+      ]
+     ],
+     "lll_first_norm2": 11309677,
+     "shortest_vector": [
+      -2046,
+      2669
+     ],
+     "shortest_norm2": 11309677,
+     "gh": 1401.3615383881847,
+     "lambda_over_gh": 2.3997992163940514,
+     "lambda_over_root": 0.8212071649446493,
+     "hermite_invariant": 0.6743812077564283,
+     "name": "GLV_2"
+    },
+    "AUG_3": {
+     "d": 3,
+     "volume": 16770451,
+     "lll_basis": [
+      [
+       -143,
+       -142,
+       -143
+      ],
+      [
+       194,
+       -43,
+       -183
+      ],
+      [
+       44,
+       -148,
+       235
+      ]
+     ],
+     "lll_first_norm2": 61062,
+     "shortest_vector": [
+      -143,
+      -142,
+      -143
+     ],
+     "shortest_norm2": 61062,
+     "gh": 107.27660797329365,
+     "lambda_over_gh": 2.303458963022227,
+     "lambda_over_root": 0.9653925250003471,
+     "hermite_invariant": 0.9319827273265461,
+     "name": "AUG_3"
+    },
+    "AUG_4": {
+     "d": 4,
+     "volume": 16770451,
+     "lll_basis": [
+      [
+       -4,
+       -24,
+       4,
+       -17
+      ],
+      [
+       -58,
+       -26,
+       5,
+       32
+      ],
+      [
+       44,
+       -31,
+       -58,
+       5
+      ],
+      [
+       49,
+       -46,
+       50,
+       72
+      ]
+     ],
+     "lll_first_norm2": 897,
+     "shortest_vector": [
+      -4,
+      -24,
+      4,
+      -17
+     ],
+     "shortest_norm2": 897,
+     "gh": 30.969130066313426,
+     "lambda_over_gh": 0.9670907190357874,
+     "lambda_over_root": 0.4680152839216576,
+     "hermite_invariant": 0.2190383059842698,
+     "name": "AUG_4"
+    },
+    "ORD3_power": {
+     "d": 3,
+     "volume": 16770451,
+     "lll_basis": [
+      [
+       3,
+       43,
+       155
+      ],
+      [
+       -176,
+       -209,
+       -4
+      ],
+      [
+       -304,
+       254,
+       -7
+      ]
+     ],
+     "lll_first_norm2": 25883,
+     "shortest_vector": [
+      3,
+      43,
+      155
+     ],
+     "shortest_norm2": 25883,
+     "gh": 107.27660797329365,
+     "lambda_over_gh": 1.4996926854232546,
+     "lambda_over_root": 0.6285295859604757,
+     "hermite_invariant": 0.39504944042764717,
+     "name": "ORD3_power"
+    },
+    "CTRL3_random": {
+     "d": 3,
+     "volume": 16770451,
+     "lll_basis": [
+      [
+       -35,
+       -173,
+       12
+      ],
+      [
+       184,
+       -83,
+       166
+      ],
+      [
+       182,
+       15,
+       -341
+      ]
+     ],
+     "lll_first_norm2": 31298,
+     "shortest_vector": [
+      -35,
+      -173,
+      12
+     ],
+     "shortest_norm2": 31298,
+     "gh": 107.27660797329365,
+     "lambda_over_gh": 1.6491238029179502,
+     "lambda_over_root": 0.6911570024448369,
+     "hermite_invariant": 0.4776980020285323,
+     "name": "CTRL3_random"
+    },
+    "CTRL4_random": {
+     "d": 4,
+     "volume": 16770451,
+     "lll_basis": [
+      [
+       -36,
+       18,
+       -15,
+       -20
+      ],
+      [
+       -5,
+       -43,
+       -28,
+       46
+      ],
+      [
+       8,
+       -55,
+       -36,
+       -34
+      ],
+      [
+       36,
+       37,
+       -57,
+       21
+      ]
+     ],
+     "lll_first_norm2": 2245,
+     "shortest_vector": [
+      -36,
+      18,
+      -15,
+      -20
+     ],
+     "shortest_norm2": 2245,
+     "gh": 30.969130066313426,
+     "lambda_over_gh": 1.529956794410171,
+     "lambda_over_root": 0.7404095080528303,
+     "hermite_invariant": 0.5482062396150342,
+     "name": "CTRL4_random"
+    },
+    "CYC4_m5": {
+     "d": 4,
+     "volume": 16770451,
+     "lll_basis": [
+      [
+       -20,
+       43,
+       -30,
+       -24
+      ],
+      [
+       43,
+       33,
+       -34,
+       -4
+      ],
+      [
+       -4,
+       -47,
+       -37,
+       30
+      ],
+      [
+       6,
+       30,
+       10,
+       73
+      ]
+     ],
+     "lll_first_norm2": 3725,
+     "shortest_vector": [
+      -20,
+      43,
+      -30,
+      -24
+     ],
+     "shortest_norm2": 3725,
+     "gh": 30.969130066313426,
+     "lambda_over_gh": 1.9707617859455706,
+     "lambda_over_root": 0.9537333143997814,
+     "hermite_invariant": 0.9096072349959922,
+     "name": "CYC4_m5"
+    }
+   }
+  },
+  {
+   "curve": {
+    "k": 24,
+    "c": 63,
+    "p": 16777153,
+    "b": 10,
+    "r": 16774759,
+    "t": 2395,
+    "point": [
+     2,
+     3585774
+    ],
+    "beta": 4210052,
+    "lam": 11608444,
+    "B": 2457,
+    "s": 2457,
+    "p_bits": 24,
+    "r_bits": 24,
+    "s_abs_bits": 12,
+    "canonical_bits": 12,
+    "hasse_bound": 8253,
+    "phiP": [
+     8420104,
+     3585774
+    ]
+   },
+   "lattices": {
+    "GLV_2": {
+     "d": 2,
+     "volume": 16774759,
+     "lll_basis": [
+      [
+       1065,
+       -3458
+      ],
+      [
+       4523,
+       1065
+      ]
+     ],
+     "lll_first_norm2": 13091989,
+     "shortest_vector": [
+      1065,
+      -3458
+     ],
+     "shortest_norm2": 13091989,
+     "gh": 1401.5415179801537,
+     "lambda_over_gh": 2.5816469373113464,
+     "lambda_over_root": 0.8834351423212435,
+     "hermite_invariant": 0.780457650688156,
+     "name": "GLV_2"
+    },
+    "AUG_3": {
+     "d": 3,
+     "volume": 16774759,
+     "lll_basis": [
+      [
+       -12,
+       39,
+       77
+      ],
+      [
+       -120,
+       -224,
+       83
+      ],
+      [
+       679,
+       -159,
+       211
+      ]
+     ],
+     "lll_first_norm2": 7594,
+     "shortest_vector": [
+      -12,
+      39,
+      77
+     ],
+     "shortest_norm2": 7594,
+     "gh": 107.28579293917151,
+     "lambda_over_gh": 0.8122562860261069,
+     "lambda_over_root": 0.34042114902073944,
+     "hermite_invariant": 0.11588655870060048,
+     "name": "AUG_3"
+    },
+    "AUG_4": {
+     "d": 4,
+     "volume": 16774759,
+     "lll_basis": [
+      [
+       -9,
+       0,
+       -21,
+       -25
+      ],
+      [
+       -46,
+       -40,
+       16,
+       13
+      ],
+      [
+       -21,
+       39,
+       56,
+       -25
+      ],
+      [
+       64,
+       -64,
+       19,
+       -52
+      ]
+     ],
+     "lll_first_norm2": 1147,
+     "shortest_vector": [
+      -9,
+      0,
+      -21,
+      -25
+     ],
+     "shortest_norm2": 1147,
+     "gh": 30.971118715312244,
+     "lambda_over_gh": 1.0935151795794844,
+     "lambda_over_root": 0.5291973205510581,
+     "hermite_invariant": 0.2800498040784193,
+     "name": "AUG_4"
+    },
+    "ORD3_power": {
+     "d": 3,
+     "volume": 16774759,
+     "lll_basis": [
+      [
+       -9,
+       -21,
+       -25
+      ],
+      [
+       -132,
+       511,
+       -367
+      ],
+      [
+       715,
+       30,
+       -289
+      ]
+     ],
+     "lll_first_norm2": 1147,
+     "shortest_vector": [
+      -9,
+      -21,
+      -25
+     ],
+     "shortest_norm2": 1147,
+     "gh": 107.28579293917151,
+     "lambda_over_gh": 0.31567449441282686,
+     "lambda_over_root": 0.1323009448536315,
+     "hermite_invariant": 0.01750354000916365,
+     "name": "ORD3_power"
+    },
+    "CTRL3_random": {
+     "d": 3,
+     "volume": 16774759,
+     "lll_basis": [
+      [
+       54,
+       -106,
+       87
+      ],
+      [
+       179,
+       237,
+       104
+      ],
+      [
+       255,
+       -150,
+       -227
+      ]
+     ],
+     "lll_first_norm2": 21721,
+     "shortest_vector": [
+      54,
+      -106,
+      87
+     ],
+     "shortest_norm2": 21721,
+     "gh": 107.28579293917151,
+     "lambda_over_gh": 1.3737183274408586,
+     "lambda_over_root": 0.5757330284831245,
+     "hermite_invariant": 0.33146852008635014,
+     "name": "CTRL3_random"
+    },
+    "CTRL4_random": {
+     "d": 4,
+     "volume": 16774759,
+     "lll_basis": [
+      [
+       -36,
+       9,
+       35,
+       -9
+      ],
+      [
+       14,
+       14,
+       13,
+       46
+      ],
+      [
+       -1,
+       -70,
+       -1,
+       18
+      ],
+      [
+       53,
+       -3,
+       55,
+       -52
+      ]
+     ],
+     "lll_first_norm2": 2683,
+     "shortest_vector": [
+      14,
+      14,
+      13,
+      46
+     ],
+     "shortest_norm2": 2677,
+     "gh": 30.971118715312244,
+     "lambda_over_gh": 1.6705800573979845,
+     "lambda_over_root": 0.8084629337116448,
+     "hermite_invariant": 0.6536123151856394,
+     "name": "CTRL4_random"
+    }
+   }
+  },
+  {
+   "curve": {
+    "k": 28,
+    "c": 309,
+    "p": 268435147,
+    "b": 3,
+    "r": 268402669,
+    "t": 32479,
+    "point": [
+     1,
+     268435145
+    ],
+    "beta": 206117926,
+    "lam": 263691965,
+    "B": 32787,
+    "s": 32787,
+    "p_bits": 28,
+    "r_bits": 28,
+    "s_abs_bits": 16,
+    "canonical_bits": 16,
+    "hasse_bound": 33075,
+    "phiP": [
+     206117926,
+     268435145
+    ]
+   },
+   "lattices": {
+    "GLV_2": {
+     "d": 2,
+     "volume": 268402669,
+     "lll_basis": [
+      [
+       -2507,
+       14985
+      ],
+      [
+       -17492,
+       -2507
+      ]
+     ],
+     "lll_first_norm2": 230835274,
+     "shortest_vector": [
+      -2507,
+      14985
+     ],
+     "shortest_norm2": 230835274,
+     "gh": 5606.234217481036,
+     "lambda_over_gh": 2.710065885620485,
+     "lambda_over_root": 0.927379885592134,
+     "hermite_invariant": 0.8600334522008796,
+     "name": "GLV_2"
+    },
+    "AUG_3": {
+     "d": 3,
+     "volume": 268402669,
+     "lll_basis": [
+      [
+       362,
+       -341,
+       124
+      ],
+      [
+       553,
+       344,
+       307
+      ],
+      [
+       -249,
+       -280,
+       702
+      ]
+     ],
+     "lll_first_norm2": 262701,
+     "shortest_vector": [
+      362,
+      -341,
+      124
+     ],
+     "shortest_norm2": 262701,
+     "gh": 270.34544851850916,
+     "lambda_over_gh": 1.8958841714772725,
+     "lambda_over_root": 0.7945756520052119,
+     "hermite_invariant": 0.6313504667595076,
+     "name": "AUG_3"
+    },
+    "AUG_4": {
+     "d": 4,
+     "volume": 268402669,
+     "lll_basis": [
+      [
+       -48,
+       -51,
+       19,
+       20
+      ],
+      [
+       -29,
+       21,
+       -48,
+       73
+      ],
+      [
+       -53,
+       37,
+       27,
+       -69
+      ],
+      [
+       72,
+       175,
+       331,
+       201
+      ]
+     ],
+     "lll_first_norm2": 5666,
+     "shortest_vector": [
+      -48,
+      -51,
+      19,
+      20
+     ],
+     "shortest_norm2": 5666,
+     "gh": 61.942613897857356,
+     "lambda_over_gh": 1.2152027873792874,
+     "lambda_over_root": 0.5880869977996975,
+     "hermite_invariant": 0.3458463169810614,
+     "name": "AUG_4"
+    },
+    "ORD3_power": {
+     "d": 3,
+     "volume": 268402669,
+     "lll_basis": [
+      [
+       361,
+       -42,
+       1
+      ],
+      [
+       -73,
+       -759,
+       408
+      ],
+      [
+       39,
+       751,
+       567
+      ]
+     ],
+     "lll_first_norm2": 132086,
+     "shortest_vector": [
+      361,
+      -42,
+      1
+     ],
+     "shortest_norm2": 132086,
+     "gh": 270.34544851850916,
+     "lambda_over_gh": 1.3443406531053654,
+     "lambda_over_root": 0.5634206809828378,
+     "hermite_invariant": 0.31744286375916464,
+     "name": "ORD3_power"
+    },
+    "CTRL3_random": {
+     "d": 3,
+     "volume": 268402669,
+     "lll_basis": [
+      [
+       54,
+       -475,
+       -337
+      ],
+      [
+       551,
+       -100,
+       346
+      ],
+      [
+       -501,
+       -439,
+       310
+      ]
+     ],
+     "lll_first_norm2": 342110,
+     "shortest_vector": [
+      54,
+      -475,
+      -337
+     ],
+     "shortest_norm2": 342110,
+     "gh": 270.34544851850916,
+     "lambda_over_gh": 2.163534486518185,
+     "lambda_over_root": 0.9067493948859925,
+     "hermite_invariant": 0.8221944651261134,
+     "name": "CTRL3_random"
+    },
+    "CTRL4_random": {
+     "d": 4,
+     "volume": 268402669,
+     "lll_basis": [
+      [
+       58,
+       -16,
+       75,
+       69
+      ],
+      [
+       -57,
+       -70,
+       35,
+       71
+      ],
+      [
+       -54,
+       47,
+       124,
+       9
+      ],
+      [
+       40,
+       -60,
+       105,
+       -108
+      ]
+     ],
+     "lll_first_norm2": 14006,
+     "shortest_vector": [
+      58,
+      -16,
+      75,
+      69
+     ],
+     "shortest_norm2": 14006,
+     "gh": 61.942613897857356,
+     "lambda_over_gh": 1.910590143464104,
+     "lambda_over_root": 0.9246137625462867,
+     "hermite_invariant": 0.854910609890001,
+     "name": "CTRL4_random"
+    },
+    "CYC4_m12": {
+     "d": 4,
+     "volume": 268402669,
+     "lll_basis": [
+      [
+       -27,
+       11,
+       -4,
+       119
+      ],
+      [
+       11,
+       -31,
+       119,
+       27
+      ],
+      [
+       -130,
+       4,
+       11,
+       -31
+      ],
+      [
+       31,
+       -130,
+       -27,
+       11
+      ]
+     ],
+     "lll_first_norm2": 15027,
+     "shortest_vector": [
+      -27,
+      11,
+      -4,
+      119
+     ],
+     "shortest_norm2": 15027,
+     "gh": 61.942613897857356,
+     "lambda_over_gh": 1.9790037408196774,
+     "lambda_over_root": 0.9577219379844648,
+     "hermite_invariant": 0.9172313104967189,
+     "name": "CYC4_m12"
+    }
+   }
+  },
+  {
+   "curve": {
+    "k": 28,
+    "c": 495,
+    "p": 268434961,
+    "b": 13,
+    "r": 268439803,
+    "t": -4841,
+    "point": [
+     1,
+     210083749
+    ],
+    "beta": 182930585,
+    "lam": 62135256,
+    "B": 268435456,
+    "s": -4347,
+    "p_bits": 28,
+    "r_bits": 29,
+    "s_abs_bits": 13,
+    "canonical_bits": 29,
+    "hasse_bound": 33261,
+    "phiP": [
+     182930585,
+     210083749
+    ]
+   },
+   "lattices": {
+    "GLV_2": {
+     "d": 2,
+     "volume": 268439803,
+     "lll_basis": [
+      [
+       6934,
+       -11777
+      ],
+      [
+       18711,
+       6934
+      ]
+     ],
+     "lll_first_norm2": 186778085,
+     "shortest_vector": [
+      6934,
+      -11777
+     ],
+     "shortest_norm2": 186778085,
+     "gh": 5606.622020445364,
+     "lambda_over_gh": 2.437595731736848,
+     "lambda_over_root": 0.8341410674967485,
+     "hermite_invariant": 0.6957913204846153,
+     "name": "GLV_2"
+    },
+    "AUG_3": {
+     "d": 3,
+     "volume": 268439803,
+     "lll_basis": [
+      [
+       -544,
+       -108,
+       89
+      ],
+      [
+       -292,
+       -121,
+       -472
+      ],
+      [
+       247,
+       -877,
+       152
+      ]
+     ],
+     "lll_first_norm2": 315521,
+     "shortest_vector": [
+      -544,
+      -108,
+      89
+     ],
+     "shortest_norm2": 315521,
+     "gh": 270.3579155392813,
+     "lambda_over_gh": 2.0776627117596553,
+     "lambda_over_root": 0.8707600541635381,
+     "hermite_invariant": 0.7582230719268878,
+     "name": "AUG_3"
+    },
+    "AUG_4": {
+     "d": 4,
+     "volume": 268439803,
+     "lll_basis": [
+      [
+       37,
+       -85,
+       10,
+       38
+      ],
+      [
+       -72,
+       19,
+       24,
+       108
+      ],
+      [
+       55,
+       35,
+       124,
+       27
+      ],
+      [
+       -115,
+       -37,
+       55,
+       -63
+      ]
+     ],
+     "lll_first_norm2": 10138,
+     "shortest_vector": [
+      37,
+      -85,
+      10,
+      38
+     ],
+     "shortest_norm2": 10138,
+     "gh": 61.94475625518287,
+     "lambda_over_gh": 1.6254424405247467,
+     "lambda_over_root": 0.7866189699958751,
+     "hermite_invariant": 0.6187694039573715,
+     "name": "AUG_4"
+    },
+    "ORD3_power": {
+     "d": 3,
+     "volume": 268439803,
+     "lll_basis": [
+      [
+       533,
+       255,
+       -142
+      ],
+      [
+       45,
+       -640,
+       -128
+      ],
+      [
+       263,
+       -252,
+       625
+      ]
+     ],
+     "lll_first_norm2": 369278,
+     "shortest_vector": [
+      533,
+      255,
+      -142
+     ],
+     "shortest_norm2": 369278,
+     "gh": 270.3579155392813,
+     "lambda_over_gh": 2.247696286859279,
+     "lambda_over_root": 0.9420220757733747,
+     "hermite_invariant": 0.8874055912443776,
+     "name": "ORD3_power"
+    },
+    "CTRL3_random": {
+     "d": 3,
+     "volume": 268439803,
+     "lll_basis": [
+      [
+       105,
+       536,
+       -32
+      ],
+      [
+       -254,
+       -251,
+       -684
+      ],
+      [
+       756,
+       -14,
+       145
+      ]
+     ],
+     "lll_first_norm2": 299345,
+     "shortest_vector": [
+      105,
+      536,
+      -32
+     ],
+     "shortest_norm2": 299345,
+     "gh": 270.3579155392813,
+     "lambda_over_gh": 2.02370364939403,
+     "lambda_over_root": 0.8481455095590812,
+     "hermite_invariant": 0.7193508053852333,
+     "name": "CTRL3_random"
+    },
+    "CTRL4_random": {
+     "d": 4,
+     "volume": 268439803,
+     "lll_basis": [
+      [
+       -73,
+       -67,
+       70,
+       10
+      ],
+      [
+       -94,
+       62,
+       29,
+       -54
+      ],
+      [
+       -66,
+       -60,
+       -94,
+       21
+      ],
+      [
+       15,
+       -40,
+       -40,
+       -132
+      ]
+     ],
+     "lll_first_norm2": 14818,
+     "shortest_vector": [
+      -73,
+      -67,
+      70,
+      10
+     ],
+     "shortest_norm2": 14818,
+     "gh": 61.94475625518287,
+     "lambda_over_gh": 1.965125299204882,
+     "lambda_over_root": 0.9510055848390073,
+     "hermite_invariant": 0.9044116223949823,
+     "name": "CTRL4_random"
+    }
+   }
+  },
+  {
+   "curve": {
+    "k": 32,
+    "c": 315,
+    "p": 4294966981,
+    "b": 13,
+    "r": 4294939651,
+    "t": 27331,
+    "point": [
+     2,
+     213086585
+    ],
+    "beta": 3097197480,
+    "lam": 2626719654,
+    "B": 27645,
+    "s": 27645,
+    "p_bits": 32,
+    "r_bits": 32,
+    "s_abs_bits": 15,
+    "canonical_bits": 15,
+    "hasse_bound": 131385,
+    "phiP": [
+     1899427979,
+     213086585
+    ]
+   },
+   "lattices": {
+    "GLV_2": {
+     "d": 2,
+     "volume": 4294939651,
+     "lll_basis": [
+      [
+       23341,
+       -50670
+      ],
+      [
+       -74011,
+       -23341
+      ]
+     ],
+     "lll_first_norm2": 3112251181,
+     "shortest_vector": [
+      23341,
+      -50670
+     ],
+     "shortest_norm2": 3112251181,
+     "gh": 22426.23432380783,
+     "lambda_over_gh": 2.487602385303746,
+     "lambda_over_root": 0.8512532583515099,
+     "hermite_invariant": 0.7246321098540623,
+     "name": "GLV_2"
+    },
+    "AUG_3": {
+     "d": 3,
+     "volume": 4294939651,
+     "lll_basis": [
+      [
+       -486,
+       -466,
+       -233
+      ],
+      [
+       -1667,
+       1277,
+       972
+      ],
+      [
+       -480,
+       -1089,
+       2456
+      ]
+     ],
+     "lll_first_norm2": 507641,
+     "shortest_vector": [
+      -486,
+      -466,
+      -233
+     ],
+     "shortest_norm2": 507641,
+     "gh": 681.254118566135,
+     "lambda_over_gh": 1.04584952772814,
+     "lambda_over_root": 0.43832138212663574,
+     "hermite_invariant": 0.1921256340294042,
+     "name": "AUG_3"
+    },
+    "AUG_4": {
+     "d": 4,
+     "volume": 4294939651,
+     "lll_basis": [
+      [
+       -242,
+       -48,
+       29,
+       2
+      ],
+      [
+       -120,
+       161,
+       160,
+       3
+      ],
+      [
+       -2,
+       -34,
+       188,
+       -181
+      ],
+      [
+       17,
+       99,
+       -207,
+       -211
+      ]
+     ],
+     "lll_first_norm2": 61713,
+     "shortest_vector": [
+      -242,
+      -48,
+      29,
+      2
+     ],
+     "shortest_norm2": 61713,
+     "gh": 123.88881159722085,
+     "lambda_over_gh": 2.005193289056417,
+     "lambda_over_root": 0.9703961459078103,
+     "hermite_invariant": 0.9416686799927322,
+     "name": "AUG_4"
+    },
+    "ORD3_power": {
+     "d": 3,
+     "volume": 4294939651,
+     "lll_basis": [
+      [
+       -619,
+       237,
+       399
+      ],
+      [
+       456,
+       -208,
+       961
+      ],
+      [
+       -1883,
+       -4788,
+       461
+      ]
+     ],
+     "lll_first_norm2": 598531,
+     "shortest_vector": [
+      -619,
+      237,
+      399
+     ],
+     "shortest_norm2": 598531,
+     "gh": 681.254118566135,
+     "lambda_over_gh": 1.1356230100106028,
+     "lambda_over_root": 0.47594595027827785,
+     "hermite_invariant": 0.22652454758629292,
+     "name": "ORD3_power"
+    },
+    "CTRL3_random": {
+     "d": 3,
+     "volume": 4294939651,
+     "lll_basis": [
+      [
+       1264,
+       219,
+       -751
+      ],
+      [
+       504,
+       -1698,
+       29
+      ],
+      [
+       -1269,
+       469,
+       -1276
+      ]
+     ],
+     "lll_first_norm2": 2209658,
+     "shortest_vector": [
+      1264,
+      219,
+      -751
+     ],
+     "shortest_norm2": 2209658,
+     "gh": 681.254118566135,
+     "lambda_over_gh": 2.18199318392713,
+     "lambda_over_root": 0.91448553813226,
+     "hermite_invariant": 0.8362837994530489,
+     "name": "CTRL3_random"
+    },
+    "CTRL4_random": {
+     "d": 4,
+     "volume": 4294939651,
+     "lll_basis": [
+      [
+       -38,
+       -44,
+       -169,
+       -8
+      ],
+      [
+       201,
+       -61,
+       16,
+       -32
+      ],
+      [
+       82,
+       289,
+       -2,
+       44
+      ],
+      [
+       -81,
+       -162,
+       -20,
+       385
+      ]
+     ],
+     "lll_first_norm2": 32005,
+     "shortest_vector": [
+      -38,
+      -44,
+      -169,
+      -8
+     ],
+     "shortest_norm2": 32005,
+     "gh": 123.88881159722085,
+     "lambda_over_gh": 1.4440320378614668,
+     "lambda_over_root": 0.6988269568603884,
+     "hermite_invariant": 0.4883591156347511,
+     "name": "CTRL4_random"
+    },
+    "CYC4_m5": {
+     "d": 4,
+     "volume": 4294939651,
+     "lll_basis": [
+      [
+       178,
+       -78,
+       -123,
+       25
+      ],
+      [
+       -25,
+       153,
+       -103,
+       -148
+      ],
+      [
+       70,
+       -256,
+       25,
+       -108
+      ],
+      [
+       148,
+       123,
+       301,
+       45
+      ]
+     ],
+     "lll_first_norm2": 53522,
+     "shortest_vector": [
+      178,
+      -78,
+      -123,
+      25
+     ],
+     "shortest_norm2": 53522,
+     "gh": 123.88881159722085,
+     "lambda_over_gh": 1.8673859196876674,
+     "lambda_over_root": 0.9037054478873434,
+     "hermite_invariant": 0.8166835365412638,
+     "name": "CYC4_m5"
+    }
+   }
+  },
+  {
+   "curve": {
+    "k": 32,
+    "c": 705,
+    "p": 4294966591,
+    "b": 3,
+    "r": 4295002441,
+    "t": -35849,
+    "point": [
+     1,
+     2
+    ],
+    "beta": 3960345212,
+    "lam": 3006897050,
+    "B": 4294967296,
+    "s": -35145,
+    "p_bits": 32,
+    "r_bits": 33,
+    "s_abs_bits": 16,
+    "canonical_bits": 33,
+    "hasse_bound": 131775,
+    "phiP": [
+     3960345212,
+     2
+    ]
+   },
+   "lattices": {
+    "GLV_2": {
+     "d": 2,
+     "volume": 4295002441,
+     "lll_basis": [
+      [
+       54320,
+       -18469
+      ],
+      [
+       -18469,
+       -72789
+      ]
+     ],
+     "lll_first_norm2": 3291766361,
+     "shortest_vector": [
+      54320,
+      -18469
+     ],
+     "shortest_norm2": 3291766361,
+     "gh": 22426.39825371384,
+     "lambda_over_gh": 2.5583206197456905,
+     "lambda_over_root": 0.8754529165642593,
+     "hermite_invariant": 0.766417809120868,
+     "name": "GLV_2"
+    },
+    "AUG_3": {
+     "d": 3,
+     "volume": 4295002441,
+     "lll_basis": [
+      [
+       799,
+       20,
+       225
+      ],
+      [
+       163,
+       2104,
+       -774
+      ],
+      [
+       -515,
+       1257,
+       1919
+      ]
+     ],
+     "lll_first_norm2": 689426,
+     "shortest_vector": [
+      799,
+      20,
+      225
+     ],
+     "shortest_norm2": 689426,
+     "gh": 681.2574384216804,
+     "lambda_over_gh": 1.218800353845208,
+     "lambda_over_root": 0.5108060399418489,
+     "hermite_invariant": 0.2609228104410738,
+     "name": "AUG_3"
+    },
+    "AUG_4": {
+     "d": 4,
+     "volume": 4295002441,
+     "lll_basis": [
+      [
+       -95,
+       115,
+       102,
+       33
+      ],
+      [
+       -93,
+       78,
+       -100,
+       -96
+      ],
+      [
+       -230,
+       -157,
+       47,
+       -122
+      ],
+      [
+       288,
+       134,
+       174,
+       -281
+      ]
+     ],
+     "lll_first_norm2": 33743,
+     "shortest_vector": [
+      -95,
+      115,
+      102,
+      33
+     ],
+     "shortest_norm2": 33743,
+     "gh": 123.8892643937946,
+     "lambda_over_gh": 1.482716674707194,
+     "lambda_over_root": 0.7175480560710296,
+     "hermite_invariant": 0.5148752127713133,
+     "name": "AUG_4"
+    },
+    "ORD3_power": {
+     "d": 3,
+     "volume": 4295002441,
+     "lll_basis": [
+      [
+       352,
+       -211,
+       -1071
+      ],
+      [
+       157,
+       -1418,
+       911
+      ],
+      [
+       -2105,
+       -905,
+       -539
+      ]
+     ],
+     "lll_first_norm2": 1315466,
+     "shortest_vector": [
+      352,
+      -211,
+      -1071
+     ],
+     "shortest_norm2": 1315466,
+     "gh": 681.2574384216804,
+     "lambda_over_gh": 1.6835598366942004,
+     "lambda_over_root": 0.7055893366569617,
+     "hermite_invariant": 0.49785631200401137,
+     "name": "ORD3_power"
+    },
+    "CTRL3_random": {
+     "d": 3,
+     "volume": 4295002441,
+     "lll_basis": [
+      [
+       672,
+       406,
+       -471
+      ],
+      [
+       -553,
+       1423,
+       224
+      ],
+      [
+       -1670,
+       -987,
+       -2469
+      ]
+     ],
+     "lll_first_norm2": 838261,
+     "shortest_vector": [
+      672,
+      406,
+      -471
+     ],
+     "shortest_norm2": 838261,
+     "gh": 681.2574384216804,
+     "lambda_over_gh": 1.3439353371549456,
+     "lambda_over_root": 0.5632508108027824,
+     "hermite_invariant": 0.31725147586999175,
+     "name": "CTRL3_random"
+    },
+    "CTRL4_random": {
+     "d": 4,
+     "volume": 4295002441,
+     "lll_basis": [
+      [
+       -5,
+       180,
+       -89,
+       -15
+      ],
+      [
+       68,
+       171,
+       160,
+       -90
+      ],
+      [
+       216,
+       83,
+       -37,
+       112
+      ],
+      [
+       191,
+       -125,
+       -63,
+       -276
+      ]
+     ],
+     "lll_first_norm2": 40571,
+     "shortest_vector": [
+      -5,
+      180,
+      -89,
+      -15
+     ],
+     "shortest_norm2": 40571,
+     "gh": 123.8892643937946,
+     "lambda_over_gh": 1.6258264397239743,
+     "lambda_over_root": 0.786804803124779,
+     "hermite_invariant": 0.619061798220222,
+     "name": "CTRL4_random"
+    },
+    "CYC4_m5": {
+     "d": 4,
+     "volume": 4295002441,
+     "lll_basis": [
+      [
+       -65,
+       147,
+       95,
+       -136
+      ],
+      [
+       84,
+       -212,
+       136,
+       19
+      ],
+      [
+       212,
+       160,
+       -71,
+       65
+      ],
+      [
+       -95,
+       -24,
+       123,
+       283
+      ]
+     ],
+     "lll_first_norm2": 53355,
+     "shortest_vector": [
+      -65,
+      147,
+      95,
+      -136
+     ],
+     "shortest_norm2": 53355,
+     "gh": 123.8892643937946,
+     "lambda_over_gh": 1.864463509022916,
+     "lambda_over_root": 0.9022911722355589,
+     "hermite_invariant": 0.8141293594942187,
+     "name": "CYC4_m5"
+    }
+   }
+  },
+  {
+   "curve": {
+    "k": 36,
+    "c": 345,
+    "p": 68719476391,
+    "b": 11,
+    "r": 68719881883,
+    "t": -405491,
+    "point": [
+     6,
+     2747322667
+    ],
+    "beta": 43659274282,
+    "lam": 55637458062,
+    "B": 68719476736,
+    "s": -405147,
+    "p_bits": 36,
+    "r_bits": 37,
+    "s_abs_bits": 19,
+    "canonical_bits": 37,
+    "hasse_bound": 524631,
+    "phiP": [
+     55797216519,
+     2747322667
+    ]
+   },
+   "lattices": {
+    "GLV_2": {
+     "d": 2,
+     "volume": 68719881883,
+     "lll_basis": [
+      [
+       -106806,
+       191881
+      ],
+      [
+       -298687,
+       -106806
+      ]
+     ],
+     "lll_first_norm2": 48225839797,
+     "shortest_vector": [
+      -106806,
+      191881
+     ],
+     "shortest_norm2": 48225839797,
+     "gh": 89705.49042974754,
+     "lambda_over_gh": 2.4480533308391426,
+     "lambda_over_root": 0.8377196399257483,
+     "hermite_invariant": 0.7017741951173254,
+     "name": "GLV_2"
+    },
+    "AUG_3": {
+     "d": 3,
+     "volume": 68719881883,
+     "lll_basis": [
+      [
+       1874,
+       499,
+       640
+      ],
+      [
+       -853,
+       4071,
+       -1577
+      ],
+      [
+       3118,
+       -1770,
+       -6689
+      ]
+     ],
+     "lll_first_norm2": 4170477,
+     "shortest_vector": [
+      1874,
+      499,
+      640
+     ],
+     "shortest_norm2": 4170477,
+     "gh": 1716.6598653753158,
+     "lambda_over_gh": 1.1896209712064536,
+     "lambda_over_root": 0.4985767975998805,
+     "hermite_invariant": 0.24857882310495222,
+     "name": "AUG_3"
+    },
+    "AUG_4": {
+     "d": 4,
+     "volume": 68719881883,
+     "lll_basis": [
+      [
+       -255,
+       28,
+       54,
+       199
+      ],
+      [
+       -52,
+       -162,
+       444,
+       -365
+      ],
+      [
+       -463,
+       -33,
+       -193,
+       -361
+      ],
+      [
+       183,
+       517,
+       416,
+       -125
+      ]
+     ],
+     "lll_first_norm2": 108326,
+     "shortest_vector": [
+      -255,
+      28,
+      54,
+      199
+     ],
+     "shortest_norm2": 108326,
+     "gh": 247.7783871108358,
+     "lambda_over_gh": 1.3283206732369135,
+     "lambda_over_root": 0.6428294313937846,
+     "hermite_invariant": 0.4132296778660563,
+     "name": "AUG_4"
+    },
+    "ORD3_power": {
+     "d": 3,
+     "volume": 68719881883,
+     "lll_basis": [
+      [
+       -1981,
+       285,
+       -2859
+      ],
+      [
+       4127,
+       2335,
+       -808
+      ],
+      [
+       -3055,
+       2528,
+       2612
+      ]
+     ],
+     "lll_first_norm2": 12179467,
+     "shortest_vector": [
+      -1981,
+      285,
+      -2859
+     ],
+     "shortest_norm2": 12179467,
+     "gh": 1716.6598653753158,
+     "lambda_over_gh": 2.0329649347161864,
+     "lambda_over_root": 0.8520269659971741,
+     "hermite_invariant": 0.7259499507863497,
+     "name": "ORD3_power"
+    },
+    "CTRL3_random": {
+     "d": 3,
+     "volume": 68719881883,
+     "lll_basis": [
+      [
+       -892,
+       1812,
+       -1943
+      ],
+      [
+       -1538,
+       -3271,
+       -1004
+      ],
+      [
+       5441,
+       89,
+       -4282
+      ]
+     ],
+     "lll_first_norm2": 7854257,
+     "shortest_vector": [
+      -892,
+      1812,
+      -1943
+     ],
+     "shortest_norm2": 7854257,
+     "gh": 1716.6598653753158,
+     "lambda_over_gh": 1.6325567999880486,
+     "lambda_over_root": 0.68421367892706,
+     "hermite_invariant": 0.46814835843090197,
+     "name": "CTRL3_random"
+    },
+    "CTRL4_random": {
+     "d": 4,
+     "volume": 68719881883,
+     "lll_basis": [
+      [
+       -227,
+       268,
+       155,
+       -147
+      ],
+      [
+       -370,
+       -199,
+       72,
+       218
+      ],
+      [
+       -78,
+       -484,
+       256,
+       -265
+      ],
+      [
+       -323,
+       -35,
+       -518,
+       -144
+      ]
+     ],
+     "lll_first_norm2": 168987,
+     "shortest_vector": [
+      -227,
+      268,
+      155,
+      -147
+     ],
+     "shortest_norm2": 168987,
+     "gh": 247.7783871108358,
+     "lambda_over_gh": 1.6590643313277678,
+     "lambda_over_root": 0.8028899965504962,
+     "hermite_invariant": 0.6446323465608557,
+     "name": "CTRL4_random"
+    }
+   }
+  },
+  {
+   "curve": {
+    "k": 36,
+    "c": 489,
+    "p": 68719476247,
+    "b": 3,
+    "r": 68719300873,
+    "t": 175375,
+    "point": [
+     1,
+     2
+    ],
+    "beta": 26084208668,
+    "lam": 8931357878,
+    "B": 175863,
+    "s": 175863,
+    "p_bits": 36,
+    "r_bits": 36,
+    "s_abs_bits": 18,
+    "canonical_bits": 18,
+    "hasse_bound": 524775,
+    "phiP": [
+     26084208668,
+     2
+    ]
+   },
+   "lattices": {
+    "GLV_2": {
+     "d": 2,
+     "volume": 68719300873,
+     "lll_basis": [
+      [
+       54944,
+       -230317
+      ],
+      [
+       285261,
+       54944
+      ]
+     ],
+     "lll_first_norm2": 56064763625,
+     "shortest_vector": [
+      54944,
+      -230317
+     ],
+     "shortest_norm2": 56064763625,
+     "gh": 89705.1112098207,
+     "lambda_over_gh": 2.6395373320810074,
+     "lambda_over_root": 0.9032451358580169,
+     "hermite_invariant": 0.8158517754511673,
+     "name": "GLV_2"
+    },
+    "AUG_3": {
+     "d": 3,
+     "volume": 68719300873,
+     "lll_basis": [
+      [
+       2557,
+       1031,
+       889
+      ],
+      [
+       1528,
+       -3347,
+       2041
+      ],
+      [
+       3463,
+       -400,
+       -4893
+      ]
+     ],
+     "lll_first_norm2": 8391531,
+     "shortest_vector": [
+      2557,
+      1031,
+      889
+     ],
+     "shortest_norm2": 8391531,
+     "gh": 1716.655027380197,
+     "lambda_over_gh": 1.6874758721365153,
+     "lambda_over_root": 0.7072305689968195,
+     "hermite_invariant": 0.5001750777235648,
+     "name": "AUG_3"
+    },
+    "AUG_4": {
+     "d": 4,
+     "volume": 68719300873,
+     "lll_basis": [
+      [
+       192,
+       -135,
+       -226,
+       -61
+      ],
+      [
+       -31,
+       -333,
+       104,
+       -346
+      ],
+      [
+       443,
+       8,
+       477,
+       151
+      ],
+      [
+       -295,
+       -373,
+       -172,
+       481
+      ]
+     ],
+     "lll_first_norm2": 109886,
+     "shortest_vector": [
+      192,
+      -135,
+      -226,
+      -61
+     ],
+     "shortest_norm2": 109886,
+     "gh": 247.7778633825741,
+     "lambda_over_gh": 1.3378538683517116,
+     "lambda_over_root": 0.6474429396516046,
+     "hermite_invariant": 0.41918236010471127,
+     "name": "AUG_4"
+    },
+    "ORD3_power": {
+     "d": 3,
+     "volume": 68719300873,
+     "lll_basis": [
+      [
+       692,
+       -707,
+       -1642
+      ],
+      [
+       2643,
+       1402,
+       -60
+      ],
+      [
+       6185,
+       -8508,
+       6217
+      ]
+     ],
+     "lll_first_norm2": 3674877,
+     "shortest_vector": [
+      692,
+      -707,
+      -1642
+     ],
+     "shortest_norm2": 3674877,
+     "gh": 1716.655027380197,
+     "lambda_over_gh": 1.1167047773323087,
+     "lambda_over_root": 0.4680172132323701,
+     "hermite_invariant": 0.2190401118817938,
+     "name": "ORD3_power"
+    },
+    "CTRL3_random": {
+     "d": 3,
+     "volume": 68719300873,
+     "lll_basis": [
+      [
+       2441,
+       315,
+       -2534
+      ],
+      [
+       -1935,
+       3436,
+       658
+      ],
+      [
+       2577,
+       2712,
+       4091
+      ]
+     ],
+     "lll_first_norm2": 12478862,
+     "shortest_vector": [
+      2441,
+      315,
+      -2534
+     ],
+     "shortest_norm2": 12478862,
+     "gh": 1716.655027380197,
+     "lambda_over_gh": 2.0578061521435465,
+     "lambda_over_root": 0.8624380590538602,
+     "hermite_invariant": 0.7437994057045896,
+     "name": "CTRL3_random"
+    },
+    "CTRL4_random": {
+     "d": 4,
+     "volume": 68719300873,
+     "lll_basis": [
+      [
+       -45,
+       -142,
+       151,
+       -66
+      ],
+      [
+       118,
+       -319,
+       -275,
+       -41
+      ],
+      [
+       -337,
+       255,
+       -43,
+       -643
+      ],
+      [
+       873,
+       63,
+       185,
+       -334
+      ]
+     ],
+     "lll_first_norm2": 49346,
+     "shortest_vector": [
+      -45,
+      -142,
+      151,
+      -66
+     ],
+     "shortest_norm2": 49346,
+     "gh": 247.7778633825741,
+     "lambda_over_gh": 0.8965272067386897,
+     "lambda_over_root": 0.43386667553136915,
+     "hermite_invariant": 0.18824029213664237,
+     "name": "CTRL4_random"
+    },
+    "CYC4_m8": {
+     "d": 4,
+     "volume": 68719300873,
+     "lll_basis": [
+      [
+       498,
+       -264,
+       207,
+       -34
+      ],
+      [
+       -34,
+       -498,
+       264,
+       -207
+      ],
+      [
+       -173,
+       532,
+       234,
+       -57
+      ],
+      [
+       -264,
+       207,
+       -34,
+       -498
+      ]
+     ],
+     "lll_first_norm2": 361705,
+     "shortest_vector": [
+      498,
+      -264,
+      207,
+      -34
+     ],
+     "shortest_norm2": 361705,
+     "gh": 247.7778633825741,
+     "lambda_over_gh": 2.4272513564726186,
+     "lambda_over_root": 1.174647538631506,
+     "hermite_invariant": 1.3797968400130551,
+     "name": "CYC4_m8"
+    }
+   }
+  },
+  {
+   "curve": {
+    "k": 40,
+    "c": 789,
+    "p": 1099511626987,
+    "b": 11,
+    "r": 1099509643963,
+    "t": 1983025,
+    "point": [
+     3,
+     263841980912
+    ],
+    "beta": 960335059614,
+    "lam": 1028319576708,
+    "B": 1983813,
+    "s": 1983813,
+    "p_bits": 40,
+    "r_bits": 40,
+    "s_abs_bits": 21,
+    "canonical_bits": 21,
+    "hasse_bound": 2097939,
+    "phiP": [
+     681981924868,
+     263841980912
+    ]
+   },
+   "lattices": {
+    "GLV_2": {
+     "d": 2,
+     "volume": 1099509643963,
+     "lll_basis": [
+      [
+       794522,
+       -393979
+      ],
+      [
+       393979,
+       1188501
+      ]
+     ],
+     "lll_first_norm2": 786484660925,
+     "shortest_vector": [
+      794522,
+      -393979
+     ],
+     "shortest_norm2": 786484660925,
+     "gh": 358820.58027208474,
+     "lambda_over_gh": 2.471540800463421,
+     "lambda_over_root": 0.8457570116400618,
+     "hermite_invariant": 0.7153049227383278,
+     "name": "GLV_2"
+    },
+    "AUG_3": {
+     "d": 3,
+     "volume": 1099509643963,
+     "lll_basis": [
+      [
+       -3153,
+       -757,
+       -7515
+      ],
+      [
+       -2642,
+       -8201,
+       4980
+      ],
+      [
+       -10045,
+       7460,
+       7432
+      ]
+     ],
+     "lll_first_norm2": 66989683,
+     "shortest_vector": [
+      -3153,
+      -757,
+      -7515
+     ],
+     "shortest_norm2": 66989683,
+     "gh": 4325.700697266537,
+     "lambda_over_gh": 1.8921148524453208,
+     "lambda_over_root": 0.7929959093329076,
+     "hermite_invariant": 0.6288425122187251,
+     "name": "AUG_3"
+    },
+    "AUG_4": {
+     "d": 4,
+     "volume": 1099509643963,
+     "lll_basis": [
+      [
+       -165,
+       247,
+       7,
+       523
+      ],
+      [
+       -653,
+       -232,
+       416,
+       -328
+      ],
+      [
+       -247,
+       -649,
+       -1333,
+       88
+      ],
+      [
+       794,
+       -997,
+       432,
+       743
+      ]
+     ],
+     "lll_first_norm2": 361812,
+     "shortest_vector": [
+      -165,
+      247,
+      7,
+      523
+     ],
+     "shortest_norm2": 361812,
+     "gh": 495.55582028614907,
+     "lambda_over_gh": 1.2138049439843603,
+     "lambda_over_root": 0.5874105234416278,
+     "hermite_invariant": 0.34505112304996705,
+     "name": "AUG_4"
+    },
+    "ORD3_power": {
+     "d": 3,
+     "volume": 1099509643963,
+     "lll_basis": [
+      [
+       -4041,
+       -2282,
+       -2294
+      ],
+      [
+       5825,
+       -1287,
+       -12466
+      ],
+      [
+       -3316,
+       13428,
+       -8603
+      ]
+     ],
+     "lll_first_norm2": 26799641,
+     "shortest_vector": [
+      -4041,
+      -2282,
+      -2294
+     ],
+     "shortest_norm2": 26799641,
+     "gh": 4325.700697266537,
+     "lambda_over_gh": 1.1967626359177164,
+     "lambda_over_root": 0.5015699091937879,
+     "hermite_invariant": 0.2515723738086646,
+     "name": "ORD3_power"
+    },
+    "CTRL3_random": {
+     "d": 3,
+     "volume": 1099509643963,
+     "lll_basis": [
+      [
+       3054,
+       -1023,
+       7951
+      ],
+      [
+       -10288,
+       -2866,
+       -681
+      ],
+      [
+       -2095,
+       -13103,
+       -5402
+      ]
+     ],
+     "lll_first_norm2": 73591846,
+     "shortest_vector": [
+      3054,
+      -1023,
+      7951
+     ],
+     "shortest_norm2": 73591846,
+     "gh": 4325.700697266537,
+     "lambda_over_gh": 1.9831628666092809,
+     "lambda_over_root": 0.8311546409192035,
+     "hermite_invariant": 0.6908180371215301,
+     "name": "CTRL3_random"
+    },
+    "CTRL4_random": {
+     "d": 4,
+     "volume": 1099509643963,
+     "lll_basis": [
+      [
+       -38,
+       306,
+       -363,
+       -118
+      ],
+      [
+       165,
+       174,
+       -454,
+       808
+      ],
+      [
+       -987,
+       -424,
+       -302,
+       -223
+      ],
+      [
+       -922,
+       1437,
+       1329,
+       567
+      ]
+     ],
+     "lll_first_norm2": 240773,
+     "shortest_vector": [
+      -38,
+      306,
+      -363,
+      -118
+     ],
+     "shortest_norm2": 240773,
+     "gh": 495.55582028614907,
+     "lambda_over_gh": 0.9901735264751429,
+     "lambda_over_root": 0.479186011201731,
+     "hermite_invariant": 0.22961923333142548,
+     "name": "CTRL4_random"
+    }
+   }
+  },
+  {
+   "curve": {
+    "k": 40,
+    "c": 1005,
+    "p": 1099511626771,
+    "b": 2,
+    "r": 1099510182553,
+    "t": 1444219,
+    "point": [
+     4,
+     1034432963889
+    ],
+    "beta": 676245569431,
+    "lam": 501583758620,
+    "B": 1445223,
+    "s": 1445223,
+    "p_bits": 40,
+    "r_bits": 40,
+    "s_abs_bits": 21,
+    "canonical_bits": 21,
+    "hasse_bound": 2098155,
+    "phiP": [
+     505959024182,
+     1034432963889
+    ]
+   },
+   "lattices": {
+    "GLV_2": {
+     "d": 2,
+     "volume": 1099510182553,
+     "lll_basis": [
+      [
+       877929,
+       -283144
+      ],
+      [
+       -283144,
+       -1161073
+      ]
+     ],
+     "lll_first_norm2": 850929853777,
+     "shortest_vector": [
+      877929,
+      -283144
+     ],
+     "shortest_norm2": 850929853777,
+     "gh": 358820.6681554215,
+     "lambda_over_gh": 2.5708067393268568,
+     "lambda_over_root": 0.8797256452127071,
+     "hermite_invariant": 0.773917210844914,
+     "name": "GLV_2"
+    },
+    "AUG_3": {
+     "d": 3,
+     "volume": 1099510182553,
+     "lll_basis": [
+      [
+       1688,
+       4816,
+       -2429
+      ],
+      [
+       9114,
+       2705,
+       7956
+      ],
+      [
+       6885,
+       -9176,
+       -11801
+      ]
+     ],
+     "lll_first_norm2": 31943241,
+     "shortest_vector": [
+      1688,
+      4816,
+      -2429
+     ],
+     "shortest_norm2": 31943241,
+     "gh": 4325.701403574957,
+     "lambda_over_gh": 1.3065708104606881,
+     "lambda_over_root": 0.5475911288419261,
+     "hermite_invariant": 0.29985604438637486,
+     "name": "AUG_3"
+    },
+    "AUG_4": {
+     "d": 4,
+     "volume": 1099510182553,
+     "lll_basis": [
+      [
+       -262,
+       189,
+       -527,
+       52
+      ],
+      [
+       -612,
+       -370,
+       -93,
+       -247
+      ],
+      [
+       613,
+       -318,
+       -354,
+       -738
+      ],
+      [
+       -763,
+       1591,
+       1056,
+       -1108
+      ]
+     ],
+     "lll_first_norm2": 384798,
+     "shortest_vector": [
+      -262,
+      189,
+      -527,
+      52
+     ],
+     "shortest_norm2": 384798,
+     "gh": 495.55588097260187,
+     "lambda_over_gh": 1.251767779420892,
+     "lambda_over_root": 0.605782313032385,
+     "hermite_invariant": 0.3669722107828664,
+     "name": "AUG_4"
+    },
+    "ORD3_power": {
+     "d": 3,
+     "volume": 1099510182553,
+     "lll_basis": [
+      [
+       2223,
+       -1639,
+       5769
+      ],
+      [
+       -3918,
+       7197,
+       1126
+      ],
+      [
+       -18913,
+       -8831,
+       6018
+      ]
+     ],
+     "lll_first_norm2": 40909411,
+     "shortest_vector": [
+      2223,
+      -1639,
+      5769
+     ],
+     "shortest_norm2": 40909411,
+     "gh": 4325.701403574957,
+     "lambda_over_gh": 1.4786148919088107,
+     "lambda_over_root": 0.6196957648987593,
+     "hermite_invariant": 0.3840228410334584,
+     "name": "ORD3_power"
+    },
+    "CTRL3_random": {
+     "d": 3,
+     "volume": 1099510182553,
+     "lll_basis": [
+      [
+       8195,
+       3617,
+       -3555
+      ],
+      [
+       -1597,
+       5071,
+       9576
+      ],
+      [
+       -6397,
+       5784,
+       -7216
+      ]
+     ],
+     "lll_first_norm2": 92878739,
+     "shortest_vector": [
+      8195,
+      3617,
+      -3555
+     ],
+     "shortest_norm2": 92878739,
+     "gh": 4325.701403574957,
+     "lambda_over_gh": 2.2279303911991843,
+     "lambda_over_root": 0.9337380784343661,
+     "hermite_invariant": 0.8718667991183024,
+     "name": "CTRL3_random"
+    },
+    "CTRL4_random": {
+     "d": 4,
+     "volume": 1099510182553,
+     "lll_basis": [
+      [
+       -214,
+       -99,
+       -22,
+       204
+      ],
+      [
+       -173,
+       -310,
+       -118,
+       -446
+      ],
+      [
+       734,
+       -1179,
+       267,
+       100
+      ],
+      [
+       1274,
+       -500,
+       -4133,
+       609
+      ]
+     ],
+     "lll_first_norm2": 97697,
+     "shortest_vector": [
+      -214,
+      -99,
+      -22,
+      204
+     ],
+     "shortest_norm2": 97697,
+     "gh": 495.55588097260187,
+     "lambda_over_gh": 0.6307365227636875,
+     "lambda_over_root": 0.30523954678762927,
+     "hermite_invariant": 0.09317118092311732,
+     "name": "CTRL4_random"
+    },
+    "CYC4_m8": {
+     "d": 4,
+     "volume": 1099510182553,
+     "lll_basis": [
+      [
+       947,
+       -254,
+       -382,
+       96
+      ],
+      [
+       -96,
+       947,
+       -254,
+       -382
+      ],
+      [
+       -382,
+       96,
+       -947,
+       254
+      ],
+      [
+       254,
+       382,
+       -96,
+       947
+      ]
+     ],
+     "lll_first_norm2": 1116465,
+     "shortest_vector": [
+      947,
+      -254,
+      -382,
+      96
+     ],
+     "shortest_norm2": 1116465,
+     "gh": 495.55588097260187,
+     "lambda_over_gh": 2.132209735692678,
+     "lambda_over_root": 1.031864669144657,
+     "hermite_invariant": 1.0647446954290118,
+     "name": "CYC4_m8"
+    }
+   }
+  },
+  {
+   "curve": {
+    "k": 44,
+    "c": 117,
+    "p": 17592186044299,
+    "b": 3,
+    "r": 17592178522273,
+    "t": 7522027,
+    "point": [
+     1,
+     17592186044297
+    ],
+    "beta": 5554484776294,
+    "lam": 16361277387360,
+    "B": 7522143,
+    "s": 7522143,
+    "p_bits": 44,
+    "r_bits": 44,
+    "s_abs_bits": 23,
+    "canonical_bits": 23,
+    "hasse_bound": 8388723,
+    "phiP": [
+     5554484776294,
+     17592186044297
+    ]
+   },
+   "lattices": {
+    "GLV_2": {
+     "d": 2,
+     "volume": 17592178522273,
+     "lll_basis": [
+      [
+       -2143817,
+       2689104
+      ],
+      [
+       4832921,
+       2143817
+      ]
+     ],
+     "lll_first_norm2": 11827231652305,
+     "shortest_vector": [
+      -2143817,
+      2689104
+     ],
+     "shortest_norm2": 11827231652305,
+     "gh": 1435283.30905423,
+     "lambda_over_gh": 2.396094361165629,
+     "lambda_over_root": 0.8199393698566775,
+     "hermite_invariant": 0.6723005702409653,
+     "name": "GLV_2"
+    },
+    "AUG_3": {
+     "d": 3,
+     "volume": 17592178522273,
+     "lll_basis": [
+      [
+       -5359,
+       11834,
+       21299
+      ],
+      [
+       -3118,
+       28427,
+       -2196
+      ],
+      [
+       28011,
+       -2887,
+       1128
+      ]
+     ],
+     "lll_first_norm2": 622409838,
+     "shortest_vector": [
+      -5359,
+      11834,
+      21299
+     ],
+     "shortest_norm2": 622409838,
+     "gh": 10900.087730055326,
+     "lambda_over_gh": 2.2888020348856997,
+     "lambda_over_root": 0.9592497245035213,
+     "hermite_invariant": 0.9201600339600817,
+     "name": "AUG_3"
+    },
+    "AUG_4": {
+     "d": 4,
+     "volume": 17592178522273,
+     "lll_basis": [
+      [
+       -466,
+       1214,
+       257,
+       767
+      ],
+      [
+       -1259,
+       -305,
+       -937,
+       1080
+      ],
+      [
+       -1391,
+       81,
+       181,
+       -1855
+      ],
+      [
+       286,
+       431,
+       -2664,
+       -1030
+      ]
+     ],
+     "lll_first_norm2": 2345290,
+     "shortest_vector": [
+      -466,
+      1214,
+      257,
+      767
+     ],
+     "shortest_norm2": 2345290,
+     "gh": 991.1119816843959,
+     "lambda_over_gh": 1.5451674450932602,
+     "lambda_over_root": 0.7477705723852197,
+     "hermite_invariant": 0.5591608289253192,
+     "name": "AUG_4"
+    },
+    "ORD3_power": {
+     "d": 3,
+     "volume": 17592178522273,
+     "lll_basis": [
+      [
+       9122,
+       12819,
+       10922
+      ],
+      [
+       -22769,
+       8980,
+       171
+      ],
+      [
+       12052,
+       25963,
+       -26591
+      ]
+     ],
+     "lll_first_norm2": 366827729,
+     "shortest_vector": [
+      9122,
+      12819,
+      10922
+     ],
+     "shortest_norm2": 366827729,
+     "gh": 10900.087730055326,
+     "lambda_over_gh": 1.7571186370909253,
+     "lambda_over_root": 0.736418241009492,
+     "hermite_invariant": 0.5423118256915144,
+     "name": "ORD3_power"
+    },
+    "CTRL3_random": {
+     "d": 3,
+     "volume": 17592178522273,
+     "lll_basis": [
+      [
+       -10380,
+       -4472,
+       1659
+      ],
+      [
+       3100,
+       1811,
+       20581
+      ],
+      [
+       33013,
+       -66272,
+       -8923
+      ]
+     ],
+     "lll_first_norm2": 130495465,
+     "shortest_vector": [
+      -10380,
+      -4472,
+      1659
+     ],
+     "shortest_norm2": 130495465,
+     "gh": 10900.087730055326,
+     "lambda_over_gh": 1.0480155250508,
+     "lambda_over_root": 0.4392291637099131,
+     "hermite_invariant": 0.19292225825330972,
+     "name": "CTRL3_random"
+    },
+    "CTRL4_random": {
+     "d": 4,
+     "volume": 17592178522273,
+     "lll_basis": [
+      [
+       -61,
+       -146,
+       1097,
+       526
+      ],
+      [
+       943,
+       -50,
+       -314,
+       2031
+      ],
+      [
+       2392,
+       -77,
+       238,
+       92
+      ],
+      [
+       -763,
+       2975,
+       597,
+       401
+      ]
+     ],
+     "lll_first_norm2": 1505122,
+     "shortest_vector": [
+      -61,
+      -146,
+      1097,
+      526
+     ],
+     "shortest_norm2": 1505122,
+     "gh": 991.1119816843959,
+     "lambda_over_gh": 1.2378360465724383,
+     "lambda_over_root": 0.5990401700500899,
+     "hermite_invariant": 0.3588491253336407,
+     "name": "CTRL4_random"
+    },
+    "CYC4_m8": {
+     "d": 4,
+     "volume": 17592178522273,
+     "lll_basis": [
+      [
+       639,
+       -836,
+       1965,
+       187
+      ],
+      [
+       -836,
+       1965,
+       187,
+       -639
+      ],
+      [
+       1965,
+       187,
+       -639,
+       836
+      ],
+      [
+       -187,
+       639,
+       -836,
+       1965
+      ]
+     ],
+     "lll_first_norm2": 5003411,
+     "shortest_vector": [
+      639,
+      -836,
+      1965,
+      187
+     ],
+     "shortest_norm2": 5003411,
+     "gh": 991.1119816843959,
+     "lambda_over_gh": 2.2568898485591906,
+     "lambda_over_root": 1.0922025436315341,
+     "hermite_invariant": 1.1929063963151936,
+     "name": "CYC4_m8"
+    }
+   }
+  },
+  {
+   "curve": {
+    "k": 44,
+    "c": 609,
+    "p": 17592186043807,
+    "b": 6,
+    "r": 17592191684719,
+    "t": -5640911,
+    "point": [
+     3,
+     273564570153
+    ],
+    "beta": 7246569972111,
+    "lam": 1304231170123,
+    "B": 17592186044416,
+    "s": -5640303,
+    "p_bits": 44,
+    "r_bits": 45,
+    "s_abs_bits": 23,
+    "canonical_bits": 45,
+    "hasse_bound": 8389215,
+    "phiP": [
+     4147523872526,
+     273564570153
+    ]
+   },
+   "lattices": {
+    "GLV_2": {
+     "d": 2,
+     "volume": 17592191684719,
+     "lll_basis": [
+      [
+       3584637,
+       -1028138
+      ],
+      [
+       1028138,
+       4612775
+      ]
+     ],
+     "lll_first_norm2": 13906690168813,
+     "shortest_vector": [
+      3584637,
+      -1028138
+     ],
+     "shortest_norm2": 13906690168813,
+     "gh": 1435283.8459927193,
+     "lambda_over_gh": 2.5982090584084485,
+     "lambda_over_root": 0.8891026716789946,
+     "hermite_invariant": 0.7905035607867259,
+     "name": "GLV_2"
+    },
+    "AUG_3": {
+     "d": 3,
+     "volume": 17592191684719,
+     "lll_basis": [
+      [
+       -6835,
+       -11236,
+       -8112
+      ],
+      [
+       -23797,
+       5908,
+       3155
+      ],
+      [
+       775,
+       -33411,
+       33895
+      ]
+     ],
+     "lll_first_norm2": 238769465,
+     "shortest_vector": [
+      -6835,
+      -11236,
+      -8112
+     ],
+     "shortest_norm2": 238769465,
+     "gh": 10900.090448531988,
+     "lambda_over_gh": 1.4176182365728998,
+     "lambda_over_root": 0.5941317257486758,
+     "hermite_invariant": 0.35299250754109973,
+     "name": "AUG_3"
+    },
+    "AUG_4": {
+     "d": 4,
+     "volume": 17592191684719,
+     "lll_basis": [
+      [
+       -605,
+       568,
+       1408,
+       585
+      ],
+      [
+       1492,
+       -125,
+       1265,
+       343
+      ],
+      [
+       352,
+       273,
+       515,
+       -2086
+      ],
+      [
+       -1082,
+       -1988,
+       1067,
+       -576
+      ]
+     ],
+     "lll_first_norm2": 3013338,
+     "shortest_vector": [
+      -605,
+      568,
+      1408,
+      585
+     ],
+     "shortest_norm2": 3013338,
+     "gh": 991.1121670715307,
+     "lambda_over_gh": 1.7514636022153718,
+     "lambda_over_root": 0.8476058335939245,
+     "hermite_invariant": 0.7184356491424517,
+     "name": "AUG_4"
+    },
+    "ORD3_power": {
+     "d": 3,
+     "volume": 17592191684719,
+     "lll_basis": [
+      [
+       -6399,
+       11990,
+       2943
+      ],
+      [
+       -16072,
+       -8017,
+       -407
+      ],
+      [
+       -334,
+       -11092,
+       69855
+      ]
+     ],
+     "lll_first_norm2": 193368550,
+     "shortest_vector": [
+      -6399,
+      11990,
+      2943
+     ],
+     "shortest_norm2": 193368550,
+     "gh": 10900.090448531988,
+     "lambda_over_gh": 1.2757418971445063,
+     "lambda_over_root": 0.5346705589741317,
+     "hermite_invariant": 0.28587260663371056,
+     "name": "ORD3_power"
+    },
+    "CTRL3_random": {
+     "d": 3,
+     "volume": 17592191684719,
+     "lll_basis": [
+      [
+       10903,
+       -17640,
+       -13050
+      ],
+      [
+       3798,
+       23005,
+       -15893
+      ],
+      [
+       -29284,
+       -3946,
+       -323
+      ]
+     ],
+     "lll_first_norm2": 600347509,
+     "shortest_vector": [
+      10903,
+      -17640,
+      -13050
+     ],
+     "shortest_norm2": 600347509,
+     "gh": 10900.090448531988,
+     "lambda_over_gh": 2.247870328643153,
+     "lambda_over_root": 0.9420950176576831,
+     "hermite_invariant": 0.8875430222954301,
+     "name": "CTRL3_random"
+    },
+    "CTRL4_random": {
+     "d": 4,
+     "volume": 17592191684719,
+     "lll_basis": [
+      [
+       1136,
+       12,
+       -1188,
+       -211
+      ],
+      [
+       -283,
+       1609,
+       -354,
+       576
+      ],
+      [
+       -1192,
+       -1354,
+       -1283,
+       380
+      ],
+      [
+       -1043,
+       882,
+       -381,
+       -2430
+      ]
+     ],
+     "lll_first_norm2": 2746505,
+     "shortest_vector": [
+      1136,
+      12,
+      -1188,
+      -211
+     ],
+     "shortest_norm2": 2746505,
+     "gh": 991.1121670715307,
+     "lambda_over_gh": 1.672119799413718,
+     "lambda_over_root": 0.809208078693884,
+     "hermite_invariant": 0.6548177146234473,
+     "name": "CTRL4_random"
+    }
+   }
+  },
+  {
+   "curve": {
+    "k": 48,
+    "c": 513,
+    "p": 281474976710143,
+    "b": 5,
+    "r": 281474965731367,
+    "t": 10978777,
+    "point": [
+     3,
+     208469848170238
+    ],
+    "beta": 250391575663873,
+    "lam": 169928142579125,
+    "B": 10979289,
+    "s": 10979289,
+    "p_bits": 48,
+    "r_bits": 48,
+    "s_abs_bits": 24,
+    "canonical_bits": 24,
+    "hasse_bound": 33554943,
+    "phiP": [
+     188224773571333,
+     208469848170238
+    ]
+   },
+   "lattices": {
+    "GLV_2": {
+     "d": 2,
+     "volume": 281474965731367,
+     "lll_basis": [
+      [
+       3663783,
+       -14642558
+      ],
+      [
+       18306341,
+       3663783
+      ]
+     ],
+     "lll_first_norm2": 227827810654453,
+     "shortest_vector": [
+      3663783,
+      -14642558
+     ],
+     "shortest_norm2": 227827810654453,
+     "gh": 5741134.351656483,
+     "lambda_over_gh": 2.629091240526583,
+     "lambda_over_root": 0.8996705012921088,
+     "hermite_invariant": 0.8094070108951943,
+     "name": "GLV_2"
+    },
+    "AUG_3": {
+     "d": 3,
+     "volume": 281474965731367,
+     "lll_basis": [
+      [
+       34124,
+       12574,
+       7
+      ],
+      [
+       -6095,
+       11711,
+       -42810
+      ],
+      [
+       49206,
+       -157903,
+       -51060
+      ]
+     ],
+     "lll_first_norm2": 1322552901,
+     "shortest_vector": [
+      34124,
+      12574,
+      7
+     ],
+     "shortest_norm2": 1322552901,
+     "gh": 27466.503511222494,
+     "lambda_over_gh": 1.3240462298892453,
+     "lambda_over_root": 0.5549151747912578,
+     "hermite_invariant": 0.3079308512136123,
+     "name": "AUG_3"
+    },
+    "AUG_4": {
+     "d": 4,
+     "volume": 281474965731367,
+     "lll_basis": [
+      [
+       851,
+       -1365,
+       -2926,
+       731
+      ],
+      [
+       230,
+       1269,
+       -1612,
+       -2891
+      ],
+      [
+       1703,
+       3080,
+       -922,
+       2257
+      ],
+      [
+       -5757,
+       -413,
+       -877,
+       776
+      ]
+     ],
+     "lll_first_norm2": 11683263,
+     "shortest_vector": [
+      851,
+      -1365,
+      -2926,
+      731
+     ],
+     "shortest_norm2": 11683263,
+     "gh": 1982.2241559310294,
+     "lambda_over_gh": 1.7243654488532163,
+     "lambda_over_root": 0.8344919139895812,
+     "hermite_invariant": 0.6963767545139947,
+     "name": "AUG_4"
+    },
+    "ORD3_power": {
+     "d": 3,
+     "volume": 281474965731367,
+     "lll_basis": [
+      [
+       22826,
+       15007,
+       -10587
+      ],
+      [
+       -49322,
+       67980,
+       -1833
+      ],
+      [
+       -35321,
+       -38502,
+       -102671
+      ]
+     ],
+     "lll_first_norm2": 858320894,
+     "shortest_vector": [
+      22826,
+      15007,
+      -10587
+     ],
+     "shortest_norm2": 858320894,
+     "gh": 27466.503511222494,
+     "lambda_over_gh": 1.0666488393030178,
+     "lambda_over_root": 0.44703848985109673,
+     "hermite_invariant": 0.19984341140834916,
+     "name": "ORD3_power"
+    },
+    "CTRL3_random": {
+     "d": 3,
+     "volume": 281474965731367,
+     "lll_basis": [
+      [
+       -26432,
+       12458,
+       -40987
+      ],
+      [
+       42111,
+       6653,
+       -34044
+      ],
+      [
+       -16723,
+       -107260,
+       3864
+      ]
+     ],
+     "lll_first_norm2": 2533786557,
+     "shortest_vector": [
+      -26432,
+      12458,
+      -40987
+     ],
+     "shortest_norm2": 2533786557,
+     "gh": 27466.503511222494,
+     "lambda_over_gh": 1.8326588845623524,
+     "lambda_over_root": 0.768077580904964,
+     "hermite_invariant": 0.5899431702888216,
+     "name": "CTRL3_random"
+    },
+    "CTRL4_random": {
+     "d": 4,
+     "volume": 281474965731367,
+     "lll_basis": [
+      [
+       -1990,
+       -107,
+       1430,
+       2938
+      ],
+      [
+       -3855,
+       -633,
+       -252,
+       -722
+      ],
+      [
+       -703,
+       3820,
+       -2505,
+       -553
+      ],
+      [
+       2020,
+       -3563,
+       -2297,
+       2174
+      ]
+     ],
+     "lll_first_norm2": 14648293,
+     "shortest_vector": [
+      -1990,
+      -107,
+      1430,
+      2938
+     ],
+     "shortest_norm2": 14648293,
+     "gh": 1982.2241559310294,
+     "lambda_over_gh": 1.930815359201172,
+     "lambda_over_root": 0.9344015827571953,
+     "hermite_invariant": 0.8731063178591517,
+     "name": "CTRL4_random"
+    }
+   }
+  },
+  {
+   "curve": {
+    "k": 48,
+    "c": 549,
+    "p": 281474976710107,
+    "b": 34,
+    "r": 281474977798999,
+    "t": -1088891,
+    "point": [
+     2,
+     227603929855996
+    ],
+    "beta": 232243720078943,
+    "lam": 208030190187033,
+    "B": 281474976710656,
+    "s": -1088343,
+    "p_bits": 48,
+    "r_bits": 49,
+    "s_abs_bits": 21,
+    "canonical_bits": 49,
+    "hasse_bound": 33554979,
+    "phiP": [
+     183012463447779,
+     227603929855996
+    ]
+   },
+   "lattices": {
+    "GLV_2": {
+     "d": 2,
+     "volume": 281474977798999,
+     "lll_basis": [
+      [
+       9136782,
+       -10225675
+      ],
+      [
+       -19362457,
+       -9136782
+      ]
+     ],
+     "lll_first_norm2": 188045214521149,
+     "shortest_vector": [
+      9136782,
+      -10225675
+     ],
+     "shortest_norm2": 188045214521149,
+     "gh": 5741134.474725856,
+     "lambda_over_gh": 2.3885449759072364,
+     "lambda_over_root": 0.8173559832038408,
+     "hermite_invariant": 0.6680708032791174,
+     "name": "GLV_2"
+    },
+    "AUG_3": {
+     "d": 3,
+     "volume": 281474977798999,
+     "lll_basis": [
+      [
+       -5297,
+       -16288,
+       41327
+      ],
+      [
+       71829,
+       -10363,
+       -5463
+      ],
+      [
+       -44017,
+       -80685,
+       -17578
+      ]
+     ],
+     "lll_first_norm2": 2001278082,
+     "shortest_vector": [
+      -5297,
+      -16288,
+      41327
+     ],
+     "shortest_norm2": 2001278082,
+     "gh": 27466.50390374485,
+     "lambda_over_gh": 1.6287346513333627,
+     "lambda_over_root": 0.6826117950646132,
+     "hermite_invariant": 0.4659588627613336,
+     "name": "AUG_3"
+    },
+    "AUG_4": {
+     "d": 4,
+     "volume": 281474977798999,
+     "lll_basis": [
+      [
+       143,
+       63,
+       -1285,
+       1530
+      ],
+      [
+       2662,
+       361,
+       -87,
+       284
+      ],
+      [
+       725,
+       -4892,
+       2301,
+       2742
+      ],
+      [
+       798,
+       -4888,
+       -5829,
+       -4139
+      ]
+     ],
+     "lll_first_norm2": 4016543,
+     "shortest_vector": [
+      143,
+      63,
+      -1285,
+      1530
+     ],
+     "shortest_norm2": 4016543,
+     "gh": 1982.2241771769252,
+     "lambda_over_gh": 1.0110518809062876,
+     "lambda_over_root": 0.4892899122986742,
+     "hermite_invariant": 0.2394046182772443,
+     "name": "AUG_4"
+    },
+    "ORD3_power": {
+     "d": 3,
+     "volume": 281474977798999,
+     "lll_basis": [
+      [
+       -5336,
+       -45974,
+       4515
+      ],
+      [
+       77221,
+       -46,
+       -16872
+      ],
+      [
+       26378,
+       -15125,
+       74617
+      ]
+     ],
+     "lll_first_norm2": 2162466797,
+     "shortest_vector": [
+      -5336,
+      -45974,
+      4515
+     ],
+     "shortest_norm2": 2162466797,
+     "gh": 27466.50390374485,
+     "lambda_over_gh": 1.6930560676769417,
+     "lambda_over_root": 0.7095692601344726,
+     "hermite_invariant": 0.503488534927783,
+     "name": "ORD3_power"
+    },
+    "CTRL3_random": {
+     "d": 3,
+     "volume": 281474977798999,
+     "lll_basis": [
+      [
+       36907,
+       16652,
+       -23809
+      ],
+      [
+       54799,
+       -48129,
+       11226
+      ],
+      [
+       14647,
+       63997,
+       58545
+      ]
+     ],
+     "lll_first_norm2": 2206284234,
+     "shortest_vector": [
+      36907,
+      16652,
+      -23809
+     ],
+     "shortest_norm2": 2206284234,
+     "gh": 27466.50390374485,
+     "lambda_over_gh": 1.7101229975146413,
+     "lambda_over_root": 0.7167221058133048,
+     "hermite_invariant": 0.513690576961458,
+     "name": "CTRL3_random"
+    },
+    "CTRL4_random": {
+     "d": 4,
+     "volume": 281474977798999,
+     "lll_basis": [
+      [
+       2247,
+       -1632,
+       238,
+       -589
+      ],
+      [
+       -1041,
+       -2737,
+       -1298,
+       1198
+      ],
+      [
+       -283,
+       -971,
+       -1314,
+       -3927
+      ],
+      [
+       2907,
+       4119,
+       -5123,
+       1324
+      ]
+     ],
+     "lll_first_norm2": 8115998,
+     "shortest_vector": [
+      2247,
+      -1632,
+      238,
+      -589
+     ],
+     "shortest_norm2": 8115998,
+     "gh": 1982.2241771769252,
+     "lambda_over_gh": 1.4372032702833561,
+     "lambda_over_root": 0.6955222331834918,
+     "hermite_invariant": 0.4837511768525516,
+     "name": "CTRL4_random"
+    }
+   }
+  },
+  {
+   "curve": {
+    "k": 52,
+    "c": 669,
+    "p": 4503599627369827,
+    "b": 12,
+    "r": 4503599722597597,
+    "t": -95227769,
+    "point": [
+     1,
+     2185549274932057
+    ],
+    "beta": 2258253997234526,
+    "lam": 2317476135815060,
+    "B": 4503599627370496,
+    "s": -95227101,
+    "p_bits": 52,
+    "r_bits": 53,
+    "s_abs_bits": 27,
+    "canonical_bits": 53,
+    "hasse_bound": 134218395,
+    "phiP": [
+     2258253997234526,
+     2185549274932057
+    ]
+   },
+   "lattices": {
+    "GLV_2": {
+     "d": 2,
+     "volume": 4503599722597597,
+     "lll_basis": [
+      [
+       20309932,
+       -54607907
+      ],
+      [
+       -74917839,
+       -20309932
+      ]
+     ],
+     "lll_first_norm2": 3394516844765273,
+     "shortest_vector": [
+      20309932,
+      -54607907
+     ],
+     "shortest_norm2": 3394516844765273,
+     "gh": 22964538.097295135,
+     "lambda_over_gh": 2.537063104069499,
+     "lambda_over_root": 0.8681786312561568,
+     "hermite_invariant": 0.7537341357698139,
+     "name": "GLV_2"
+    },
+    "AUG_3": {
+     "d": 3,
+     "volume": 4503599722597597,
+     "lll_basis": [
+      [
+       788,
+       -66207,
+       -37539
+      ],
+      [
+       68451,
+       -67064,
+       71981
+      ],
+      [
+       -376665,
+       -190906,
+       281064
+      ]
+     ],
+     "lll_first_norm2": 5793164314,
+     "shortest_vector": [
+      788,
+      -66207,
+      -37539
+     ],
+     "shortest_norm2": 5793164314,
+     "gh": 69211.25326930851,
+     "lambda_over_gh": 1.0997176868676164,
+     "lambda_over_root": 0.4608978286809727,
+     "hermite_invariant": 0.2124268084828352,
+     "name": "AUG_3"
+    },
+    "AUG_4": {
+     "d": 4,
+     "volume": 4503599722597597,
+     "lll_basis": [
+      [
+       471,
+       4515,
+       -265,
+       2854
+      ],
+      [
+       -4371,
+       -1416,
+       4902,
+       -395
+      ],
+      [
+       -886,
+       -1680,
+       -3754,
+       5131
+      ],
+      [
+       -13592,
+       3532,
+       -13239,
+       -8823
+      ]
+     ],
+     "lll_first_norm2": 28822607,
+     "shortest_vector": [
+      471,
+      4515,
+      -265,
+      2854
+     ],
+     "shortest_norm2": 28822607,
+     "gh": 3964.448371478377,
+     "lambda_over_gh": 1.3542032869721037,
+     "lambda_over_root": 0.6553551009896907,
+     "hermite_invariant": 0.42949030839320773,
+     "name": "AUG_4"
+    },
+    "ORD3_power": {
+     "d": 3,
+     "volume": 4503599722597597,
+     "lll_basis": [
+      [
+       -75750,
+       -56413,
+       44149
+      ],
+      [
+       21191,
+       -146646,
+       -145958
+      ],
+      [
+       120938,
+       -52836,
+       177999
+      ]
+     ],
+     "lll_first_norm2": 10869623270,
+     "shortest_vector": [
+      -75750,
+      -56413,
+      44149
+     ],
+     "shortest_norm2": 10869623270,
+     "gh": 69211.25326930851,
+     "lambda_over_gh": 1.5063660967533594,
+     "lambda_over_root": 0.63132644994536,
+     "hermite_invariant": 0.3985730864006111,
+     "name": "ORD3_power"
+    },
+    "CTRL3_random": {
+     "d": 3,
+     "volume": 4503599722597597,
+     "lll_basis": [
+      [
+       -62391,
+       1903,
+       115663
+      ],
+      [
+       -150188,
+       97971,
+       -23109
+      ],
+      [
+       -169049,
+       -125433,
+       -37894
+      ]
+     ],
+     "lll_first_norm2": 17274187859,
+     "shortest_vector": [
+      -62391,
+      1903,
+      115663
+     ],
+     "shortest_norm2": 17274187859,
+     "gh": 69211.25326930851,
+     "lambda_over_gh": 1.8989874985106086,
+     "lambda_over_root": 0.7958762737087925,
+     "hermite_invariant": 0.6334190430525928,
+     "name": "CTRL3_random"
+    },
+    "CTRL4_random": {
+     "d": 4,
+     "volume": 4503599722597597,
+     "lll_basis": [
+      [
+       43,
+       -2885,
+       4838,
+       -349
+      ],
+      [
+       -4125,
+       -51,
+       2894,
+       6484
+      ],
+      [
+       -5009,
+       -6232,
+       -3080,
+       -5599
+      ],
+      [
+       1642,
+       -9117,
+       -3147,
+       5601
+      ]
+     ],
+     "lll_first_norm2": 31853119,
+     "shortest_vector": [
+      43,
+      -2885,
+      4838,
+      -349
+     ],
+     "shortest_norm2": 31853119,
+     "gh": 3964.448371478377,
+     "lambda_over_gh": 1.4236171643241637,
+     "lambda_over_root": 0.6889473533788126,
+     "hermite_invariant": 0.47464845572767045,
+     "name": "CTRL4_random"
+    },
+    "CYC4_m12": {
+     "d": 4,
+     "volume": 4503599722597597,
+     "lll_basis": [
+      [
+       -4043,
+       989,
+       817,
+       6771
+      ],
+      [
+       -989,
+       3226,
+       -6771,
+       -4043
+      ],
+      [
+       -7760,
+       -817,
+       989,
+       -3226
+      ],
+      [
+       3226,
+       -7760,
+       -4043,
+       989
+      ]
+     ],
+     "lll_first_norm2": 63837900,
+     "shortest_vector": [
+      -4043,
+      989,
+      817,
+      6771
+     ],
+     "shortest_norm2": 63837900,
+     "gh": 3964.448371478377,
+     "lambda_over_gh": 2.015378074842805,
+     "lambda_over_root": 0.9753249858994197,
+     "hermite_invariant": 0.9512588281197032,
+     "name": "CYC4_m12"
+    }
+   }
+  },
+  {
+   "curve": {
+    "k": 52,
+    "c": 699,
+    "p": 4503599627369797,
+    "b": 5,
+    "r": 4503599524242613,
+    "t": 103127185,
+    "point": [
+     6,
+     1861759717839152
+    ],
+    "beta": 3379803681270069,
+    "lam": 4184617752535341,
+    "B": 103127883,
+    "s": 103127883,
+    "p_bits": 52,
+    "r_bits": 52,
+    "s_abs_bits": 27,
+    "canonical_bits": 27,
+    "hasse_bound": 134218425,
+    "phiP": [
+     2264423578141226,
+     1861759717839152
+    ]
+   },
+   "lattices": {
+    "GLV_2": {
+     "d": 2,
+     "volume": 4503599524242613,
+     "lll_basis": [
+      [
+       49595639,
+       -26765772
+      ],
+      [
+       -26765772,
+       -76361411
+      ]
+     ],
+     "lll_first_norm2": 3176133958574305,
+     "shortest_vector": [
+      49595639,
+      -26765772
+     ],
+     "shortest_norm2": 3176133958574305,
+     "gh": 22964537.591574054,
+     "lambda_over_gh": 2.4540968647914547,
+     "lambda_over_root": 0.839787726851238,
+     "hermite_invariant": 0.7052434261699695,
+     "name": "GLV_2"
+    },
+    "AUG_3": {
+     "d": 3,
+     "volume": 4503599524242613,
+     "lll_basis": [
+      [
+       -12624,
+       -20105,
+       -27128
+      ],
+      [
+       -237161,
+       78994,
+       65318
+      ],
+      [
+       80515,
+       377505,
+       -294303
+      ]
+     ],
+     "lll_first_norm2": 1299504785,
+     "shortest_vector": [
+      -12624,
+      -20105,
+      -27128
+     ],
+     "shortest_norm2": 1299504785,
+     "gh": 69211.25225320301,
+     "lambda_over_gh": 0.5208494793908012,
+     "lambda_over_root": 0.21829092774219733,
+     "hermite_invariant": 0.04765092913454921,
+     "name": "AUG_3"
+    },
+    "AUG_4": {
+     "d": 4,
+     "volume": 4503599524242613,
+     "lll_basis": [
+      [
+       435,
+       -2143,
+       -3462,
+       -4923
+      ],
+      [
+       4244,
+       1697,
+       -4473,
+       1414
+      ],
+      [
+       -2315,
+       7185,
+       2183,
+       -7701
+      ],
+      [
+       8750,
+       -6931,
+       3871,
+       -1463
+      ]
+     ],
+     "lll_first_norm2": 41003047,
+     "shortest_vector": [
+      435,
+      -2143,
+      -3462,
+      -4923
+     ],
+     "shortest_norm2": 41003047,
+     "gh": 3964.4483278261787,
+     "lambda_over_gh": 1.615196273033484,
+     "lambda_over_root": 0.7816604248530644,
+     "hermite_invariant": 0.6109930197814731,
+     "name": "AUG_4"
+    },
+    "ORD3_power": {
+     "d": 3,
+     "volume": 4503599524242613,
+     "lll_basis": [
+      [
+       84076,
+       37003,
+       -83206
+      ],
+      [
+       -57937,
+       112637,
+       80711
+      ],
+      [
+       -194195,
+       54413,
+       -171922
+      ]
+     ],
+     "lll_first_norm2": 15361234221,
+     "shortest_vector": [
+      84076,
+      37003,
+      -83206
+     ],
+     "shortest_norm2": 15361234221,
+     "gh": 69211.25225320301,
+     "lambda_over_gh": 1.7907557258771662,
+     "lambda_over_root": 0.7505157329111511,
+     "hermite_invariant": 0.5632738653471624,
+     "name": "ORD3_power"
+    },
+    "CTRL3_random": {
+     "d": 3,
+     "volume": 4503599524242613,
+     "lll_basis": [
+      [
+       -72752,
+       71716,
+       -63437
+      ],
+      [
+       77487,
+       35384,
+       -149487
+      ],
+      [
+       -91563,
+       -215247,
+       -40405
+      ]
+     ],
+     "lll_first_norm2": 14460291129,
+     "shortest_vector": [
+      -72752,
+      71716,
+      -63437
+     ],
+     "shortest_norm2": 14460291129,
+     "gh": 69211.25225320301,
+     "lambda_over_gh": 1.7374479831205474,
+     "lambda_over_root": 0.7281741599949313,
+     "hermite_invariant": 0.5302376072843238,
+     "name": "CTRL3_random"
+    },
+    "CTRL4_random": {
+     "d": 4,
+     "volume": 4503599524242613,
+     "lll_basis": [
+      [
+       -123,
+       420,
+       -1032,
+       4226
+      ],
+      [
+       -1834,
+       6520,
+       -2924,
+       467
+      ],
+      [
+       11992,
+       933,
+       3472,
+       -24
+      ],
+      [
+       -7776,
+       2620,
+       9679,
+       1959
+      ]
+     ],
+     "lll_first_norm2": 19115629,
+     "shortest_vector": [
+      -123,
+      420,
+      -1032,
+      4226
+     ],
+     "shortest_norm2": 19115629,
+     "gh": 3964.4483278261787,
+     "lambda_over_gh": 1.1028375247931463,
+     "lambda_over_root": 0.5337087898021927,
+     "hermite_invariant": 0.28484507231212114,
+     "name": "CTRL4_random"
+    },
+    "CYC4_m12": {
+     "d": 4,
+     "volume": 4503599524242613,
+     "lll_basis": [
+      [
+       1614,
+       -3898,
+       1985,
+       -5740
+      ],
+      [
+       3898,
+       -3599,
+       5740,
+       1614
+      ],
+      [
+       -6039,
+       -7653,
+       2284,
+       299
+      ],
+      [
+       -299,
+       -6039,
+       -7354,
+       2284
+      ]
+     ],
+     "lll_first_norm2": 54687225,
+     "shortest_vector": [
+      1614,
+      -3898,
+      1985,
+      -5740
+     ],
+     "shortest_norm2": 54687225,
+     "gh": 3964.4483278261787,
+     "lambda_over_gh": 1.86534935606349,
+     "lambda_over_root": 0.9027198703360003,
+     "hermite_invariant": 0.8149031642994452,
+     "name": "CYC4_m12"
+    }
+   }
+  }
+ ]
+}
