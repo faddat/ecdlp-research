@@ -1,0 +1,113 @@
+{
+  "summary": {
+    "ok": true,
+    "smooth_curves_solved": 2,
+    "pohlig_hellman_total_solves": 10,
+    "all_ph_exact": true,
+    "ph_speedups_over_sqrt_N": [
+      127.0,
+      1776.1
+    ],
+    "shoup_transcripts_verified": 9,
+    "all_shoup_bounds_hold": true
+  },
+  "pohlig_hellman_smooth_experiments": [
+    {
+      "label": "24-bit smooth",
+      "p": 86486399,
+      "order_P": 21621600,
+      "order_bits": 25,
+      "max_prime_factor": 13,
+      "instances_solved": 5,
+      "avg_ph_bsgs_ops": 36.6,
+      "sqrt_order_P": 4649.9,
+      "speedup_over_sqrt_N": 127.0
+    },
+    {
+      "label": "28-bit smooth",
+      "p": 17190835199,
+      "order_P": 8595417600,
+      "order_bits": 34,
+      "max_prime_factor": 19,
+      "instances_solved": 5,
+      "avg_ph_bsgs_ops": 52.2,
+      "sqrt_order_P": 92711.5,
+      "speedup_over_sqrt_N": 1776.1
+    }
+  ],
+  "shoup_ggm_collision_checks": [
+    {
+      "r": 257,
+      "q_queries": 8,
+      "exact_bad_keys": 27,
+      "shoup_bound_C_q_2": 28,
+      "win_prob_upper": 0.10895,
+      "shoup_bound_holds": true
+    },
+    {
+      "r": 257,
+      "q_queries": 16,
+      "exact_bad_keys": 89,
+      "shoup_bound_C_q_2": 120,
+      "win_prob_upper": 0.35019,
+      "shoup_bound_holds": true
+    },
+    {
+      "r": 257,
+      "q_queries": 32,
+      "exact_bad_keys": 228,
+      "shoup_bound_C_q_2": 496,
+      "win_prob_upper": 0.89105,
+      "shoup_bound_holds": true
+    },
+    {
+      "r": 1009,
+      "q_queries": 8,
+      "exact_bad_keys": 28,
+      "shoup_bound_C_q_2": 28,
+      "win_prob_upper": 0.02874,
+      "shoup_bound_holds": true
+    },
+    {
+      "r": 1009,
+      "q_queries": 16,
+      "exact_bad_keys": 117,
+      "shoup_bound_C_q_2": 120,
+      "win_prob_upper": 0.11695,
+      "shoup_bound_holds": true
+    },
+    {
+      "r": 1009,
+      "q_queries": 32,
+      "exact_bad_keys": 397,
+      "shoup_bound_C_q_2": 496,
+      "win_prob_upper": 0.39445,
+      "shoup_bound_holds": true
+    },
+    {
+      "r": 4093,
+      "q_queries": 8,
+      "exact_bad_keys": 28,
+      "shoup_bound_C_q_2": 28,
+      "win_prob_upper": 0.00709,
+      "shoup_bound_holds": true
+    },
+    {
+      "r": 4093,
+      "q_queries": 16,
+      "exact_bad_keys": 119,
+      "shoup_bound_C_q_2": 120,
+      "win_prob_upper": 0.02932,
+      "shoup_bound_holds": true
+    },
+    {
+      "r": 4093,
+      "q_queries": 32,
+      "exact_bad_keys": 466,
+      "shoup_bound_C_q_2": 496,
+      "win_prob_upper": 0.1141,
+      "shoup_bound_holds": true
+    }
+  ],
+  "elapsed_s": 0.018
+}
