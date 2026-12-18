@@ -1,0 +1,1 @@
+{"ok":true,"curves":12,"D1_nonzero":12,"D1_unit_valuation_is_1":12,"first_failure_n2_all_curves":true,"full_success_curves_1_to_10":0,"nontrivial_success_pairs_n2_to_10":[[16777153,4]],"all_identity_tminus1_D_eq_kappa":true}

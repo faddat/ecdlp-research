@@ -1,0 +1,30 @@
+{
+ "census_count": 12,
+ "D1_nonzero_count": 12,
+ "recovered_2P_count": 0,
+ "recovered_all_n_1_to_10_count": 13,
+ "all_D2_nonlinear": true,
+ "all_identity_tminus1_D_eq_kappa": true,
+ "nontrivial_success_pairs_n2_to_10": [
+  [
+   16777153,
+   4
+  ]
+ ],
+ "nontrivial_success_count_n2_to_10": 1,
+ "full_success_curves_1_to_10": 0,
+ "first_failure_n2_all_curves": true,
+ "time_s": 0.05
+}
+1048573 -1217 D1 450871 D2 552559 success_n1to10 1
+1048549 -1973 D1 783696 D2 129152 success_n1to10 1
+2097133 2803 D1 1983906 D2 401239 success_n1to10 1
+4194301 373 D1 2035854 D2 2672925 success_n1to10 1
+4194277 409 D1 2031559 D2 3029980 success_n1to10 1
+4194271 -2441 D1 1514821 D2 749595 success_n1to10 1
+16777213 6763 D1 6504886 D2 5042740 success_n1to10 1
+16777153 2395 D1 1091951 D2 10273664 success_n1to10 2
+33554371 11419 D1 10831912 D2 24714219 success_n1to10 1
+67108837 12769 D1 45970246 D2 48962184 success_n1to10 1
+67108819 14323 D1 6776664 D2 35258059 success_n1to10 1
+8589934567 -11519 D1 1830371527 D2 878042856 success_n1to10 1
