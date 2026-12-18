@@ -1,0 +1,1 @@
+{"ok":true,"lean_theorems":37,"lean_check_id":"LC-3b8fd1c119d4","closed_form":"K(S,T)=2^S*(1+3*T*(T-1))","small_r_cells":245,"nontrivial_cells":88,"examples":{"r13_S0_T2":"7/13","r13_S1_T2":"14/13","r19_S0_T3":"1","r31_S1_T2":"14/31"}}
