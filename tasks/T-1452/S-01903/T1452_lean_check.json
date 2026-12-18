@@ -1,0 +1,78 @@
+{
+  "ok": true,
+  "id": "LC-4383b915f113",
+  "status": "pass",
+  "path": "T1452_ListCollision.lean",
+  "summary": "Lean kernel accepted 9 theorem(s); axioms used are only propext, Classical.choice, Quot.sound or none",
+  "theorems": [
+    "T1452.eqn_unique",
+    "T1452.nondeg_recovery",
+    "T1452.nondeg_exists_unique",
+    "T1452.sat_iff_of_all_deg",
+    "T1452.degenerate_all_or_empty",
+    "T1452.degenerate_exists_iff",
+    "T1452.numeric_nondegenerate",
+    "T1452.numeric_all_degenerate",
+    "T1452.numeric_none_degenerate"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axioms_by_theorem": {
+    "T1452.eqn_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1452.nondeg_recovery": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1452.nondeg_exists_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1452.sat_iff_of_all_deg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1452.degenerate_all_or_empty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1452.degenerate_exists_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1452.numeric_nondegenerate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1452.numeric_all_degenerate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1452.numeric_none_degenerate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "errors": [],
+  "exit_code": 0,
+  "duration_ms": 5731,
+  "timeout_s": 180,
+  "image": "bwrap:lean ecdlp-lean:v4.36.0@09c15098fdbc",
+  "log": "exit 0 after 5731 ms\n--- stdout (tail) ---\n'T1452.eqn_unique' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1452.nondeg_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1452.nondeg_exists_unique' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1452.sat_iff_of_all_deg' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1452.degenerate_all_or_empty' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1452.degenerate_exists_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1452.numeric_nondegenerate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1452.numeric_all_degenerate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1452.numeric_none_degenerate' depends on axioms: [propext, Classical.choice, Quot.sound]\n\n--- stderr (tail) ---\n",
+  "created_at": "2026-12-18T13:23:44.627Z",
+  "updated_at": "2026-12-18T13:23:50.760Z"
+}
