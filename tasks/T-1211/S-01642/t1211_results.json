@@ -1,0 +1,219 @@
+{
+  "primes": [
+    5,
+    7,
+    11,
+    13
+  ],
+  "rows": [
+    {
+      "r": 5,
+      "expected_optimum": "6/5",
+      "expected_float": 1.2,
+      "full_tail_bound": "4/5",
+      "full_tail_float": 0.8,
+      "collision_only_tail_bound": "6/5",
+      "gap_to_full_tail": "2/5",
+      "gap_float": 0.4,
+      "n0": 2,
+      "worst_case_queries": 2,
+      "tau_histogram": {
+        "0": 1,
+        "1": 2,
+        "2": 2
+      },
+      "queries": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "coverage_after_each_query": [
+        1,
+        3,
+        5
+      ],
+      "best_fixed_budget_success": [
+        2,
+        4,
+        5
+      ],
+      "optimal_equals_collision_only_lower_bound": true,
+      "gap_equals_n0_over_r": true
+    },
+    {
+      "r": 7,
+      "expected_optimum": "10/7",
+      "expected_float": 1.4285714285714286,
+      "full_tail_bound": "8/7",
+      "full_tail_float": 1.1428571428571428,
+      "collision_only_tail_bound": "10/7",
+      "gap_to_full_tail": "2/7",
+      "gap_float": 0.2857142857142857,
+      "n0": 2,
+      "worst_case_queries": 2,
+      "tau_histogram": {
+        "0": 1,
+        "1": 2,
+        "2": 4
+      },
+      "queries": [
+        [
+          6,
+          4
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "coverage_after_each_query": [
+        1,
+        3,
+        6
+      ],
+      "best_fixed_budget_success": [
+        2,
+        4,
+        7
+      ],
+      "optimal_equals_collision_only_lower_bound": true,
+      "gap_equals_n0_over_r": true
+    },
+    {
+      "r": 11,
+      "expected_optimum": "23/11",
+      "expected_float": 2.090909090909091,
+      "full_tail_bound": "20/11",
+      "full_tail_float": 1.8181818181818181,
+      "collision_only_tail_bound": "23/11",
+      "gap_to_full_tail": "3/11",
+      "gap_float": 0.2727272727272727,
+      "n0": 3,
+      "worst_case_queries": 3,
+      "tau_histogram": {
+        "0": 1,
+        "1": 2,
+        "2": 3,
+        "3": 5
+      },
+      "queries": [
+        [
+          6,
+          10
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "coverage_after_each_query": [
+        1,
+        3,
+        6,
+        10
+      ],
+      "best_fixed_budget_success": [
+        2,
+        4,
+        7,
+        11
+      ],
+      "optimal_equals_collision_only_lower_bound": true,
+      "gap_equals_n0_over_r": true
+    },
+    {
+      "r": 13,
+      "expected_optimum": "32/13",
+      "expected_float": 2.4615384615384617,
+      "full_tail_bound": "28/13",
+      "full_tail_float": 2.1538461538461537,
+      "collision_only_tail_bound": "32/13",
+      "gap_to_full_tail": "4/13",
+      "gap_float": 0.3076923076923077,
+      "n0": 4,
+      "worst_case_queries": 4,
+      "tau_histogram": {
+        "0": 1,
+        "1": 2,
+        "2": 3,
+        "3": 4,
+        "4": 3
+      },
+      "queries": [
+        [
+          10,
+          2
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "coverage_after_each_query": [
+        1,
+        3,
+        6,
+        10,
+        13
+      ],
+      "best_fixed_budget_success": [
+        2,
+        4,
+        7,
+        11,
+        13
+      ],
+      "optimal_equals_collision_only_lower_bound": true,
+      "gap_equals_n0_over_r": true
+    }
+  ],
+  "control_r3": {
+    "r": 3,
+    "expected_optimum": "2/3",
+    "expected_float": 0.6666666666666666,
+    "full_tail_bound": "1/3",
+    "full_tail_float": 0.3333333333333333,
+    "collision_only_tail_bound": "2/3",
+    "gap_to_full_tail": "1/3",
+    "gap_float": 0.3333333333333333,
+    "n0": 1,
+    "worst_case_queries": 1,
+    "tau_histogram": {
+      "0": 1,
+      "1": 2
+    },
+    "queries": [
+      [
+        2,
+        1
+      ]
+    ],
+    "coverage_after_each_query": [
+      1,
+      3
+    ],
+    "best_fixed_budget_success": [
+      2,
+      3
+    ],
+    "optimal_equals_collision_only_lower_bound": true,
+    "gap_equals_n0_over_r": true
+  }
+}
