@@ -1,0 +1,1 @@
+{"ok":true,"trials_checked":1200,"live_24bit_ok":{"k2":5228,"k4":6876,"gr":6629},"seconds":2.189}
