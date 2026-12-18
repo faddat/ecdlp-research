@@ -1,0 +1,1 @@
+{"ok":true,"records":1500,"distinct_secrets_verified":300,"curves":3,"configs":15,"solves_per_cell":100,"ci_fields_checked":["ci95_s","ci95_total","ci95_total_over_sqrt","ci95_per_thread","ci95_speedup","ci95_work_inflation"],"all_checks":"passed"}
