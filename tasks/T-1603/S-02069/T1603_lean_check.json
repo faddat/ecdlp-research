@@ -1,0 +1,184 @@
+{
+  "ok": true,
+  "id": "LC-07d3127f7e64",
+  "status": "pass",
+  "path": "T1603_G6Collision.lean",
+  "summary": "Lean kernel accepted 27 theorem(s); axioms used are only propext, Classical.choice, Quot.sound or none",
+  "theorems": [
+    "T1589.recover_unique",
+    "T1589.degenerate_all_iff",
+    "T1589.degenerate_collision_iff",
+    "T1589.sign_collision",
+    "T1589.negation_collision",
+    "T1589.numeric_recover",
+    "T1589.numeric_negation",
+    "T1589.numeric_degenerate",
+    "T1589.sign_degenerate_iff",
+    "T1589.degenerate_from_sign",
+    "T1603.three_ne_zero",
+    "T1603.two_ne_zero",
+    "T1603.lam_ne_one",
+    "T1603.lam_ne_neg_one",
+    "T1603.lam_ne_zero",
+    "T1603.lam_sq_ne_one",
+    "T1603.lam_sq_ne_neg_one",
+    "T1603.lam_ne_neg_lam",
+    "T1603.lam_sq_ne_lam",
+    "T1603.lam_sq_ne_neg_lam",
+    "T1603.lam_sq_ne_neg_sq",
+    "T1603.one_ne_neg_one",
+    "T1603.g6_collision",
+    "T1603.g6_degenerate_iff",
+    "T1603.g6_units_card",
+    "T1603.mem_G6Units_iff",
+    "T1603.g6_isUnit"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axioms_by_theorem": {
+    "T1589.recover_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1589.degenerate_all_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1589.degenerate_collision_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1589.sign_collision": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1589.negation_collision": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1589.numeric_recover": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1589.numeric_negation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1589.numeric_degenerate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1589.sign_degenerate_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "T1589.degenerate_from_sign": [
+      "propext",
+      "Quot.sound"
+    ],
+    "T1603.three_ne_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1603.two_ne_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1603.lam_ne_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1603.lam_ne_neg_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1603.lam_ne_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1603.lam_sq_ne_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1603.lam_sq_ne_neg_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1603.lam_ne_neg_lam": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1603.lam_sq_ne_lam": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1603.lam_sq_ne_neg_lam": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1603.lam_sq_ne_neg_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1603.one_ne_neg_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1603.g6_collision": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1603.g6_degenerate_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1603.g6_units_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1603.mem_G6Units_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1603.g6_isUnit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "errors": [],
+  "exit_code": 0,
+  "duration_ms": 6656,
+  "timeout_s": 180,
+  "image": "bwrap:lean ecdlp-lean:v4.36.0@09c15098fdbc",
+  "log": "exit 0 after 6656 ms\n--- stdout (tail) ---\n[… 7551 bytes cut]\nm).symm, lam_sq_ne_neg_sq hr hlam,\n    (lam_sq_ne_neg_sq hr hlam).symm, one_ne_neg_one hr, (one_ne_neg_one hr).symm, pow_ne_zero 2 (lam_ne_zero hr hlam),\n    hA, hB, hC, hD, hE, hF]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nMain.lean:213:36: warning: This simp argument is unused:\n  lam_sq_ne_neg_lam hr hlam\n\nHint: Omit it from the simp argument list.\n  [apply] simp [lam_ne_one hr hlam, (lam_ne_one hr hlam).symm, lam_ne_neg_one hr hlam, (lam_ne_neg_one hr hlam).symm,\n    lam_ne_zero hr hlam, (lam_ne_zero hr hlam).symm, lam_sq_ne_one hr hlam, (lam_sq_ne_one hr hlam).symm,\n    lam_sq_ne_neg_one hr hlam, (lam_sq_ne_neg_one hr hlam).symm, lam_ne_neg_lam hr hlam, (lam_ne_neg_lam hr hlam).symm,\n    lam_sq_ne_lam hr hlam, (lam_sq_ne_lam hr hlam).symm, (lam_sq_ne_neg_lam hr hlam).symm, lam_sq_ne_neg_sq hr hlam,\n    (lam_sq_ne_neg_sq hr hlam).symm, one_ne_neg_one hr, (one_ne_neg_one hr).symm, pow_ne_zero 2 (lam_ne_zero hr hlam),\n    hA, hB, hC, hD, hE, hF]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nMain.lean:215:6: warning: This simp argument is unused:\n  (lam_sq_ne_neg_sq hr hlam).symm\n\nHint: Omit it from the simp argument list.\n  [apply] simp [lam_ne_one hr hlam, (lam_ne_one hr hlam).symm, lam_ne_neg_one hr hlam, (lam_ne_neg_one hr hlam).symm,\n    lam_ne_zero hr hlam, (lam_ne_zero hr hlam).symm, lam_sq_ne_one hr hlam, (lam_sq_ne_one hr hlam).symm,\n    lam_sq_ne_neg_one hr hlam, (lam_sq_ne_neg_one hr hlam).symm, lam_ne_neg_lam hr hlam, (lam_ne_neg_lam hr hlam).symm,\n    lam_sq_ne_lam hr hlam, (lam_sq_ne_lam hr hlam).symm, lam_sq_ne_neg_lam hr hlam, (lam_sq_ne_neg_lam hr hlam).symm,\n    lam_sq_ne_neg_sq hr hlam, one_ne_neg_one hr, (one_ne_neg_one hr).symm, pow_ne_zero 2 (lam_ne_zero hr hlam), hA, hB,\n    hC, hD, hE, hF]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nMain.lean:215:58: warning: This simp argument is unused:\n  (one_ne_neg_one hr).symm\n\nHint: Omit it from the simp argument list.\n  [apply] simp [lam_ne_one hr hlam, (lam_ne_one hr hlam).symm, lam_ne_neg_one hr hlam, (lam_ne_neg_one hr hlam).symm,\n    lam_ne_zero hr hlam, (lam_ne_zero hr hlam).symm, lam_sq_ne_one hr hlam, (lam_sq_ne_one hr hlam).symm,\n    lam_sq_ne_neg_one hr hlam, (lam_sq_ne_neg_one hr hlam).symm, lam_ne_neg_lam hr hlam, (lam_ne_neg_lam hr hlam).symm,\n    lam_sq_ne_lam hr hlam, (lam_sq_ne_lam hr hlam).symm, lam_sq_ne_neg_lam hr hlam, (lam_sq_ne_neg_lam hr hlam).symm,\n    lam_sq_ne_neg_sq hr hlam, (lam_sq_ne_neg_sq hr hlam).symm, one_ne_neg_one hr, pow_ne_zero 2 (lam_ne_zero hr hlam),\n    hA, hB, hC, hD, hE, hF]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nMain.lean:216:6: warning: This simp argument is unused:\n  pow_ne_zero 2 (lam_ne_zero hr hlam)\n\nHint: Omit it from the simp argument list.\n  [apply] simp [lam_ne_one hr hlam, (lam_ne_one hr hlam).symm, lam_ne_neg_one hr hlam, (lam_ne_neg_one hr hlam).symm,\n    lam_ne_zero hr hlam, (lam_ne_zero hr hlam).symm, lam_sq_ne_one hr hlam, (lam_sq_ne_one hr hlam).symm,\n    lam_sq_ne_neg_one hr hlam, (lam_sq_ne_neg_one hr hlam).symm, lam_ne_neg_lam hr hlam, (lam_ne_neg_lam hr hlam).symm,\n    lam_sq_ne_lam hr hlam, (lam_sq_ne_lam hr hlam).symm, lam_sq_ne_neg_lam hr hlam, (lam_sq_ne_neg_lam hr hlam).symm,\n    lam_sq_ne_neg_sq hr hlam, (lam_sq_ne_neg_sq hr hlam).symm, one_ne_neg_one hr, (one_ne_neg_one hr).symm, hA, hB, hC,\n    hD, hE, hF]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nMain.lean:216:51: warning: This simp argument is unused:\n  hC\n\nHint: Omit it from the simp argument list.\n  [apply] simp [lam_ne_one hr hlam, (lam_ne_one hr hlam).symm, lam_ne_neg_one hr hlam, (lam_ne_neg_one hr hlam).symm,\n    lam_ne_zero hr hlam, (lam_ne_zero hr hlam).symm, lam_sq_ne_one hr hlam, (lam_sq_ne_one hr hlam).symm,\n    lam_sq_ne_neg_one hr hlam, (lam_sq_ne_neg_one hr hlam).symm, lam_ne_neg_lam hr hlam, (lam_ne_neg_lam hr hlam).symm,\n    lam_sq_ne_lam hr hlam, (lam_sq_ne_lam hr hlam).symm, lam_sq_ne_neg_lam hr hlam, (lam_sq_ne_neg_lam hr hlam).symm,\n    lam_sq_ne_neg_sq hr hlam, (lam_sq_ne_neg_sq hr hlam).symm, one_ne_neg_one hr, (one_ne_neg_one hr).symm,\n    pow_ne_zero 2 (lam_ne_zero hr hlam), hA, hB, hD, hE, hF]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nMain.lean:216:59: warning: This simp argument is unused:\n  hE\n\nHint: Omit it from the simp argument list.\n  [apply] simp [lam_ne_one hr hlam, (lam_ne_one hr hlam).symm, lam_ne_neg_one hr hlam, (lam_ne_neg_one hr hlam).symm,\n    lam_ne_zero hr hlam, (lam_ne_zero hr hlam).symm, lam_sq_ne_one hr hlam, (lam_sq_ne_one hr hlam).symm,\n    lam_sq_ne_neg_one hr hlam, (lam_sq_ne_neg_one hr hlam).symm, lam_ne_neg_lam hr hlam, (lam_ne_neg_lam hr hlam).symm,\n    lam_sq_ne_lam hr hlam, (lam_sq_ne_lam hr hlam).symm, lam_sq_ne_neg_lam hr hlam, (lam_sq_ne_neg_lam hr hlam).symm,\n    lam_sq_ne_neg_sq hr hlam, (lam_sq_ne_neg_sq hr hlam).symm, one_ne_neg_one hr, (one_ne_neg_one hr).symm,\n    pow_ne_zero 2 (lam_ne_zero hr hlam), hA, hB, hC, hD, hF]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nMain.lean:216:63: warning: This simp argument is unused:\n  hF\n\nHint: Omit it from the simp argument list.\n  [apply] simp [lam_ne_one hr hlam, (lam_ne_one hr hlam).symm, lam_ne_neg_one hr hlam, (lam_ne_neg_one hr hlam).symm,\n    lam_ne_zero hr hlam, (lam_ne_zero hr hlam).symm, lam_sq_ne_one hr hlam, (lam_sq_ne_one hr hlam).symm,\n    lam_sq_ne_neg_one hr hlam, (lam_sq_ne_neg_one hr hlam).symm, lam_ne_neg_lam hr hlam, (lam_ne_neg_lam hr hlam).symm,\n    lam_sq_ne_lam hr hlam, (lam_sq_ne_lam hr hlam).symm, lam_sq_ne_neg_lam hr hlam, (lam_sq_ne_neg_lam hr hlam).symm,\n    lam_sq_ne_neg_sq hr hlam, (lam_sq_ne_neg_sq hr hlam).symm, one_ne_neg_one hr, (one_ne_neg_one hr).symm,\n    pow_ne_zero 2 (lam_ne_zero hr hlam), hA, hB, hC, hD, hE]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'T1589.recover_unique' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1589.degenerate_all_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1589.degenerate_collision_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1589.sign_collision' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1589.negation_collision' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1589.numeric_recover' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1589.numeric_negation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1589.numeric_degenerate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1589.sign_degenerate_iff' depends on axioms: [propext, Quot.sound]\n'T1589.degenerate_from_sign' depends on axioms: [propext, Quot.sound]\n'T1603.three_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1603.two_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1603.lam_ne_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1603.lam_ne_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1603.lam_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1603.lam_sq_ne_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1603.lam_sq_ne_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1603.lam_ne_neg_lam' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1603.lam_sq_ne_lam' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1603.lam_sq_ne_neg_lam' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1603.lam_sq_ne_neg_sq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1603.one_ne_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1603.g6_collision' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1603.g6_degenerate_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1603.g6_units_card' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1603.mem_G6Units_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1603.g6_isUnit' depends on axioms: [propext, Classical.choice, Quot.sound]\n\n--- stderr (tail) ---\n",
+  "created_at": "2026-12-18T19:59:39.028Z",
+  "updated_at": "2026-12-18T19:59:46.007Z"
+}
