@@ -1,0 +1,3579 @@
+{
+ "timing": [
+  {
+   "lg_slots": 10,
+   "slots": 1024,
+   "bytes": 16384,
+   "mode": "dep",
+   "rep": 0,
+   "iters": 1000000,
+   "ns_per_op": 15.023178,
+   "insert_ns_per_entry": 25.5,
+   "chk": 518611572567532316
+  },
+  {
+   "lg_slots": 10,
+   "slots": 1024,
+   "bytes": 16384,
+   "mode": "hit",
+   "rep": 0,
+   "iters": 2000000,
+   "ns_per_op": 17.8747715,
+   "insert_ns_per_entry": 25.71,
+   "chk": 13441062507674106611
+  },
+  {
+   "lg_slots": 10,
+   "slots": 1024,
+   "bytes": 16384,
+   "mode": "miss",
+   "rep": 0,
+   "iters": 2000000,
+   "ns_per_op": 38.426593,
+   "insert_ns_per_entry": 25.94,
+   "chk": 0
+  },
+  {
+   "lg_slots": 11,
+   "slots": 2048,
+   "bytes": 32768,
+   "mode": "dep",
+   "rep": 0,
+   "iters": 1000000,
+   "ns_per_op": 15.775127,
+   "insert_ns_per_entry": 24.17,
+   "chk": 2543386889089255359
+  },
+  {
+   "lg_slots": 11,
+   "slots": 2048,
+   "bytes": 32768,
+   "mode": "hit",
+   "rep": 0,
+   "iters": 2000000,
+   "ns_per_op": 19.5536965,
+   "insert_ns_per_entry": 24.29,
+   "chk": 7871175164329951554
+  },
+  {
+   "lg_slots": 11,
+   "slots": 2048,
+   "bytes": 32768,
+   "mode": "miss",
+   "rep": 0,
+   "iters": 2000000,
+   "ns_per_op": 38.439364,
+   "insert_ns_per_entry": 24.61,
+   "chk": 0
+  },
+  {
+   "lg_slots": 12,
+   "slots": 4096,
+   "bytes": 65536,
+   "mode": "dep",
+   "rep": 0,
+   "iters": 1000000,
+   "ns_per_op": 15.996432,
+   "insert_ns_per_entry": 21.97,
+   "chk": 3834710517894672103
+  },
+  {
+   "lg_slots": 12,
+   "slots": 4096,
+   "bytes": 65536,
+   "mode": "hit",
+   "rep": 0,
+   "iters": 2000000,
+   "ns_per_op": 18.902664,
+   "insert_ns_per_entry": 21.97,
+   "chk": 15288824774485190498
+  },
+  {
+   "lg_slots": 12,
+   "slots": 4096,
+   "bytes": 65536,
+   "mode": "miss",
+   "rep": 0,
+   "iters": 2000000,
+   "ns_per_op": 39.7896615,
+   "insert_ns_per_entry": 21.8,
+   "chk": 0
+  },
+  {
+   "lg_slots": 13,
+   "slots": 8192,
+   "bytes": 131072,
+   "mode": "dep",
+   "rep": 0,
+   "iters": 1000000,
+   "ns_per_op": 16.970336,
+   "insert_ns_per_entry": 22.54,
+   "chk": 16022588559769691655
+  },
+  {
+   "lg_slots": 13,
+   "slots": 8192,
+   "bytes": 131072,
+   "mode": "hit",
+   "rep": 0,
+   "iters": 2000000,
+   "ns_per_op": 19.787728,
+   "insert_ns_per_entry": 31.36,
+   "chk": 17779244786716647249
+  },
+  {
+   "lg_slots": 13,
+   "slots": 8192,
+   "bytes": 131072,
+   "mode": "miss",
+   "rep": 0,
+   "iters": 2000000,
+   "ns_per_op": 39.546681,
+   "insert_ns_per_entry": 22.5,
+   "chk": 0
+  },
+  {
+   "lg_slots": 14,
+   "slots": 16384,
+   "bytes": 262144,
+   "mode": "dep",
+   "rep": 0,
+   "iters": 1000000,
+   "ns_per_op": 16.674642,
+   "insert_ns_per_entry": 86.35,
+   "chk": 3773685888462999462
+  },
+  {
+   "lg_slots": 14,
+   "slots": 16384,
+   "bytes": 262144,
+   "mode": "hit",
+   "rep": 0,
+   "iters": 2000000,
+   "ns_per_op": 20.058229,
+   "insert_ns_per_entry": 81.45,
+   "chk": 5969798823872177671
+  },
+  {
+   "lg_slots": 14,
+   "slots": 16384,
+   "bytes": 262144,
+   "mode": "miss",
+   "rep": 0,
+   "iters": 2000000,
+   "ns_per_op": 40.1811075,
+   "insert_ns_per_entry": 87.01,
+   "chk": 0
+  },
+  {
+   "lg_slots": 15,
+   "slots": 32768,
+   "bytes": 524288,
+   "mode": "dep",
+   "rep": 0,
+   "iters": 1000000,
+   "ns_per_op": 19.923044,
+   "insert_ns_per_entry": 87.06,
+   "chk": 15279410582735938254
+  },
+  {
+   "lg_slots": 15,
+   "slots": 32768,
+   "bytes": 524288,
+   "mode": "hit",
+   "rep": 0,
+   "iters": 2000000,
+   "ns_per_op": 21.3153445,
+   "insert_ns_per_entry": 87.17,
+   "chk": 9520130031376135298
+  },
+  {
+   "lg_slots": 15,
+   "slots": 32768,
+   "bytes": 524288,
+   "mode": "miss",
+   "rep": 0,
+   "iters": 2000000,
+   "ns_per_op": 42.694123,
+   "insert_ns_per_entry": 88.14,
+   "chk": 0
+  },
+  {
+   "lg_slots": 16,
+   "slots": 65536,
+   "bytes": 1048576,
+   "mode": "dep",
+   "rep": 0,
+   "iters": 1000000,
+   "ns_per_op": 16.15545,
+   "insert_ns_per_entry": 86.59,
+   "chk": 11616772620084666014
+  },
+  {
+   "lg_slots": 16,
+   "slots": 65536,
+   "bytes": 1048576,
+   "mode": "hit",
+   "rep": 0,
+   "iters": 2000000,
+   "ns_per_op": 22.3381715,
+   "insert_ns_per_entry": 84.62,
+   "chk": 14726452435797403331
+  },
+  {
+   "lg_slots": 16,
+   "slots": 65536,
+   "bytes": 1048576,
+   "mode": "miss",
+   "rep": 0,
+   "iters": 2000000,
+   "ns_per_op": 45.571426,
+   "insert_ns_per_entry": 84.91,
+   "chk": 0
+  },
+  {
+   "lg_slots": 17,
+   "slots": 131072,
+   "bytes": 2097152,
+   "mode": "dep",
+   "rep": 0,
+   "iters": 1000000,
+   "ns_per_op": 16.433887,
+   "insert_ns_per_entry": 87.4,
+   "chk": 2533402568082757013
+  },
+  {
+   "lg_slots": 17,
+   "slots": 131072,
+   "bytes": 2097152,
+   "mode": "hit",
+   "rep": 0,
+   "iters": 2000000,
+   "ns_per_op": 23.977273,
+   "insert_ns_per_entry": 86.66,
+   "chk": 4549656968892877145
+  },
+  {
+   "lg_slots": 17,
+   "slots": 131072,
+   "bytes": 2097152,
+   "mode": "miss",
+   "rep": 0,
+   "iters": 2000000,
+   "ns_per_op": 47.3157835,
+   "insert_ns_per_entry": 86.72,
+   "chk": 0
+  },
+  {
+   "lg_slots": 18,
+   "slots": 262144,
+   "bytes": 4194304,
+   "mode": "dep",
+   "rep": 0,
+   "iters": 1000000,
+   "ns_per_op": 15.427709,
+   "insert_ns_per_entry": 91.21,
+   "chk": 13401257040993675731
+  },
+  {
+   "lg_slots": 18,
+   "slots": 262144,
+   "bytes": 4194304,
+   "mode": "hit",
+   "rep": 0,
+   "iters": 2000000,
+   "ns_per_op": 25.1941925,
+   "insert_ns_per_entry": 89.63,
+   "chk": 2272061903465750230
+  },
+  {
+   "lg_slots": 18,
+   "slots": 262144,
+   "bytes": 4194304,
+   "mode": "miss",
+   "rep": 0,
+   "iters": 2000000,
+   "ns_per_op": 51.466532,
+   "insert_ns_per_entry": 95.45,
+   "chk": 0
+  },
+  {
+   "lg_slots": 19,
+   "slots": 524288,
+   "bytes": 8388608,
+   "mode": "dep",
+   "rep": 0,
+   "iters": 1000000,
+   "ns_per_op": 15.611216,
+   "insert_ns_per_entry": 99.45,
+   "chk": 14654965872295287438
+  },
+  {
+   "lg_slots": 19,
+   "slots": 524288,
+   "bytes": 8388608,
+   "mode": "hit",
+   "rep": 0,
+   "iters": 2000000,
+   "ns_per_op": 30.537703,
+   "insert_ns_per_entry": 98.2,
+   "chk": 2274671125471340070
+  },
+  {
+   "lg_slots": 19,
+   "slots": 524288,
+   "bytes": 8388608,
+   "mode": "miss",
+   "rep": 0,
+   "iters": 2000000,
+   "ns_per_op": 56.4507745,
+   "insert_ns_per_entry": 104.43,
+   "chk": 0
+  },
+  {
+   "lg_slots": 20,
+   "slots": 1048576,
+   "bytes": 16777216,
+   "mode": "dep",
+   "rep": 0,
+   "iters": 1000000,
+   "ns_per_op": 33.766247,
+   "insert_ns_per_entry": 110.35,
+   "chk": 8528150025724075377
+  },
+  {
+   "lg_slots": 20,
+   "slots": 1048576,
+   "bytes": 16777216,
+   "mode": "hit",
+   "rep": 0,
+   "iters": 2000000,
+   "ns_per_op": 46.098712,
+   "insert_ns_per_entry": 108.39,
+   "chk": 6866397415652419437
+  },
+  {
+   "lg_slots": 20,
+   "slots": 1048576,
+   "bytes": 16777216,
+   "mode": "miss",
+   "rep": 0,
+   "iters": 2000000,
+   "ns_per_op": 68.664241,
+   "insert_ns_per_entry": 105.66,
+   "chk": 0
+  },
+  {
+   "lg_slots": 21,
+   "slots": 2097152,
+   "bytes": 33554432,
+   "mode": "dep",
+   "rep": 0,
+   "iters": 1000000,
+   "ns_per_op": 32.261663,
+   "insert_ns_per_entry": 116.56,
+   "chk": 9109364542106253423
+  },
+  {
+   "lg_slots": 21,
+   "slots": 2097152,
+   "bytes": 33554432,
+   "mode": "hit",
+   "rep": 0,
+   "iters": 2000000,
+   "ns_per_op": 48.6767125,
+   "insert_ns_per_entry": 118.31,
+   "chk": 3390518734571786383
+  },
+  {
+   "lg_slots": 21,
+   "slots": 2097152,
+   "bytes": 33554432,
+   "mode": "miss",
+   "rep": 0,
+   "iters": 2000000,
+   "ns_per_op": 83.5105805,
+   "insert_ns_per_entry": 120.54,
+   "chk": 0
+  },
+  {
+   "lg_slots": 22,
+   "slots": 4194304,
+   "bytes": 67108864,
+   "mode": "dep",
+   "rep": 0,
+   "iters": 1000000,
+   "ns_per_op": 38.595251,
+   "insert_ns_per_entry": 120.16,
+   "chk": 12821139867982924976
+  },
+  {
+   "lg_slots": 22,
+   "slots": 4194304,
+   "bytes": 67108864,
+   "mode": "hit",
+   "rep": 0,
+   "iters": 2000000,
+   "ns_per_op": 51.055721,
+   "insert_ns_per_entry": 118.23,
+   "chk": 4663115678911691241
+  },
+  {
+   "lg_slots": 22,
+   "slots": 4194304,
+   "bytes": 67108864,
+   "mode": "miss",
+   "rep": 0,
+   "iters": 2000000,
+   "ns_per_op": 92.9844085,
+   "insert_ns_per_entry": 124.01,
+   "chk": 0
+  },
+  {
+   "lg_slots": 23,
+   "slots": 8388608,
+   "bytes": 134217728,
+   "mode": "dep",
+   "rep": 0,
+   "iters": 1000000,
+   "ns_per_op": 41.199693,
+   "insert_ns_per_entry": 134.14,
+   "chk": 6247371710093146841
+  },
+  {
+   "lg_slots": 23,
+   "slots": 8388608,
+   "bytes": 134217728,
+   "mode": "hit",
+   "rep": 0,
+   "iters": 2000000,
+   "ns_per_op": 62.258365,
+   "insert_ns_per_entry": 134.8,
+   "chk": 13119757248443915107
+  },
+  {
+   "lg_slots": 23,
+   "slots": 8388608,
+   "bytes": 134217728,
+   "mode": "miss",
+   "rep": 0,
+   "iters": 2000000,
+   "ns_per_op": 100.71997,
+   "insert_ns_per_entry": 143.46,
+   "chk": 0
+  },
+  {
+   "lg_slots": 10,
+   "slots": 1024,
+   "bytes": 16384,
+   "mode": "hit",
+   "rep": 1,
+   "iters": 2000000,
+   "ns_per_op": 18.746824,
+   "insert_ns_per_entry": 63.09,
+   "chk": 13441062507674106611
+  },
+  {
+   "lg_slots": 10,
+   "slots": 1024,
+   "bytes": 16384,
+   "mode": "miss",
+   "rep": 1,
+   "iters": 2000000,
+   "ns_per_op": 37.0742525,
+   "insert_ns_per_entry": 25.67,
+   "chk": 0
+  },
+  {
+   "lg_slots": 11,
+   "slots": 2048,
+   "bytes": 32768,
+   "mode": "dep",
+   "rep": 1,
+   "iters": 1000000,
+   "ns_per_op": 15.96296,
+   "insert_ns_per_entry": 24.03,
+   "chk": 2543386889089255359
+  },
+  {
+   "lg_slots": 11,
+   "slots": 2048,
+   "bytes": 32768,
+   "mode": "hit",
+   "rep": 1,
+   "iters": 2000000,
+   "ns_per_op": 22.344755,
+   "insert_ns_per_entry": 24.7,
+   "chk": 7871175164329951554
+  },
+  {
+   "lg_slots": 11,
+   "slots": 2048,
+   "bytes": 32768,
+   "mode": "miss",
+   "rep": 1,
+   "iters": 2000000,
+   "ns_per_op": 37.607034,
+   "insert_ns_per_entry": 24.66,
+   "chk": 0
+  },
+  {
+   "lg_slots": 12,
+   "slots": 4096,
+   "bytes": 65536,
+   "mode": "dep",
+   "rep": 1,
+   "iters": 1000000,
+   "ns_per_op": 16.172906,
+   "insert_ns_per_entry": 26.35,
+   "chk": 3834710517894672103
+  },
+  {
+   "lg_slots": 12,
+   "slots": 4096,
+   "bytes": 65536,
+   "mode": "hit",
+   "rep": 1,
+   "iters": 2000000,
+   "ns_per_op": 19.4892635,
+   "insert_ns_per_entry": 22.67,
+   "chk": 15288824774485190498
+  },
+  {
+   "lg_slots": 12,
+   "slots": 4096,
+   "bytes": 65536,
+   "mode": "miss",
+   "rep": 1,
+   "iters": 2000000,
+   "ns_per_op": 42.0167035,
+   "insert_ns_per_entry": 22.38,
+   "chk": 0
+  },
+  {
+   "lg_slots": 13,
+   "slots": 8192,
+   "bytes": 131072,
+   "mode": "dep",
+   "rep": 1,
+   "iters": 1000000,
+   "ns_per_op": 19.448752,
+   "insert_ns_per_entry": 22.58,
+   "chk": 16022588559769691655
+  },
+  {
+   "lg_slots": 13,
+   "slots": 8192,
+   "bytes": 131072,
+   "mode": "hit",
+   "rep": 1,
+   "iters": 2000000,
+   "ns_per_op": 22.2094215,
+   "insert_ns_per_entry": 22.43,
+   "chk": 17779244786716647249
+  },
+  {
+   "lg_slots": 13,
+   "slots": 8192,
+   "bytes": 131072,
+   "mode": "miss",
+   "rep": 1,
+   "iters": 2000000,
+   "ns_per_op": 44.881541,
+   "insert_ns_per_entry": 22.64,
+   "chk": 0
+  },
+  {
+   "lg_slots": 14,
+   "slots": 16384,
+   "bytes": 262144,
+   "mode": "dep",
+   "rep": 1,
+   "iters": 1000000,
+   "ns_per_op": 17.146065,
+   "insert_ns_per_entry": 127.72,
+   "chk": 3773685888462999462
+  },
+  {
+   "lg_slots": 14,
+   "slots": 16384,
+   "bytes": 262144,
+   "mode": "hit",
+   "rep": 1,
+   "iters": 2000000,
+   "ns_per_op": 21.2024285,
+   "insert_ns_per_entry": 109.03,
+   "chk": 5969798823872177671
+  },
+  {
+   "lg_slots": 14,
+   "slots": 16384,
+   "bytes": 262144,
+   "mode": "miss",
+   "rep": 1,
+   "iters": 2000000,
+   "ns_per_op": 40.7963125,
+   "insert_ns_per_entry": 90.46,
+   "chk": 0
+  },
+  {
+   "lg_slots": 15,
+   "slots": 32768,
+   "bytes": 524288,
+   "mode": "dep",
+   "rep": 1,
+   "iters": 1000000,
+   "ns_per_op": 19.891654,
+   "insert_ns_per_entry": 85.73,
+   "chk": 15279410582735938254
+  },
+  {
+   "lg_slots": 15,
+   "slots": 32768,
+   "bytes": 524288,
+   "mode": "hit",
+   "rep": 1,
+   "iters": 2000000,
+   "ns_per_op": 22.9323765,
+   "insert_ns_per_entry": 90.98,
+   "chk": 9520130031376135298
+  },
+  {
+   "lg_slots": 15,
+   "slots": 32768,
+   "bytes": 524288,
+   "mode": "miss",
+   "rep": 1,
+   "iters": 2000000,
+   "ns_per_op": 42.5564515,
+   "insert_ns_per_entry": 88.51,
+   "chk": 0
+  },
+  {
+   "lg_slots": 16,
+   "slots": 65536,
+   "bytes": 1048576,
+   "mode": "dep",
+   "rep": 1,
+   "iters": 1000000,
+   "ns_per_op": 16.675458,
+   "insert_ns_per_entry": 119.18,
+   "chk": 11616772620084666014
+  },
+  {
+   "lg_slots": 16,
+   "slots": 65536,
+   "bytes": 1048576,
+   "mode": "hit",
+   "rep": 1,
+   "iters": 2000000,
+   "ns_per_op": 23.7912365,
+   "insert_ns_per_entry": 92.09,
+   "chk": 14726452435797403331
+  },
+  {
+   "lg_slots": 16,
+   "slots": 65536,
+   "bytes": 1048576,
+   "mode": "miss",
+   "rep": 1,
+   "iters": 2000000,
+   "ns_per_op": 45.033155,
+   "insert_ns_per_entry": 90.42,
+   "chk": 0
+  },
+  {
+   "lg_slots": 17,
+   "slots": 131072,
+   "bytes": 2097152,
+   "mode": "dep",
+   "rep": 1,
+   "iters": 1000000,
+   "ns_per_op": 15.879828,
+   "insert_ns_per_entry": 91.91,
+   "chk": 2533402568082757013
+  },
+  {
+   "lg_slots": 17,
+   "slots": 131072,
+   "bytes": 2097152,
+   "mode": "hit",
+   "rep": 1,
+   "iters": 2000000,
+   "ns_per_op": 34.907662,
+   "insert_ns_per_entry": 89.8,
+   "chk": 4549656968892877145
+  },
+  {
+   "lg_slots": 17,
+   "slots": 131072,
+   "bytes": 2097152,
+   "mode": "miss",
+   "rep": 1,
+   "iters": 2000000,
+   "ns_per_op": 49.849503,
+   "insert_ns_per_entry": 195.73,
+   "chk": 0
+  },
+  {
+   "lg_slots": 18,
+   "slots": 262144,
+   "bytes": 4194304,
+   "mode": "dep",
+   "rep": 1,
+   "iters": 1000000,
+   "ns_per_op": 17.898028,
+   "insert_ns_per_entry": 95.85,
+   "chk": 13401257040993675731
+  },
+  {
+   "lg_slots": 18,
+   "slots": 262144,
+   "bytes": 4194304,
+   "mode": "hit",
+   "rep": 1,
+   "iters": 2000000,
+   "ns_per_op": 30.431866,
+   "insert_ns_per_entry": 92.07,
+   "chk": 2272061903465750230
+  },
+  {
+   "lg_slots": 18,
+   "slots": 262144,
+   "bytes": 4194304,
+   "mode": "miss",
+   "rep": 1,
+   "iters": 2000000,
+   "ns_per_op": 49.3967505,
+   "insert_ns_per_entry": 91.34,
+   "chk": 0
+  },
+  {
+   "lg_slots": 19,
+   "slots": 524288,
+   "bytes": 8388608,
+   "mode": "dep",
+   "rep": 1,
+   "iters": 1000000,
+   "ns_per_op": 17.717674,
+   "insert_ns_per_entry": 97.92,
+   "chk": 14654965872295287438
+  },
+  {
+   "lg_slots": 19,
+   "slots": 524288,
+   "bytes": 8388608,
+   "mode": "hit",
+   "rep": 1,
+   "iters": 2000000,
+   "ns_per_op": 30.5285995,
+   "insert_ns_per_entry": 102.82,
+   "chk": 2274671125471340070
+  },
+  {
+   "lg_slots": 19,
+   "slots": 524288,
+   "bytes": 8388608,
+   "mode": "miss",
+   "rep": 1,
+   "iters": 2000000,
+   "ns_per_op": 56.838603,
+   "insert_ns_per_entry": 103.45,
+   "chk": 0
+  },
+  {
+   "lg_slots": 20,
+   "slots": 1048576,
+   "bytes": 16777216,
+   "mode": "dep",
+   "rep": 1,
+   "iters": 1000000,
+   "ns_per_op": 34.338931,
+   "insert_ns_per_entry": 106.77,
+   "chk": 8528150025724075377
+  },
+  {
+   "lg_slots": 20,
+   "slots": 1048576,
+   "bytes": 16777216,
+   "mode": "hit",
+   "rep": 1,
+   "iters": 2000000,
+   "ns_per_op": 40.745054,
+   "insert_ns_per_entry": 112.6,
+   "chk": 6866397415652419437
+  },
+  {
+   "lg_slots": 20,
+   "slots": 1048576,
+   "bytes": 16777216,
+   "mode": "miss",
+   "rep": 1,
+   "iters": 2000000,
+   "ns_per_op": 69.975192,
+   "insert_ns_per_entry": 107.59,
+   "chk": 0
+  },
+  {
+   "lg_slots": 21,
+   "slots": 2097152,
+   "bytes": 33554432,
+   "mode": "dep",
+   "rep": 1,
+   "iters": 1000000,
+   "ns_per_op": 29.901608,
+   "insert_ns_per_entry": 132.69,
+   "chk": 9109364542106253423
+  },
+  {
+   "lg_slots": 21,
+   "slots": 2097152,
+   "bytes": 33554432,
+   "mode": "hit",
+   "rep": 1,
+   "iters": 2000000,
+   "ns_per_op": 47.680448,
+   "insert_ns_per_entry": 122.67,
+   "chk": 3390518734571786383
+  },
+  {
+   "lg_slots": 21,
+   "slots": 2097152,
+   "bytes": 33554432,
+   "mode": "miss",
+   "rep": 1,
+   "iters": 2000000,
+   "ns_per_op": 86.6882935,
+   "insert_ns_per_entry": 118.28,
+   "chk": 0
+  },
+  {
+   "lg_slots": 22,
+   "slots": 4194304,
+   "bytes": 67108864,
+   "mode": "dep",
+   "rep": 1,
+   "iters": 1000000,
+   "ns_per_op": 35.200459,
+   "insert_ns_per_entry": 121.96,
+   "chk": 12821139867982924976
+  },
+  {
+   "lg_slots": 22,
+   "slots": 4194304,
+   "bytes": 67108864,
+   "mode": "hit",
+   "rep": 1,
+   "iters": 2000000,
+   "ns_per_op": 55.2730205,
+   "insert_ns_per_entry": 123.6,
+   "chk": 4663115678911691241
+  },
+  {
+   "lg_slots": 22,
+   "slots": 4194304,
+   "bytes": 67108864,
+   "mode": "miss",
+   "rep": 1,
+   "iters": 2000000,
+   "ns_per_op": 87.911438,
+   "insert_ns_per_entry": 121.62,
+   "chk": 0
+  },
+  {
+   "lg_slots": 23,
+   "slots": 8388608,
+   "bytes": 134217728,
+   "mode": "dep",
+   "rep": 1,
+   "iters": 1000000,
+   "ns_per_op": 44.49178,
+   "insert_ns_per_entry": 138.54,
+   "chk": 6247371710093146841
+  },
+  {
+   "lg_slots": 23,
+   "slots": 8388608,
+   "bytes": 134217728,
+   "mode": "hit",
+   "rep": 1,
+   "iters": 2000000,
+   "ns_per_op": 67.3829745,
+   "insert_ns_per_entry": 131.88,
+   "chk": 13119757248443915107
+  },
+  {
+   "lg_slots": 23,
+   "slots": 8388608,
+   "bytes": 134217728,
+   "mode": "miss",
+   "rep": 1,
+   "iters": 2000000,
+   "ns_per_op": 99.0086065,
+   "insert_ns_per_entry": 151.58,
+   "chk": 0
+  },
+  {
+   "lg_slots": 10,
+   "slots": 1024,
+   "bytes": 16384,
+   "mode": "dep",
+   "rep": 1,
+   "iters": 1000000,
+   "ns_per_op": 15.413384,
+   "insert_ns_per_entry": 25.07,
+   "chk": 518611572567532316
+  },
+  {
+   "lg_slots": 10,
+   "slots": 1024,
+   "bytes": 16384,
+   "mode": "miss",
+   "rep": 2,
+   "iters": 2000000,
+   "ns_per_op": 39.256407,
+   "insert_ns_per_entry": 26.08,
+   "chk": 0
+  },
+  {
+   "lg_slots": 11,
+   "slots": 2048,
+   "bytes": 32768,
+   "mode": "dep",
+   "rep": 2,
+   "iters": 1000000,
+   "ns_per_op": 15.943249,
+   "insert_ns_per_entry": 24.25,
+   "chk": 2543386889089255359
+  },
+  {
+   "lg_slots": 11,
+   "slots": 2048,
+   "bytes": 32768,
+   "mode": "hit",
+   "rep": 2,
+   "iters": 2000000,
+   "ns_per_op": 20.3605065,
+   "insert_ns_per_entry": 24.07,
+   "chk": 7871175164329951554
+  },
+  {
+   "lg_slots": 11,
+   "slots": 2048,
+   "bytes": 32768,
+   "mode": "miss",
+   "rep": 2,
+   "iters": 2000000,
+   "ns_per_op": 38.590616,
+   "insert_ns_per_entry": 24.54,
+   "chk": 0
+  },
+  {
+   "lg_slots": 12,
+   "slots": 4096,
+   "bytes": 65536,
+   "mode": "dep",
+   "rep": 2,
+   "iters": 1000000,
+   "ns_per_op": 16.265954,
+   "insert_ns_per_entry": 22.02,
+   "chk": 3834710517894672103
+  },
+  {
+   "lg_slots": 12,
+   "slots": 4096,
+   "bytes": 65536,
+   "mode": "hit",
+   "rep": 2,
+   "iters": 2000000,
+   "ns_per_op": 18.850377,
+   "insert_ns_per_entry": 22.39,
+   "chk": 15288824774485190498
+  },
+  {
+   "lg_slots": 12,
+   "slots": 4096,
+   "bytes": 65536,
+   "mode": "miss",
+   "rep": 2,
+   "iters": 2000000,
+   "ns_per_op": 40.747589,
+   "insert_ns_per_entry": 22.0,
+   "chk": 0
+  },
+  {
+   "lg_slots": 13,
+   "slots": 8192,
+   "bytes": 131072,
+   "mode": "dep",
+   "rep": 2,
+   "iters": 1000000,
+   "ns_per_op": 16.963122,
+   "insert_ns_per_entry": 22.36,
+   "chk": 16022588559769691655
+  },
+  {
+   "lg_slots": 13,
+   "slots": 8192,
+   "bytes": 131072,
+   "mode": "hit",
+   "rep": 2,
+   "iters": 2000000,
+   "ns_per_op": 20.223728,
+   "insert_ns_per_entry": 22.5,
+   "chk": 17779244786716647249
+  },
+  {
+   "lg_slots": 13,
+   "slots": 8192,
+   "bytes": 131072,
+   "mode": "miss",
+   "rep": 2,
+   "iters": 2000000,
+   "ns_per_op": 40.274199,
+   "insert_ns_per_entry": 40.42,
+   "chk": 0
+  },
+  {
+   "lg_slots": 14,
+   "slots": 16384,
+   "bytes": 262144,
+   "mode": "dep",
+   "rep": 2,
+   "iters": 1000000,
+   "ns_per_op": 32.82255,
+   "insert_ns_per_entry": 334.89,
+   "chk": 3773685888462999462
+  },
+  {
+   "lg_slots": 14,
+   "slots": 16384,
+   "bytes": 262144,
+   "mode": "hit",
+   "rep": 2,
+   "iters": 2000000,
+   "ns_per_op": 20.573706,
+   "insert_ns_per_entry": 91.8,
+   "chk": 5969798823872177671
+  },
+  {
+   "lg_slots": 14,
+   "slots": 16384,
+   "bytes": 262144,
+   "mode": "miss",
+   "rep": 2,
+   "iters": 2000000,
+   "ns_per_op": 40.4484195,
+   "insert_ns_per_entry": 80.23,
+   "chk": 0
+  },
+  {
+   "lg_slots": 15,
+   "slots": 32768,
+   "bytes": 524288,
+   "mode": "dep",
+   "rep": 2,
+   "iters": 1000000,
+   "ns_per_op": 20.654718,
+   "insert_ns_per_entry": 85.54,
+   "chk": 15279410582735938254
+  },
+  {
+   "lg_slots": 15,
+   "slots": 32768,
+   "bytes": 524288,
+   "mode": "hit",
+   "rep": 2,
+   "iters": 2000000,
+   "ns_per_op": 21.6039435,
+   "insert_ns_per_entry": 84.9,
+   "chk": 9520130031376135298
+  },
+  {
+   "lg_slots": 15,
+   "slots": 32768,
+   "bytes": 524288,
+   "mode": "miss",
+   "rep": 2,
+   "iters": 2000000,
+   "ns_per_op": 44.4214895,
+   "insert_ns_per_entry": 90.15,
+   "chk": 0
+  },
+  {
+   "lg_slots": 16,
+   "slots": 65536,
+   "bytes": 1048576,
+   "mode": "dep",
+   "rep": 2,
+   "iters": 1000000,
+   "ns_per_op": 16.210251,
+   "insert_ns_per_entry": 96.87,
+   "chk": 11616772620084666014
+  },
+  {
+   "lg_slots": 16,
+   "slots": 65536,
+   "bytes": 1048576,
+   "mode": "hit",
+   "rep": 2,
+   "iters": 2000000,
+   "ns_per_op": 27.3824725,
+   "insert_ns_per_entry": 98.97,
+   "chk": 14726452435797403331
+  },
+  {
+   "lg_slots": 16,
+   "slots": 65536,
+   "bytes": 1048576,
+   "mode": "miss",
+   "rep": 2,
+   "iters": 2000000,
+   "ns_per_op": 46.4242075,
+   "insert_ns_per_entry": 96.58,
+   "chk": 0
+  },
+  {
+   "lg_slots": 17,
+   "slots": 131072,
+   "bytes": 2097152,
+   "mode": "dep",
+   "rep": 2,
+   "iters": 1000000,
+   "ns_per_op": 15.731432,
+   "insert_ns_per_entry": 87.21,
+   "chk": 2533402568082757013
+  },
+  {
+   "lg_slots": 17,
+   "slots": 131072,
+   "bytes": 2097152,
+   "mode": "hit",
+   "rep": 2,
+   "iters": 2000000,
+   "ns_per_op": 23.7516835,
+   "insert_ns_per_entry": 90.97,
+   "chk": 4549656968892877145
+  },
+  {
+   "lg_slots": 17,
+   "slots": 131072,
+   "bytes": 2097152,
+   "mode": "miss",
+   "rep": 2,
+   "iters": 2000000,
+   "ns_per_op": 47.4846085,
+   "insert_ns_per_entry": 104.4,
+   "chk": 0
+  },
+  {
+   "lg_slots": 18,
+   "slots": 262144,
+   "bytes": 4194304,
+   "mode": "dep",
+   "rep": 2,
+   "iters": 1000000,
+   "ns_per_op": 15.911746,
+   "insert_ns_per_entry": 91.22,
+   "chk": 13401257040993675731
+  },
+  {
+   "lg_slots": 18,
+   "slots": 262144,
+   "bytes": 4194304,
+   "mode": "hit",
+   "rep": 2,
+   "iters": 2000000,
+   "ns_per_op": 25.893123,
+   "insert_ns_per_entry": 93.66,
+   "chk": 2272061903465750230
+  },
+  {
+   "lg_slots": 18,
+   "slots": 262144,
+   "bytes": 4194304,
+   "mode": "miss",
+   "rep": 2,
+   "iters": 2000000,
+   "ns_per_op": 49.9437945,
+   "insert_ns_per_entry": 93.27,
+   "chk": 0
+  },
+  {
+   "lg_slots": 19,
+   "slots": 524288,
+   "bytes": 8388608,
+   "mode": "dep",
+   "rep": 2,
+   "iters": 1000000,
+   "ns_per_op": 15.64806,
+   "insert_ns_per_entry": 101.26,
+   "chk": 14654965872295287438
+  },
+  {
+   "lg_slots": 19,
+   "slots": 524288,
+   "bytes": 8388608,
+   "mode": "hit",
+   "rep": 2,
+   "iters": 2000000,
+   "ns_per_op": 33.490131,
+   "insert_ns_per_entry": 246.98,
+   "chk": 2274671125471340070
+  },
+  {
+   "lg_slots": 19,
+   "slots": 524288,
+   "bytes": 8388608,
+   "mode": "miss",
+   "rep": 2,
+   "iters": 2000000,
+   "ns_per_op": 58.5399725,
+   "insert_ns_per_entry": 106.71,
+   "chk": 0
+  },
+  {
+   "lg_slots": 20,
+   "slots": 1048576,
+   "bytes": 16777216,
+   "mode": "dep",
+   "rep": 2,
+   "iters": 1000000,
+   "ns_per_op": 33.339882,
+   "insert_ns_per_entry": 111.42,
+   "chk": 8528150025724075377
+  },
+  {
+   "lg_slots": 20,
+   "slots": 1048576,
+   "bytes": 16777216,
+   "mode": "hit",
+   "rep": 2,
+   "iters": 2000000,
+   "ns_per_op": 43.3098495,
+   "insert_ns_per_entry": 118.69,
+   "chk": 6866397415652419437
+  },
+  {
+   "lg_slots": 20,
+   "slots": 1048576,
+   "bytes": 16777216,
+   "mode": "miss",
+   "rep": 2,
+   "iters": 2000000,
+   "ns_per_op": 74.0332515,
+   "insert_ns_per_entry": 111.73,
+   "chk": 0
+  },
+  {
+   "lg_slots": 21,
+   "slots": 2097152,
+   "bytes": 33554432,
+   "mode": "dep",
+   "rep": 2,
+   "iters": 1000000,
+   "ns_per_op": 28.159154,
+   "insert_ns_per_entry": 118.46,
+   "chk": 9109364542106253423
+  },
+  {
+   "lg_slots": 21,
+   "slots": 2097152,
+   "bytes": 33554432,
+   "mode": "hit",
+   "rep": 2,
+   "iters": 2000000,
+   "ns_per_op": 45.5321235,
+   "insert_ns_per_entry": 129.19,
+   "chk": 3390518734571786383
+  },
+  {
+   "lg_slots": 21,
+   "slots": 2097152,
+   "bytes": 33554432,
+   "mode": "miss",
+   "rep": 2,
+   "iters": 2000000,
+   "ns_per_op": 85.049671,
+   "insert_ns_per_entry": 118.14,
+   "chk": 0
+  },
+  {
+   "lg_slots": 22,
+   "slots": 4194304,
+   "bytes": 67108864,
+   "mode": "dep",
+   "rep": 2,
+   "iters": 1000000,
+   "ns_per_op": 36.295303,
+   "insert_ns_per_entry": 127.23,
+   "chk": 12821139867982924976
+  },
+  {
+   "lg_slots": 22,
+   "slots": 4194304,
+   "bytes": 67108864,
+   "mode": "hit",
+   "rep": 2,
+   "iters": 2000000,
+   "ns_per_op": 55.8750765,
+   "insert_ns_per_entry": 122.77,
+   "chk": 4663115678911691241
+  },
+  {
+   "lg_slots": 22,
+   "slots": 4194304,
+   "bytes": 67108864,
+   "mode": "miss",
+   "rep": 2,
+   "iters": 2000000,
+   "ns_per_op": 88.9804475,
+   "insert_ns_per_entry": 130.13,
+   "chk": 0
+  },
+  {
+   "lg_slots": 23,
+   "slots": 8388608,
+   "bytes": 134217728,
+   "mode": "dep",
+   "rep": 2,
+   "iters": 1000000,
+   "ns_per_op": 39.67193,
+   "insert_ns_per_entry": 148.02,
+   "chk": 6247371710093146841
+  },
+  {
+   "lg_slots": 23,
+   "slots": 8388608,
+   "bytes": 134217728,
+   "mode": "hit",
+   "rep": 2,
+   "iters": 2000000,
+   "ns_per_op": 66.9158915,
+   "insert_ns_per_entry": 130.78,
+   "chk": 13119757248443915107
+  },
+  {
+   "lg_slots": 23,
+   "slots": 8388608,
+   "bytes": 134217728,
+   "mode": "miss",
+   "rep": 2,
+   "iters": 2000000,
+   "ns_per_op": 98.2299995,
+   "insert_ns_per_entry": 137.23,
+   "chk": 0
+  },
+  {
+   "lg_slots": 10,
+   "slots": 1024,
+   "bytes": 16384,
+   "mode": "dep",
+   "rep": 2,
+   "iters": 1000000,
+   "ns_per_op": 15.414871,
+   "insert_ns_per_entry": 25.49,
+   "chk": 518611572567532316
+  },
+  {
+   "lg_slots": 10,
+   "slots": 1024,
+   "bytes": 16384,
+   "mode": "hit",
+   "rep": 2,
+   "iters": 2000000,
+   "ns_per_op": 19.022166,
+   "insert_ns_per_entry": 26.17,
+   "chk": 13441062507674106611
+  },
+  {
+   "lg_slots": 11,
+   "slots": 2048,
+   "bytes": 32768,
+   "mode": "dep",
+   "rep": 3,
+   "iters": 1000000,
+   "ns_per_op": 43.069564,
+   "insert_ns_per_entry": 24.14,
+   "chk": 2543386889089255359
+  },
+  {
+   "lg_slots": 11,
+   "slots": 2048,
+   "bytes": 32768,
+   "mode": "hit",
+   "rep": 3,
+   "iters": 2000000,
+   "ns_per_op": 19.279044,
+   "insert_ns_per_entry": 24.4,
+   "chk": 7871175164329951554
+  },
+  {
+   "lg_slots": 11,
+   "slots": 2048,
+   "bytes": 32768,
+   "mode": "miss",
+   "rep": 3,
+   "iters": 2000000,
+   "ns_per_op": 37.1320805,
+   "insert_ns_per_entry": 47.4,
+   "chk": 0
+  },
+  {
+   "lg_slots": 12,
+   "slots": 4096,
+   "bytes": 65536,
+   "mode": "dep",
+   "rep": 3,
+   "iters": 1000000,
+   "ns_per_op": 16.75104,
+   "insert_ns_per_entry": 22.18,
+   "chk": 3834710517894672103
+  },
+  {
+   "lg_slots": 12,
+   "slots": 4096,
+   "bytes": 65536,
+   "mode": "hit",
+   "rep": 3,
+   "iters": 2000000,
+   "ns_per_op": 18.372066,
+   "insert_ns_per_entry": 21.76,
+   "chk": 15288824774485190498
+  },
+  {
+   "lg_slots": 12,
+   "slots": 4096,
+   "bytes": 65536,
+   "mode": "miss",
+   "rep": 3,
+   "iters": 2000000,
+   "ns_per_op": 39.446008,
+   "insert_ns_per_entry": 22.02,
+   "chk": 0
+  },
+  {
+   "lg_slots": 13,
+   "slots": 8192,
+   "bytes": 131072,
+   "mode": "dep",
+   "rep": 3,
+   "iters": 1000000,
+   "ns_per_op": 16.461933,
+   "insert_ns_per_entry": 22.92,
+   "chk": 16022588559769691655
+  },
+  {
+   "lg_slots": 13,
+   "slots": 8192,
+   "bytes": 131072,
+   "mode": "hit",
+   "rep": 3,
+   "iters": 2000000,
+   "ns_per_op": 19.6972995,
+   "insert_ns_per_entry": 22.41,
+   "chk": 17779244786716647249
+  },
+  {
+   "lg_slots": 13,
+   "slots": 8192,
+   "bytes": 131072,
+   "mode": "miss",
+   "rep": 3,
+   "iters": 2000000,
+   "ns_per_op": 39.9440985,
+   "insert_ns_per_entry": 22.46,
+   "chk": 0
+  },
+  {
+   "lg_slots": 14,
+   "slots": 16384,
+   "bytes": 262144,
+   "mode": "dep",
+   "rep": 3,
+   "iters": 1000000,
+   "ns_per_op": 16.578741,
+   "insert_ns_per_entry": 94.97,
+   "chk": 3773685888462999462
+  },
+  {
+   "lg_slots": 14,
+   "slots": 16384,
+   "bytes": 262144,
+   "mode": "hit",
+   "rep": 3,
+   "iters": 2000000,
+   "ns_per_op": 19.989079,
+   "insert_ns_per_entry": 102.72,
+   "chk": 5969798823872177671
+  },
+  {
+   "lg_slots": 14,
+   "slots": 16384,
+   "bytes": 262144,
+   "mode": "miss",
+   "rep": 3,
+   "iters": 2000000,
+   "ns_per_op": 40.0382575,
+   "insert_ns_per_entry": 81.92,
+   "chk": 0
+  },
+  {
+   "lg_slots": 15,
+   "slots": 32768,
+   "bytes": 524288,
+   "mode": "dep",
+   "rep": 3,
+   "iters": 1000000,
+   "ns_per_op": 20.395778,
+   "insert_ns_per_entry": 85.38,
+   "chk": 15279410582735938254
+  },
+  {
+   "lg_slots": 15,
+   "slots": 32768,
+   "bytes": 524288,
+   "mode": "hit",
+   "rep": 3,
+   "iters": 2000000,
+   "ns_per_op": 21.840259,
+   "insert_ns_per_entry": 86.11,
+   "chk": 9520130031376135298
+  },
+  {
+   "lg_slots": 15,
+   "slots": 32768,
+   "bytes": 524288,
+   "mode": "miss",
+   "rep": 3,
+   "iters": 2000000,
+   "ns_per_op": 41.856895,
+   "insert_ns_per_entry": 86.46,
+   "chk": 0
+  },
+  {
+   "lg_slots": 16,
+   "slots": 65536,
+   "bytes": 1048576,
+   "mode": "dep",
+   "rep": 3,
+   "iters": 1000000,
+   "ns_per_op": 16.408065,
+   "insert_ns_per_entry": 91.09,
+   "chk": 11616772620084666014
+  },
+  {
+   "lg_slots": 16,
+   "slots": 65536,
+   "bytes": 1048576,
+   "mode": "hit",
+   "rep": 3,
+   "iters": 2000000,
+   "ns_per_op": 23.351642,
+   "insert_ns_per_entry": 90.28,
+   "chk": 14726452435797403331
+  },
+  {
+   "lg_slots": 16,
+   "slots": 65536,
+   "bytes": 1048576,
+   "mode": "miss",
+   "rep": 3,
+   "iters": 2000000,
+   "ns_per_op": 45.630127,
+   "insert_ns_per_entry": 98.32,
+   "chk": 0
+  },
+  {
+   "lg_slots": 17,
+   "slots": 131072,
+   "bytes": 2097152,
+   "mode": "dep",
+   "rep": 3,
+   "iters": 1000000,
+   "ns_per_op": 16.772826,
+   "insert_ns_per_entry": 87.92,
+   "chk": 2533402568082757013
+  },
+  {
+   "lg_slots": 17,
+   "slots": 131072,
+   "bytes": 2097152,
+   "mode": "hit",
+   "rep": 3,
+   "iters": 2000000,
+   "ns_per_op": 24.0831365,
+   "insert_ns_per_entry": 89.35,
+   "chk": 4549656968892877145
+  },
+  {
+   "lg_slots": 17,
+   "slots": 131072,
+   "bytes": 2097152,
+   "mode": "miss",
+   "rep": 3,
+   "iters": 2000000,
+   "ns_per_op": 47.895354,
+   "insert_ns_per_entry": 89.46,
+   "chk": 0
+  },
+  {
+   "lg_slots": 18,
+   "slots": 262144,
+   "bytes": 4194304,
+   "mode": "dep",
+   "rep": 3,
+   "iters": 1000000,
+   "ns_per_op": 15.379352,
+   "insert_ns_per_entry": 91.34,
+   "chk": 13401257040993675731
+  },
+  {
+   "lg_slots": 18,
+   "slots": 262144,
+   "bytes": 4194304,
+   "mode": "hit",
+   "rep": 3,
+   "iters": 2000000,
+   "ns_per_op": 25.374311,
+   "insert_ns_per_entry": 94.63,
+   "chk": 2272061903465750230
+  },
+  {
+   "lg_slots": 18,
+   "slots": 262144,
+   "bytes": 4194304,
+   "mode": "miss",
+   "rep": 3,
+   "iters": 2000000,
+   "ns_per_op": 50.066981,
+   "insert_ns_per_entry": 105.08,
+   "chk": 0
+  },
+  {
+   "lg_slots": 19,
+   "slots": 524288,
+   "bytes": 8388608,
+   "mode": "dep",
+   "rep": 3,
+   "iters": 1000000,
+   "ns_per_op": 15.930198,
+   "insert_ns_per_entry": 98.85,
+   "chk": 14654965872295287438
+  },
+  {
+   "lg_slots": 19,
+   "slots": 524288,
+   "bytes": 8388608,
+   "mode": "hit",
+   "rep": 3,
+   "iters": 2000000,
+   "ns_per_op": 30.3302155,
+   "insert_ns_per_entry": 103.08,
+   "chk": 2274671125471340070
+  },
+  {
+   "lg_slots": 19,
+   "slots": 524288,
+   "bytes": 8388608,
+   "mode": "miss",
+   "rep": 3,
+   "iters": 2000000,
+   "ns_per_op": 60.1749675,
+   "insert_ns_per_entry": 106.56,
+   "chk": 0
+  },
+  {
+   "lg_slots": 20,
+   "slots": 1048576,
+   "bytes": 16777216,
+   "mode": "dep",
+   "rep": 3,
+   "iters": 1000000,
+   "ns_per_op": 33.315699,
+   "insert_ns_per_entry": 114.7,
+   "chk": 8528150025724075377
+  },
+  {
+   "lg_slots": 20,
+   "slots": 1048576,
+   "bytes": 16777216,
+   "mode": "hit",
+   "rep": 3,
+   "iters": 2000000,
+   "ns_per_op": 39.3920755,
+   "insert_ns_per_entry": 110.89,
+   "chk": 6866397415652419437
+  },
+  {
+   "lg_slots": 20,
+   "slots": 1048576,
+   "bytes": 16777216,
+   "mode": "miss",
+   "rep": 3,
+   "iters": 2000000,
+   "ns_per_op": 71.2934795,
+   "insert_ns_per_entry": 116.48,
+   "chk": 0
+  },
+  {
+   "lg_slots": 21,
+   "slots": 2097152,
+   "bytes": 33554432,
+   "mode": "dep",
+   "rep": 3,
+   "iters": 1000000,
+   "ns_per_op": 28.903858,
+   "insert_ns_per_entry": 116.4,
+   "chk": 9109364542106253423
+  },
+  {
+   "lg_slots": 21,
+   "slots": 2097152,
+   "bytes": 33554432,
+   "mode": "hit",
+   "rep": 3,
+   "iters": 2000000,
+   "ns_per_op": 48.917167,
+   "insert_ns_per_entry": 142.04,
+   "chk": 3390518734571786383
+  },
+  {
+   "lg_slots": 21,
+   "slots": 2097152,
+   "bytes": 33554432,
+   "mode": "miss",
+   "rep": 3,
+   "iters": 2000000,
+   "ns_per_op": 85.7972595,
+   "insert_ns_per_entry": 117.08,
+   "chk": 0
+  },
+  {
+   "lg_slots": 22,
+   "slots": 4194304,
+   "bytes": 67108864,
+   "mode": "dep",
+   "rep": 3,
+   "iters": 1000000,
+   "ns_per_op": 38.180158,
+   "insert_ns_per_entry": 129.75,
+   "chk": 12821139867982924976
+  },
+  {
+   "lg_slots": 22,
+   "slots": 4194304,
+   "bytes": 67108864,
+   "mode": "hit",
+   "rep": 3,
+   "iters": 2000000,
+   "ns_per_op": 53.018308,
+   "insert_ns_per_entry": 128.21,
+   "chk": 4663115678911691241
+  },
+  {
+   "lg_slots": 22,
+   "slots": 4194304,
+   "bytes": 67108864,
+   "mode": "miss",
+   "rep": 3,
+   "iters": 2000000,
+   "ns_per_op": 90.196843,
+   "insert_ns_per_entry": 126.45,
+   "chk": 0
+  },
+  {
+   "lg_slots": 23,
+   "slots": 8388608,
+   "bytes": 134217728,
+   "mode": "dep",
+   "rep": 3,
+   "iters": 1000000,
+   "ns_per_op": 43.470802,
+   "insert_ns_per_entry": 147.42,
+   "chk": 6247371710093146841
+  },
+  {
+   "lg_slots": 23,
+   "slots": 8388608,
+   "bytes": 134217728,
+   "mode": "hit",
+   "rep": 3,
+   "iters": 2000000,
+   "ns_per_op": 63.6828645,
+   "insert_ns_per_entry": 131.28,
+   "chk": 13119757248443915107
+  },
+  {
+   "lg_slots": 23,
+   "slots": 8388608,
+   "bytes": 134217728,
+   "mode": "miss",
+   "rep": 3,
+   "iters": 2000000,
+   "ns_per_op": 98.9902615,
+   "insert_ns_per_entry": 138.24,
+   "chk": 0
+  },
+  {
+   "lg_slots": 10,
+   "slots": 1024,
+   "bytes": 16384,
+   "mode": "dep",
+   "rep": 3,
+   "iters": 1000000,
+   "ns_per_op": 15.189422,
+   "insert_ns_per_entry": 25.59,
+   "chk": 518611572567532316
+  },
+  {
+   "lg_slots": 10,
+   "slots": 1024,
+   "bytes": 16384,
+   "mode": "hit",
+   "rep": 3,
+   "iters": 2000000,
+   "ns_per_op": 18.3500935,
+   "insert_ns_per_entry": 26.18,
+   "chk": 13441062507674106611
+  },
+  {
+   "lg_slots": 10,
+   "slots": 1024,
+   "bytes": 16384,
+   "mode": "miss",
+   "rep": 3,
+   "iters": 2000000,
+   "ns_per_op": 36.888195,
+   "insert_ns_per_entry": 25.58,
+   "chk": 0
+  },
+  {
+   "lg_slots": 11,
+   "slots": 2048,
+   "bytes": 32768,
+   "mode": "hit",
+   "rep": 4,
+   "iters": 2000000,
+   "ns_per_op": 21.132632,
+   "insert_ns_per_entry": 44.41,
+   "chk": 7871175164329951554
+  },
+  {
+   "lg_slots": 11,
+   "slots": 2048,
+   "bytes": 32768,
+   "mode": "miss",
+   "rep": 4,
+   "iters": 2000000,
+   "ns_per_op": 37.950728,
+   "insert_ns_per_entry": 24.18,
+   "chk": 0
+  },
+  {
+   "lg_slots": 12,
+   "slots": 4096,
+   "bytes": 65536,
+   "mode": "dep",
+   "rep": 4,
+   "iters": 1000000,
+   "ns_per_op": 16.220482,
+   "insert_ns_per_entry": 22.21,
+   "chk": 3834710517894672103
+  },
+  {
+   "lg_slots": 12,
+   "slots": 4096,
+   "bytes": 65536,
+   "mode": "hit",
+   "rep": 4,
+   "iters": 2000000,
+   "ns_per_op": 18.7783495,
+   "insert_ns_per_entry": 21.72,
+   "chk": 15288824774485190498
+  },
+  {
+   "lg_slots": 12,
+   "slots": 4096,
+   "bytes": 65536,
+   "mode": "miss",
+   "rep": 4,
+   "iters": 2000000,
+   "ns_per_op": 40.182406,
+   "insert_ns_per_entry": 21.65,
+   "chk": 0
+  },
+  {
+   "lg_slots": 13,
+   "slots": 8192,
+   "bytes": 131072,
+   "mode": "dep",
+   "rep": 4,
+   "iters": 1000000,
+   "ns_per_op": 19.726941,
+   "insert_ns_per_entry": 22.35,
+   "chk": 16022588559769691655
+  },
+  {
+   "lg_slots": 13,
+   "slots": 8192,
+   "bytes": 131072,
+   "mode": "hit",
+   "rep": 4,
+   "iters": 2000000,
+   "ns_per_op": 21.3544105,
+   "insert_ns_per_entry": 37.68,
+   "chk": 17779244786716647249
+  },
+  {
+   "lg_slots": 13,
+   "slots": 8192,
+   "bytes": 131072,
+   "mode": "miss",
+   "rep": 4,
+   "iters": 2000000,
+   "ns_per_op": 41.781985,
+   "insert_ns_per_entry": 22.57,
+   "chk": 0
+  },
+  {
+   "lg_slots": 14,
+   "slots": 16384,
+   "bytes": 262144,
+   "mode": "dep",
+   "rep": 4,
+   "iters": 1000000,
+   "ns_per_op": 16.29236,
+   "insert_ns_per_entry": 81.82,
+   "chk": 3773685888462999462
+  },
+  {
+   "lg_slots": 14,
+   "slots": 16384,
+   "bytes": 262144,
+   "mode": "hit",
+   "rep": 4,
+   "iters": 2000000,
+   "ns_per_op": 21.259187,
+   "insert_ns_per_entry": 82.25,
+   "chk": 5969798823872177671
+  },
+  {
+   "lg_slots": 14,
+   "slots": 16384,
+   "bytes": 262144,
+   "mode": "miss",
+   "rep": 4,
+   "iters": 2000000,
+   "ns_per_op": 40.416273,
+   "insert_ns_per_entry": 80.84,
+   "chk": 0
+  },
+  {
+   "lg_slots": 15,
+   "slots": 32768,
+   "bytes": 524288,
+   "mode": "dep",
+   "rep": 4,
+   "iters": 1000000,
+   "ns_per_op": 20.811091,
+   "insert_ns_per_entry": 86.27,
+   "chk": 15279410582735938254
+  },
+  {
+   "lg_slots": 15,
+   "slots": 32768,
+   "bytes": 524288,
+   "mode": "hit",
+   "rep": 4,
+   "iters": 2000000,
+   "ns_per_op": 21.2879925,
+   "insert_ns_per_entry": 84.38,
+   "chk": 9520130031376135298
+  },
+  {
+   "lg_slots": 15,
+   "slots": 32768,
+   "bytes": 524288,
+   "mode": "miss",
+   "rep": 4,
+   "iters": 2000000,
+   "ns_per_op": 42.407736,
+   "insert_ns_per_entry": 86.3,
+   "chk": 0
+  },
+  {
+   "lg_slots": 16,
+   "slots": 65536,
+   "bytes": 1048576,
+   "mode": "dep",
+   "rep": 4,
+   "iters": 1000000,
+   "ns_per_op": 16.406663,
+   "insert_ns_per_entry": 85.42,
+   "chk": 11616772620084666014
+  },
+  {
+   "lg_slots": 16,
+   "slots": 65536,
+   "bytes": 1048576,
+   "mode": "hit",
+   "rep": 4,
+   "iters": 2000000,
+   "ns_per_op": 22.714808,
+   "insert_ns_per_entry": 89.11,
+   "chk": 14726452435797403331
+  },
+  {
+   "lg_slots": 16,
+   "slots": 65536,
+   "bytes": 1048576,
+   "mode": "miss",
+   "rep": 4,
+   "iters": 2000000,
+   "ns_per_op": 50.282762,
+   "insert_ns_per_entry": 87.26,
+   "chk": 0
+  },
+  {
+   "lg_slots": 17,
+   "slots": 131072,
+   "bytes": 2097152,
+   "mode": "dep",
+   "rep": 4,
+   "iters": 1000000,
+   "ns_per_op": 16.599267,
+   "insert_ns_per_entry": 119.9,
+   "chk": 2533402568082757013
+  },
+  {
+   "lg_slots": 17,
+   "slots": 131072,
+   "bytes": 2097152,
+   "mode": "hit",
+   "rep": 4,
+   "iters": 2000000,
+   "ns_per_op": 23.928947,
+   "insert_ns_per_entry": 119.79,
+   "chk": 4549656968892877145
+  },
+  {
+   "lg_slots": 17,
+   "slots": 131072,
+   "bytes": 2097152,
+   "mode": "miss",
+   "rep": 4,
+   "iters": 2000000,
+   "ns_per_op": 47.380708,
+   "insert_ns_per_entry": 87.18,
+   "chk": 0
+  },
+  {
+   "lg_slots": 18,
+   "slots": 262144,
+   "bytes": 4194304,
+   "mode": "dep",
+   "rep": 4,
+   "iters": 1000000,
+   "ns_per_op": 15.332091,
+   "insert_ns_per_entry": 88.82,
+   "chk": 13401257040993675731
+  },
+  {
+   "lg_slots": 18,
+   "slots": 262144,
+   "bytes": 4194304,
+   "mode": "hit",
+   "rep": 4,
+   "iters": 2000000,
+   "ns_per_op": 25.194279,
+   "insert_ns_per_entry": 91.37,
+   "chk": 2272061903465750230
+  },
+  {
+   "lg_slots": 18,
+   "slots": 262144,
+   "bytes": 4194304,
+   "mode": "miss",
+   "rep": 4,
+   "iters": 2000000,
+   "ns_per_op": 48.6887225,
+   "insert_ns_per_entry": 97.95,
+   "chk": 0
+  },
+  {
+   "lg_slots": 19,
+   "slots": 524288,
+   "bytes": 8388608,
+   "mode": "dep",
+   "rep": 4,
+   "iters": 1000000,
+   "ns_per_op": 15.558003,
+   "insert_ns_per_entry": 109.8,
+   "chk": 14654965872295287438
+  },
+  {
+   "lg_slots": 19,
+   "slots": 524288,
+   "bytes": 8388608,
+   "mode": "hit",
+   "rep": 4,
+   "iters": 2000000,
+   "ns_per_op": 30.1772755,
+   "insert_ns_per_entry": 96.46,
+   "chk": 2274671125471340070
+  },
+  {
+   "lg_slots": 19,
+   "slots": 524288,
+   "bytes": 8388608,
+   "mode": "miss",
+   "rep": 4,
+   "iters": 2000000,
+   "ns_per_op": 64.031995,
+   "insert_ns_per_entry": 97.69,
+   "chk": 0
+  },
+  {
+   "lg_slots": 20,
+   "slots": 1048576,
+   "bytes": 16777216,
+   "mode": "dep",
+   "rep": 4,
+   "iters": 1000000,
+   "ns_per_op": 33.341982,
+   "insert_ns_per_entry": 110.53,
+   "chk": 8528150025724075377
+  },
+  {
+   "lg_slots": 20,
+   "slots": 1048576,
+   "bytes": 16777216,
+   "mode": "hit",
+   "rep": 4,
+   "iters": 2000000,
+   "ns_per_op": 37.183839,
+   "insert_ns_per_entry": 102.23,
+   "chk": 6866397415652419437
+  },
+  {
+   "lg_slots": 20,
+   "slots": 1048576,
+   "bytes": 16777216,
+   "mode": "miss",
+   "rep": 4,
+   "iters": 2000000,
+   "ns_per_op": 65.399664,
+   "insert_ns_per_entry": 101.77,
+   "chk": 0
+  },
+  {
+   "lg_slots": 21,
+   "slots": 2097152,
+   "bytes": 33554432,
+   "mode": "dep",
+   "rep": 4,
+   "iters": 1000000,
+   "ns_per_op": 28.633008,
+   "insert_ns_per_entry": 116.13,
+   "chk": 9109364542106253423
+  },
+  {
+   "lg_slots": 21,
+   "slots": 2097152,
+   "bytes": 33554432,
+   "mode": "hit",
+   "rep": 4,
+   "iters": 2000000,
+   "ns_per_op": 47.29556,
+   "insert_ns_per_entry": 117.83,
+   "chk": 3390518734571786383
+  },
+  {
+   "lg_slots": 21,
+   "slots": 2097152,
+   "bytes": 33554432,
+   "mode": "miss",
+   "rep": 4,
+   "iters": 2000000,
+   "ns_per_op": 93.43922,
+   "insert_ns_per_entry": 120.59,
+   "chk": 0
+  },
+  {
+   "lg_slots": 22,
+   "slots": 4194304,
+   "bytes": 67108864,
+   "mode": "dep",
+   "rep": 4,
+   "iters": 1000000,
+   "ns_per_op": 36.039179,
+   "insert_ns_per_entry": 124.16,
+   "chk": 12821139867982924976
+  },
+  {
+   "lg_slots": 22,
+   "slots": 4194304,
+   "bytes": 67108864,
+   "mode": "hit",
+   "rep": 4,
+   "iters": 2000000,
+   "ns_per_op": 52.096086,
+   "insert_ns_per_entry": 120.59,
+   "chk": 4663115678911691241
+  },
+  {
+   "lg_slots": 22,
+   "slots": 4194304,
+   "bytes": 67108864,
+   "mode": "miss",
+   "rep": 4,
+   "iters": 2000000,
+   "ns_per_op": 87.387681,
+   "insert_ns_per_entry": 127.12,
+   "chk": 0
+  },
+  {
+   "lg_slots": 23,
+   "slots": 8388608,
+   "bytes": 134217728,
+   "mode": "dep",
+   "rep": 4,
+   "iters": 1000000,
+   "ns_per_op": 39.855248,
+   "insert_ns_per_entry": 142.52,
+   "chk": 6247371710093146841
+  },
+  {
+   "lg_slots": 23,
+   "slots": 8388608,
+   "bytes": 134217728,
+   "mode": "hit",
+   "rep": 4,
+   "iters": 2000000,
+   "ns_per_op": 60.5932165,
+   "insert_ns_per_entry": 129.88,
+   "chk": 13119757248443915107
+  },
+  {
+   "lg_slots": 23,
+   "slots": 8388608,
+   "bytes": 134217728,
+   "mode": "miss",
+   "rep": 4,
+   "iters": 2000000,
+   "ns_per_op": 101.3789045,
+   "insert_ns_per_entry": 138.47,
+   "chk": 0
+  },
+  {
+   "lg_slots": 10,
+   "slots": 1024,
+   "bytes": 16384,
+   "mode": "dep",
+   "rep": 4,
+   "iters": 1000000,
+   "ns_per_op": 15.003512,
+   "insert_ns_per_entry": 25.98,
+   "chk": 518611572567532316
+  },
+  {
+   "lg_slots": 10,
+   "slots": 1024,
+   "bytes": 16384,
+   "mode": "hit",
+   "rep": 4,
+   "iters": 2000000,
+   "ns_per_op": 17.2694745,
+   "insert_ns_per_entry": 25.47,
+   "chk": 13441062507674106611
+  },
+  {
+   "lg_slots": 10,
+   "slots": 1024,
+   "bytes": 16384,
+   "mode": "miss",
+   "rep": 4,
+   "iters": 2000000,
+   "ns_per_op": 36.8503515,
+   "insert_ns_per_entry": 26.4,
+   "chk": 0
+  },
+  {
+   "lg_slots": 11,
+   "slots": 2048,
+   "bytes": 32768,
+   "mode": "dep",
+   "rep": 4,
+   "iters": 1000000,
+   "ns_per_op": 16.030593,
+   "insert_ns_per_entry": 23.88,
+   "chk": 2543386889089255359
+  },
+  {
+   "lg_slots": 11,
+   "slots": 2048,
+   "bytes": 32768,
+   "mode": "miss",
+   "rep": 5,
+   "iters": 2000000,
+   "ns_per_op": 37.8119575,
+   "insert_ns_per_entry": 24.23,
+   "chk": 0
+  },
+  {
+   "lg_slots": 12,
+   "slots": 4096,
+   "bytes": 65536,
+   "mode": "dep",
+   "rep": 5,
+   "iters": 1000000,
+   "ns_per_op": 15.810143,
+   "insert_ns_per_entry": 21.96,
+   "chk": 3834710517894672103
+  },
+  {
+   "lg_slots": 12,
+   "slots": 4096,
+   "bytes": 65536,
+   "mode": "hit",
+   "rep": 5,
+   "iters": 2000000,
+   "ns_per_op": 19.154673,
+   "insert_ns_per_entry": 23.85,
+   "chk": 15288824774485190498
+  },
+  {
+   "lg_slots": 12,
+   "slots": 4096,
+   "bytes": 65536,
+   "mode": "miss",
+   "rep": 5,
+   "iters": 2000000,
+   "ns_per_op": 40.21974,
+   "insert_ns_per_entry": 22.28,
+   "chk": 0
+  },
+  {
+   "lg_slots": 13,
+   "slots": 8192,
+   "bytes": 131072,
+   "mode": "dep",
+   "rep": 5,
+   "iters": 1000000,
+   "ns_per_op": 16.337181,
+   "insert_ns_per_entry": 22.61,
+   "chk": 16022588559769691655
+  },
+  {
+   "lg_slots": 13,
+   "slots": 8192,
+   "bytes": 131072,
+   "mode": "hit",
+   "rep": 5,
+   "iters": 2000000,
+   "ns_per_op": 19.55959,
+   "insert_ns_per_entry": 22.48,
+   "chk": 17779244786716647249
+  },
+  {
+   "lg_slots": 13,
+   "slots": 8192,
+   "bytes": 131072,
+   "mode": "miss",
+   "rep": 5,
+   "iters": 2000000,
+   "ns_per_op": 39.8700445,
+   "insert_ns_per_entry": 22.42,
+   "chk": 0
+  },
+  {
+   "lg_slots": 14,
+   "slots": 16384,
+   "bytes": 262144,
+   "mode": "dep",
+   "rep": 5,
+   "iters": 1000000,
+   "ns_per_op": 16.50964,
+   "insert_ns_per_entry": 83.53,
+   "chk": 3773685888462999462
+  },
+  {
+   "lg_slots": 14,
+   "slots": 16384,
+   "bytes": 262144,
+   "mode": "hit",
+   "rep": 5,
+   "iters": 2000000,
+   "ns_per_op": 20.094352,
+   "insert_ns_per_entry": 82.05,
+   "chk": 5969798823872177671
+  },
+  {
+   "lg_slots": 14,
+   "slots": 16384,
+   "bytes": 262144,
+   "mode": "miss",
+   "rep": 5,
+   "iters": 2000000,
+   "ns_per_op": 40.2148515,
+   "insert_ns_per_entry": 83.07,
+   "chk": 0
+  },
+  {
+   "lg_slots": 15,
+   "slots": 32768,
+   "bytes": 524288,
+   "mode": "dep",
+   "rep": 5,
+   "iters": 1000000,
+   "ns_per_op": 21.771467,
+   "insert_ns_per_entry": 89.91,
+   "chk": 15279410582735938254
+  },
+  {
+   "lg_slots": 15,
+   "slots": 32768,
+   "bytes": 524288,
+   "mode": "hit",
+   "rep": 5,
+   "iters": 2000000,
+   "ns_per_op": 21.2375345,
+   "insert_ns_per_entry": 89.17,
+   "chk": 9520130031376135298
+  },
+  {
+   "lg_slots": 15,
+   "slots": 32768,
+   "bytes": 524288,
+   "mode": "miss",
+   "rep": 5,
+   "iters": 2000000,
+   "ns_per_op": 42.1433225,
+   "insert_ns_per_entry": 83.72,
+   "chk": 0
+  },
+  {
+   "lg_slots": 16,
+   "slots": 65536,
+   "bytes": 1048576,
+   "mode": "dep",
+   "rep": 5,
+   "iters": 1000000,
+   "ns_per_op": 16.297561,
+   "insert_ns_per_entry": 88.27,
+   "chk": 11616772620084666014
+  },
+  {
+   "lg_slots": 16,
+   "slots": 65536,
+   "bytes": 1048576,
+   "mode": "hit",
+   "rep": 5,
+   "iters": 2000000,
+   "ns_per_op": 22.301247,
+   "insert_ns_per_entry": 85.59,
+   "chk": 14726452435797403331
+  },
+  {
+   "lg_slots": 16,
+   "slots": 65536,
+   "bytes": 1048576,
+   "mode": "miss",
+   "rep": 5,
+   "iters": 2000000,
+   "ns_per_op": 46.193218,
+   "insert_ns_per_entry": 86.6,
+   "chk": 0
+  },
+  {
+   "lg_slots": 17,
+   "slots": 131072,
+   "bytes": 2097152,
+   "mode": "dep",
+   "rep": 5,
+   "iters": 1000000,
+   "ns_per_op": 16.599707,
+   "insert_ns_per_entry": 90.57,
+   "chk": 2533402568082757013
+  },
+  {
+   "lg_slots": 17,
+   "slots": 131072,
+   "bytes": 2097152,
+   "mode": "hit",
+   "rep": 5,
+   "iters": 2000000,
+   "ns_per_op": 25.1192765,
+   "insert_ns_per_entry": 92.15,
+   "chk": 4549656968892877145
+  },
+  {
+   "lg_slots": 17,
+   "slots": 131072,
+   "bytes": 2097152,
+   "mode": "miss",
+   "rep": 5,
+   "iters": 2000000,
+   "ns_per_op": 47.6275335,
+   "insert_ns_per_entry": 92.12,
+   "chk": 0
+  },
+  {
+   "lg_slots": 18,
+   "slots": 262144,
+   "bytes": 4194304,
+   "mode": "dep",
+   "rep": 5,
+   "iters": 1000000,
+   "ns_per_op": 15.170894,
+   "insert_ns_per_entry": 92.15,
+   "chk": 13401257040993675731
+  },
+  {
+   "lg_slots": 18,
+   "slots": 262144,
+   "bytes": 4194304,
+   "mode": "hit",
+   "rep": 5,
+   "iters": 2000000,
+   "ns_per_op": 26.170431,
+   "insert_ns_per_entry": 88.4,
+   "chk": 2272061903465750230
+  },
+  {
+   "lg_slots": 18,
+   "slots": 262144,
+   "bytes": 4194304,
+   "mode": "miss",
+   "rep": 5,
+   "iters": 2000000,
+   "ns_per_op": 48.452221,
+   "insert_ns_per_entry": 90.66,
+   "chk": 0
+  },
+  {
+   "lg_slots": 19,
+   "slots": 524288,
+   "bytes": 8388608,
+   "mode": "dep",
+   "rep": 5,
+   "iters": 1000000,
+   "ns_per_op": 15.472511,
+   "insert_ns_per_entry": 99.62,
+   "chk": 14654965872295287438
+  },
+  {
+   "lg_slots": 19,
+   "slots": 524288,
+   "bytes": 8388608,
+   "mode": "hit",
+   "rep": 5,
+   "iters": 2000000,
+   "ns_per_op": 29.0406725,
+   "insert_ns_per_entry": 100.68,
+   "chk": 2274671125471340070
+  },
+  {
+   "lg_slots": 19,
+   "slots": 524288,
+   "bytes": 8388608,
+   "mode": "miss",
+   "rep": 5,
+   "iters": 2000000,
+   "ns_per_op": 57.186069,
+   "insert_ns_per_entry": 96.06,
+   "chk": 0
+  },
+  {
+   "lg_slots": 20,
+   "slots": 1048576,
+   "bytes": 16777216,
+   "mode": "dep",
+   "rep": 5,
+   "iters": 1000000,
+   "ns_per_op": 40.361289,
+   "insert_ns_per_entry": 104.56,
+   "chk": 8528150025724075377
+  },
+  {
+   "lg_slots": 20,
+   "slots": 1048576,
+   "bytes": 16777216,
+   "mode": "hit",
+   "rep": 5,
+   "iters": 2000000,
+   "ns_per_op": 39.500896,
+   "insert_ns_per_entry": 109.26,
+   "chk": 6866397415652419437
+  },
+  {
+   "lg_slots": 20,
+   "slots": 1048576,
+   "bytes": 16777216,
+   "mode": "miss",
+   "rep": 5,
+   "iters": 2000000,
+   "ns_per_op": 67.2889825,
+   "insert_ns_per_entry": 108.59,
+   "chk": 0
+  },
+  {
+   "lg_slots": 21,
+   "slots": 2097152,
+   "bytes": 33554432,
+   "mode": "dep",
+   "rep": 5,
+   "iters": 1000000,
+   "ns_per_op": 28.904761,
+   "insert_ns_per_entry": 118.16,
+   "chk": 9109364542106253423
+  },
+  {
+   "lg_slots": 21,
+   "slots": 2097152,
+   "bytes": 33554432,
+   "mode": "hit",
+   "rep": 5,
+   "iters": 2000000,
+   "ns_per_op": 46.915787,
+   "insert_ns_per_entry": 115.74,
+   "chk": 3390518734571786383
+  },
+  {
+   "lg_slots": 21,
+   "slots": 2097152,
+   "bytes": 33554432,
+   "mode": "miss",
+   "rep": 5,
+   "iters": 2000000,
+   "ns_per_op": 76.2032765,
+   "insert_ns_per_entry": 111.02,
+   "chk": 0
+  },
+  {
+   "lg_slots": 22,
+   "slots": 4194304,
+   "bytes": 67108864,
+   "mode": "dep",
+   "rep": 5,
+   "iters": 1000000,
+   "ns_per_op": 40.166003,
+   "insert_ns_per_entry": 124.34,
+   "chk": 12821139867982924976
+  },
+  {
+   "lg_slots": 22,
+   "slots": 4194304,
+   "bytes": 67108864,
+   "mode": "hit",
+   "rep": 5,
+   "iters": 2000000,
+   "ns_per_op": 54.4104425,
+   "insert_ns_per_entry": 126.31,
+   "chk": 4663115678911691241
+  },
+  {
+   "lg_slots": 22,
+   "slots": 4194304,
+   "bytes": 67108864,
+   "mode": "miss",
+   "rep": 5,
+   "iters": 2000000,
+   "ns_per_op": 84.0993565,
+   "insert_ns_per_entry": 116.5,
+   "chk": 0
+  },
+  {
+   "lg_slots": 23,
+   "slots": 8388608,
+   "bytes": 134217728,
+   "mode": "dep",
+   "rep": 5,
+   "iters": 1000000,
+   "ns_per_op": 43.145927,
+   "insert_ns_per_entry": 138.78,
+   "chk": 6247371710093146841
+  },
+  {
+   "lg_slots": 23,
+   "slots": 8388608,
+   "bytes": 134217728,
+   "mode": "hit",
+   "rep": 5,
+   "iters": 2000000,
+   "ns_per_op": 64.7940945,
+   "insert_ns_per_entry": 136.01,
+   "chk": 13119757248443915107
+  },
+  {
+   "lg_slots": 23,
+   "slots": 8388608,
+   "bytes": 134217728,
+   "mode": "miss",
+   "rep": 5,
+   "iters": 2000000,
+   "ns_per_op": 97.079966,
+   "insert_ns_per_entry": 139.99,
+   "chk": 0
+  },
+  {
+   "lg_slots": 10,
+   "slots": 1024,
+   "bytes": 16384,
+   "mode": "dep",
+   "rep": 5,
+   "iters": 1000000,
+   "ns_per_op": 16.608426,
+   "insert_ns_per_entry": 26.34,
+   "chk": 518611572567532316
+  },
+  {
+   "lg_slots": 10,
+   "slots": 1024,
+   "bytes": 16384,
+   "mode": "hit",
+   "rep": 5,
+   "iters": 2000000,
+   "ns_per_op": 19.3590725,
+   "insert_ns_per_entry": 26.03,
+   "chk": 13441062507674106611
+  },
+  {
+   "lg_slots": 10,
+   "slots": 1024,
+   "bytes": 16384,
+   "mode": "miss",
+   "rep": 5,
+   "iters": 2000000,
+   "ns_per_op": 37.233832,
+   "insert_ns_per_entry": 25.64,
+   "chk": 0
+  },
+  {
+   "lg_slots": 11,
+   "slots": 2048,
+   "bytes": 32768,
+   "mode": "dep",
+   "rep": 5,
+   "iters": 1000000,
+   "ns_per_op": 37.103305,
+   "insert_ns_per_entry": 24.58,
+   "chk": 2543386889089255359
+  },
+  {
+   "lg_slots": 11,
+   "slots": 2048,
+   "bytes": 32768,
+   "mode": "hit",
+   "rep": 5,
+   "iters": 2000000,
+   "ns_per_op": 20.1781875,
+   "insert_ns_per_entry": 24.39,
+   "chk": 7871175164329951554
+  },
+  {
+   "lg_slots": 12,
+   "slots": 4096,
+   "bytes": 65536,
+   "mode": "dep",
+   "rep": 6,
+   "iters": 1000000,
+   "ns_per_op": 17.340225,
+   "insert_ns_per_entry": 23.8,
+   "chk": 3834710517894672103
+  },
+  {
+   "lg_slots": 12,
+   "slots": 4096,
+   "bytes": 65536,
+   "mode": "hit",
+   "rep": 6,
+   "iters": 2000000,
+   "ns_per_op": 19.4598315,
+   "insert_ns_per_entry": 22.25,
+   "chk": 15288824774485190498
+  },
+  {
+   "lg_slots": 12,
+   "slots": 4096,
+   "bytes": 65536,
+   "mode": "miss",
+   "rep": 6,
+   "iters": 2000000,
+   "ns_per_op": 39.6373515,
+   "insert_ns_per_entry": 22.13,
+   "chk": 0
+  },
+  {
+   "lg_slots": 13,
+   "slots": 8192,
+   "bytes": 131072,
+   "mode": "dep",
+   "rep": 6,
+   "iters": 1000000,
+   "ns_per_op": 16.801639,
+   "insert_ns_per_entry": 22.5,
+   "chk": 16022588559769691655
+  },
+  {
+   "lg_slots": 13,
+   "slots": 8192,
+   "bytes": 131072,
+   "mode": "hit",
+   "rep": 6,
+   "iters": 2000000,
+   "ns_per_op": 20.9424285,
+   "insert_ns_per_entry": 26.41,
+   "chk": 17779244786716647249
+  },
+  {
+   "lg_slots": 13,
+   "slots": 8192,
+   "bytes": 131072,
+   "mode": "miss",
+   "rep": 6,
+   "iters": 2000000,
+   "ns_per_op": 44.9719775,
+   "insert_ns_per_entry": 22.82,
+   "chk": 0
+  },
+  {
+   "lg_slots": 14,
+   "slots": 16384,
+   "bytes": 262144,
+   "mode": "dep",
+   "rep": 6,
+   "iters": 1000000,
+   "ns_per_op": 16.570778,
+   "insert_ns_per_entry": 85.93,
+   "chk": 3773685888462999462
+  },
+  {
+   "lg_slots": 14,
+   "slots": 16384,
+   "bytes": 262144,
+   "mode": "hit",
+   "rep": 6,
+   "iters": 2000000,
+   "ns_per_op": 20.742518,
+   "insert_ns_per_entry": 84.59,
+   "chk": 5969798823872177671
+  },
+  {
+   "lg_slots": 14,
+   "slots": 16384,
+   "bytes": 262144,
+   "mode": "miss",
+   "rep": 6,
+   "iters": 2000000,
+   "ns_per_op": 42.209396,
+   "insert_ns_per_entry": 83.81,
+   "chk": 0
+  },
+  {
+   "lg_slots": 15,
+   "slots": 32768,
+   "bytes": 524288,
+   "mode": "dep",
+   "rep": 6,
+   "iters": 1000000,
+   "ns_per_op": 20.545152,
+   "insert_ns_per_entry": 87.36,
+   "chk": 15279410582735938254
+  },
+  {
+   "lg_slots": 15,
+   "slots": 32768,
+   "bytes": 524288,
+   "mode": "hit",
+   "rep": 6,
+   "iters": 2000000,
+   "ns_per_op": 21.981898,
+   "insert_ns_per_entry": 92.06,
+   "chk": 9520130031376135298
+  },
+  {
+   "lg_slots": 15,
+   "slots": 32768,
+   "bytes": 524288,
+   "mode": "miss",
+   "rep": 6,
+   "iters": 2000000,
+   "ns_per_op": 42.267341,
+   "insert_ns_per_entry": 87.81,
+   "chk": 0
+  },
+  {
+   "lg_slots": 16,
+   "slots": 65536,
+   "bytes": 1048576,
+   "mode": "dep",
+   "rep": 6,
+   "iters": 1000000,
+   "ns_per_op": 17.117703,
+   "insert_ns_per_entry": 89.35,
+   "chk": 11616772620084666014
+  },
+  {
+   "lg_slots": 16,
+   "slots": 65536,
+   "bytes": 1048576,
+   "mode": "hit",
+   "rep": 6,
+   "iters": 2000000,
+   "ns_per_op": 22.58377,
+   "insert_ns_per_entry": 88.29,
+   "chk": 14726452435797403331
+  },
+  {
+   "lg_slots": 16,
+   "slots": 65536,
+   "bytes": 1048576,
+   "mode": "miss",
+   "rep": 6,
+   "iters": 2000000,
+   "ns_per_op": 45.9378535,
+   "insert_ns_per_entry": 84.39,
+   "chk": 0
+  },
+  {
+   "lg_slots": 17,
+   "slots": 131072,
+   "bytes": 2097152,
+   "mode": "dep",
+   "rep": 6,
+   "iters": 1000000,
+   "ns_per_op": 15.997211,
+   "insert_ns_per_entry": 91.09,
+   "chk": 2533402568082757013
+  },
+  {
+   "lg_slots": 17,
+   "slots": 131072,
+   "bytes": 2097152,
+   "mode": "hit",
+   "rep": 6,
+   "iters": 2000000,
+   "ns_per_op": 24.6213595,
+   "insert_ns_per_entry": 90.71,
+   "chk": 4549656968892877145
+  },
+  {
+   "lg_slots": 17,
+   "slots": 131072,
+   "bytes": 2097152,
+   "mode": "miss",
+   "rep": 6,
+   "iters": 2000000,
+   "ns_per_op": 48.502292,
+   "insert_ns_per_entry": 90.42,
+   "chk": 0
+  },
+  {
+   "lg_slots": 18,
+   "slots": 262144,
+   "bytes": 4194304,
+   "mode": "dep",
+   "rep": 6,
+   "iters": 1000000,
+   "ns_per_op": 15.662015,
+   "insert_ns_per_entry": 89.89,
+   "chk": 13401257040993675731
+  },
+  {
+   "lg_slots": 18,
+   "slots": 262144,
+   "bytes": 4194304,
+   "mode": "hit",
+   "rep": 6,
+   "iters": 2000000,
+   "ns_per_op": 26.480987,
+   "insert_ns_per_entry": 93.39,
+   "chk": 2272061903465750230
+  },
+  {
+   "lg_slots": 18,
+   "slots": 262144,
+   "bytes": 4194304,
+   "mode": "miss",
+   "rep": 6,
+   "iters": 2000000,
+   "ns_per_op": 62.495589,
+   "insert_ns_per_entry": 96.6,
+   "chk": 0
+  },
+  {
+   "lg_slots": 19,
+   "slots": 524288,
+   "bytes": 8388608,
+   "mode": "dep",
+   "rep": 6,
+   "iters": 1000000,
+   "ns_per_op": 16.748271,
+   "insert_ns_per_entry": 139.95,
+   "chk": 14654965872295287438
+  },
+  {
+   "lg_slots": 19,
+   "slots": 524288,
+   "bytes": 8388608,
+   "mode": "hit",
+   "rep": 6,
+   "iters": 2000000,
+   "ns_per_op": 32.316823,
+   "insert_ns_per_entry": 110.63,
+   "chk": 2274671125471340070
+  },
+  {
+   "lg_slots": 19,
+   "slots": 524288,
+   "bytes": 8388608,
+   "mode": "miss",
+   "rep": 6,
+   "iters": 2000000,
+   "ns_per_op": 56.5357675,
+   "insert_ns_per_entry": 95.35,
+   "chk": 0
+  },
+  {
+   "lg_slots": 20,
+   "slots": 1048576,
+   "bytes": 16777216,
+   "mode": "dep",
+   "rep": 6,
+   "iters": 1000000,
+   "ns_per_op": 33.404142,
+   "insert_ns_per_entry": 280.4,
+   "chk": 8528150025724075377
+  },
+  {
+   "lg_slots": 20,
+   "slots": 1048576,
+   "bytes": 16777216,
+   "mode": "hit",
+   "rep": 6,
+   "iters": 2000000,
+   "ns_per_op": 39.3564915,
+   "insert_ns_per_entry": 107.7,
+   "chk": 6866397415652419437
+  },
+  {
+   "lg_slots": 20,
+   "slots": 1048576,
+   "bytes": 16777216,
+   "mode": "miss",
+   "rep": 6,
+   "iters": 2000000,
+   "ns_per_op": 68.5854115,
+   "insert_ns_per_entry": 111.5,
+   "chk": 0
+  },
+  {
+   "lg_slots": 21,
+   "slots": 2097152,
+   "bytes": 33554432,
+   "mode": "dep",
+   "rep": 6,
+   "iters": 1000000,
+   "ns_per_op": 28.02386,
+   "insert_ns_per_entry": 142.14,
+   "chk": 9109364542106253423
+  },
+  {
+   "lg_slots": 21,
+   "slots": 2097152,
+   "bytes": 33554432,
+   "mode": "hit",
+   "rep": 6,
+   "iters": 2000000,
+   "ns_per_op": 47.1605865,
+   "insert_ns_per_entry": 114.75,
+   "chk": 3390518734571786383
+  },
+  {
+   "lg_slots": 21,
+   "slots": 2097152,
+   "bytes": 33554432,
+   "mode": "miss",
+   "rep": 6,
+   "iters": 2000000,
+   "ns_per_op": 82.9728805,
+   "insert_ns_per_entry": 163.05,
+   "chk": 0
+  },
+  {
+   "lg_slots": 22,
+   "slots": 4194304,
+   "bytes": 67108864,
+   "mode": "dep",
+   "rep": 6,
+   "iters": 1000000,
+   "ns_per_op": 37.210695,
+   "insert_ns_per_entry": 124.38,
+   "chk": 12821139867982924976
+  },
+  {
+   "lg_slots": 22,
+   "slots": 4194304,
+   "bytes": 67108864,
+   "mode": "hit",
+   "rep": 6,
+   "iters": 2000000,
+   "ns_per_op": 50.784996,
+   "insert_ns_per_entry": 122.52,
+   "chk": 4663115678911691241
+  },
+  {
+   "lg_slots": 22,
+   "slots": 4194304,
+   "bytes": 67108864,
+   "mode": "miss",
+   "rep": 6,
+   "iters": 2000000,
+   "ns_per_op": 84.265144,
+   "insert_ns_per_entry": 125.76,
+   "chk": 0
+  },
+  {
+   "lg_slots": 23,
+   "slots": 8388608,
+   "bytes": 134217728,
+   "mode": "dep",
+   "rep": 6,
+   "iters": 1000000,
+   "ns_per_op": 42.571835,
+   "insert_ns_per_entry": 133.27,
+   "chk": 6247371710093146841
+  },
+  {
+   "lg_slots": 23,
+   "slots": 8388608,
+   "bytes": 134217728,
+   "mode": "hit",
+   "rep": 6,
+   "iters": 2000000,
+   "ns_per_op": 59.899541,
+   "insert_ns_per_entry": 129.61,
+   "chk": 13119757248443915107
+  },
+  {
+   "lg_slots": 23,
+   "slots": 8388608,
+   "bytes": 134217728,
+   "mode": "miss",
+   "rep": 6,
+   "iters": 2000000,
+   "ns_per_op": 100.495784,
+   "insert_ns_per_entry": 131.87,
+   "chk": 0
+  },
+  {
+   "lg_slots": 10,
+   "slots": 1024,
+   "bytes": 16384,
+   "mode": "dep",
+   "rep": 6,
+   "iters": 1000000,
+   "ns_per_op": 14.981445,
+   "insert_ns_per_entry": 26.83,
+   "chk": 518611572567532316
+  },
+  {
+   "lg_slots": 10,
+   "slots": 1024,
+   "bytes": 16384,
+   "mode": "hit",
+   "rep": 6,
+   "iters": 2000000,
+   "ns_per_op": 17.4733955,
+   "insert_ns_per_entry": 25.24,
+   "chk": 13441062507674106611
+  },
+  {
+   "lg_slots": 10,
+   "slots": 1024,
+   "bytes": 16384,
+   "mode": "miss",
+   "rep": 6,
+   "iters": 2000000,
+   "ns_per_op": 36.547429,
+   "insert_ns_per_entry": 26.8,
+   "chk": 0
+  },
+  {
+   "lg_slots": 11,
+   "slots": 2048,
+   "bytes": 32768,
+   "mode": "dep",
+   "rep": 6,
+   "iters": 1000000,
+   "ns_per_op": 15.775161,
+   "insert_ns_per_entry": 23.86,
+   "chk": 2543386889089255359
+  },
+  {
+   "lg_slots": 11,
+   "slots": 2048,
+   "bytes": 32768,
+   "mode": "hit",
+   "rep": 6,
+   "iters": 2000000,
+   "ns_per_op": 18.7764835,
+   "insert_ns_per_entry": 23.56,
+   "chk": 7871175164329951554
+  },
+  {
+   "lg_slots": 11,
+   "slots": 2048,
+   "bytes": 32768,
+   "mode": "miss",
+   "rep": 6,
+   "iters": 2000000,
+   "ns_per_op": 37.0922845,
+   "insert_ns_per_entry": 30.35,
+   "chk": 0
+  }
+ ],
+ "samples": {
+  "10": [
+   [
+    1547611027431991965,
+    17485606736984678718
+   ],
+   [
+    1494165161016773746,
+    7186127352626248633
+   ],
+   [
+    14823820058385635855,
+    12667815314207961903
+   ],
+   [
+    15558754332182168565,
+    7419670469398973754
+   ],
+   [
+    6497344748072603646,
+    6981066982436409651
+   ]
+  ],
+  "11": [
+   [
+    1547611027431991965,
+    17485606736984678718
+   ],
+   [
+    14823820058385635855,
+    12667815314207961903
+   ],
+   [
+    6497344748072603646,
+    6981066982436409651
+   ],
+   [
+    655624242443299186,
+    6898142590627319784
+   ],
+   [
+    9689762907271247508,
+    13766996346274163435
+   ]
+  ],
+  "12": [
+   [
+    1547611027431991965,
+    17485606736984678718
+   ],
+   [
+    6497344748072603646,
+    6981066982436409651
+   ],
+   [
+    9689762907271247508,
+    13766996346274163435
+   ],
+   [
+    14382317929021348708,
+    15877292160849381609
+   ],
+   [
+    11220175972577910334,
+    9847258280848041924
+   ]
+  ],
+  "13": [
+   [
+    1547611027431991965,
+    17485606736984678718
+   ],
+   [
+    9689762907271247508,
+    13766996346274163435
+   ],
+   [
+    11220175972577910334,
+    9847258280848041924
+   ],
+   [
+    1062042892569265082,
+    12016781476279210786
+   ],
+   [
+    5470441260190162881,
+    5165715619263731263
+   ]
+  ],
+  "14": [
+   [
+    1547611027431991965,
+    17485606736984678718
+   ],
+   [
+    11220175972577910334,
+    9847258280848041924
+   ],
+   [
+    5470441260190162881,
+    5165715619263731263
+   ],
+   [
+    16234686056924102333,
+    15461662462679720625
+   ],
+   [
+    9329773374006971945,
+    18136571635090083641
+   ]
+  ],
+  "15": [
+   [
+    1547611027431991965,
+    17485606736984678718
+   ],
+   [
+    5470441260190162881,
+    5165715619263731263
+   ],
+   [
+    9329773374006971945,
+    18136571635090083641
+   ],
+   [
+    6089741212708348785,
+    4878201346362227067
+   ],
+   [
+    16003473819626722247,
+    17116820909957167347
+   ]
+  ],
+  "16": [
+   [
+    1547611027431991965,
+    17485606736984678718
+   ],
+   [
+    9329773374006971945,
+    18136571635090083641
+   ],
+   [
+    16003473819626722247,
+    17116820909957167347
+   ],
+   [
+    17222946617353410261,
+    10586751060678380492
+   ],
+   [
+    9284716825191841551,
+    4990121389381165260
+   ]
+  ],
+  "17": [
+   [
+    1547611027431991965,
+    17485606736984678718
+   ],
+   [
+    16003473819626722247,
+    17116820909957167347
+   ],
+   [
+    9284716825191841551,
+    4990121389381165260
+   ],
+   [
+    5902409491449719210,
+    4245884662320419112
+   ],
+   [
+    15147835251434865625,
+    15926664376289717435
+   ]
+  ],
+  "18": [
+   [
+    1547611027431991965,
+    17485606736984678718
+   ],
+   [
+    9284716825191841551,
+    4990121389381165260
+   ],
+   [
+    15147835251434865625,
+    15926664376289717435
+   ],
+   [
+    10511997379938082684,
+    14077450376803232308
+   ],
+   [
+    12074039522994101760,
+    1430359751936152719
+   ]
+  ],
+  "19": [
+   [
+    1547611027431991965,
+    17485606736984678718
+   ],
+   [
+    15147835251434865625,
+    15926664376289717435
+   ],
+   [
+    12074039522994101760,
+    1430359751936152719
+   ],
+   [
+    15930363324821309054,
+    15683253816171495523
+   ],
+   [
+    6402173490643140940,
+    8853131971125223413
+   ]
+  ],
+  "20": [
+   [
+    1547611027431991965,
+    17485606736984678718
+   ],
+   [
+    12074039522994101760,
+    1430359751936152719
+   ],
+   [
+    6402173490643140940,
+    8853131971125223413
+   ],
+   [
+    15303991244480572408,
+    7161931778725794067
+   ],
+   [
+    13390055406124475683,
+    5221421008541217839
+   ]
+  ],
+  "21": [
+   [
+    1547611027431991965,
+    17485606736984678718
+   ],
+   [
+    6402173490643140940,
+    8853131971125223413
+   ],
+   [
+    13390055406124475683,
+    5221421008541217839
+   ],
+   [
+    6676736513760567883,
+    12130777066680859559
+   ],
+   [
+    16704426982322666912,
+    13756801376217044031
+   ]
+  ],
+  "22": [
+   [
+    1547611027431991965,
+    17485606736984678718
+   ],
+   [
+    13390055406124475683,
+    5221421008541217839
+   ],
+   [
+    16704426982322666912,
+    13756801376217044031
+   ],
+   [
+    11949823159487725915,
+    650723080031784560
+   ],
+   [
+    14140178305015372088,
+    6069279287731361607
+   ]
+  ],
+  "23": [
+   [
+    1547611027431991965,
+    17485606736984678718
+   ],
+   [
+    16704426982322666912,
+    13756801376217044031
+   ],
+   [
+    14140178305015372088,
+    6069279287731361607
+   ],
+   [
+    6544805535872466120,
+    9335151019479734196
+   ],
+   [
+    9668876720896760121,
+    16590980924863669703
+   ]
+  ]
+ },
+ "env": {
+  "gcc": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "cpu": "Intel(R) Xeon(R) Platinum 8321HC CPU @ 1.40GHz",
+  "caches": {
+   "index0": {
+    "level": "1",
+    "type": "Data",
+    "size": "32K",
+    "shared_cpu_list": "0-1"
+   },
+   "index1": {
+    "level": "1",
+    "type": "Instruction",
+    "size": "32K",
+    "shared_cpu_list": "0-1"
+   },
+   "index2": {
+    "level": "2",
+    "type": "Unified",
+    "size": "1024K",
+    "shared_cpu_list": "0-1"
+   },
+   "index3": {
+    "level": "3",
+    "type": "Unified",
+    "size": "36608K",
+    "shared_cpu_list": "0-3"
+   }
+  },
+  "platform": "Linux-7.0.0-57-generic-x86_64-with-glibc2.39"
+ }
+}
