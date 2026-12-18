@@ -1,0 +1,156 @@
+{
+  "ok": true,
+  "id": "LC-a5bc746047c0",
+  "status": "pass",
+  "path": "T1555_FiberCard.lean",
+  "summary": "Lean kernel accepted 22 theorem(s); axioms used are only propext, Classical.choice, Quot.sound or none",
+  "theorems": [
+    "T1555.two_ne_zero",
+    "T1555.sqRoots_card_eq",
+    "T1555.three_ne_zero",
+    "T1555.beta_cube",
+    "T1555.beta_ne_one",
+    "T1555.beta_sq_ne_one",
+    "T1555.beta_sq_ne_beta",
+    "T1555.cube_roots",
+    "T1555.cube_eq_zero",
+    "T1555.cubeRoots_zero",
+    "T1555.orbit3_nodup",
+    "T1555.orbit3_card",
+    "T1555.cube_eq_one_of_mem_G3",
+    "T1555.cubeRoots_eq_image_of_cube",
+    "T1555.cubeRoots_card_of_cube",
+    "T1555.cubeRoots_card_zero_of_no_cube",
+    "T1555.affineFiber_eq_product",
+    "T1555.cubeRoots_card_eq",
+    "T1555.affineFiber_card_formula",
+    "T1555.cube_eq_one_of_p_mod_two",
+    "T1555.cube_map_bijective_of_p_mod_two",
+    "T1555.affineFiber_card_cases"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axioms_by_theorem": {
+    "T1555.two_ne_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1555.sqRoots_card_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1555.three_ne_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1555.beta_cube": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1555.beta_ne_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1555.beta_sq_ne_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1555.beta_sq_ne_beta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1555.cube_roots": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1555.cube_eq_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1555.cubeRoots_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1555.orbit3_nodup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1555.orbit3_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1555.cube_eq_one_of_mem_G3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1555.cubeRoots_eq_image_of_cube": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1555.cubeRoots_card_of_cube": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1555.cubeRoots_card_zero_of_no_cube": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1555.affineFiber_eq_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1555.cubeRoots_card_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1555.affineFiber_card_formula": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1555.cube_eq_one_of_p_mod_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1555.cube_map_bijective_of_p_mod_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1555.affineFiber_card_cases": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "errors": [],
+  "exit_code": 0,
+  "duration_ms": 6306,
+  "timeout_s": 180,
+  "image": "bwrap:lean ecdlp-lean:v4.36.0@09c15098fdbc",
+  "log": "exit 0 after 6306 ms\n--- stdout (tail) ---\nMain.lean:243:40: warning: Variable name `hβ` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hβ\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nMain.lean:283:47: warning: Variable name `hβ` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hβ\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nMain.lean:302:41: warning: Variable name `hp` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hp\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\n'T1555.two_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1555.sqRoots_card_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1555.three_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1555.beta_cube' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1555.beta_ne_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1555.beta_sq_ne_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1555.beta_sq_ne_beta' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1555.cube_roots' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1555.cube_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1555.cubeRoots_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1555.orbit3_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1555.orbit3_card' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1555.cube_eq_one_of_mem_G3' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1555.cubeRoots_eq_image_of_cube' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1555.cubeRoots_card_of_cube' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1555.cubeRoots_card_zero_of_no_cube' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1555.affineFiber_eq_product' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1555.cubeRoots_card_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1555.affineFiber_card_formula' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1555.cube_eq_one_of_p_mod_two' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1555.cube_map_bijective_of_p_mod_two' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1555.affineFiber_card_cases' depends on axioms: [propext, Classical.choice, Quot.sound]\n\n--- stderr (tail) ---\n",
+  "created_at": "2026-12-18T17:47:39.564Z",
+  "updated_at": "2026-12-18T17:47:47.392Z"
+}
