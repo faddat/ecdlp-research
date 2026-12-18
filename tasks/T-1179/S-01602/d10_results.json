@@ -1,0 +1,192 @@
+{
+  "summary": {
+    "ok": true,
+    "macaulay_systems_solved": 5,
+    "all_macaulay_cols_gt_bezout": true,
+    "all_nullities_equal_bezout": true,
+    "all_roots_in_kernel": true,
+    "semaev_f3_macaulay_cols": 84,
+    "semaev_f3_macaulay_nullity": 16,
+    "semaev_f3_root_in_kernel": true,
+    "semaev_macaulay_cols_m3_to_m6": [
+      35,
+      2380,
+      749398,
+      988172368
+    ],
+    "iterated_resultant_d2_k0_to_k4": [
+      2,
+      4,
+      16,
+      256,
+      65536
+    ]
+  },
+  "semaev_macaulay_explosion": [
+    {
+      "m": 2,
+      "semaev_var_deg": 1,
+      "macaulay_deg": 1,
+      "macaulay_cols": 3,
+      "bezout_bound": 1,
+      "log2_cols": 1.58,
+      "log2_omega2_la_work": 3.17
+    },
+    {
+      "m": 3,
+      "semaev_var_deg": 2,
+      "macaulay_deg": 4,
+      "macaulay_cols": 35,
+      "bezout_bound": 8,
+      "log2_cols": 5.13,
+      "log2_omega2_la_work": 10.26
+    },
+    {
+      "m": 4,
+      "semaev_var_deg": 4,
+      "macaulay_deg": 13,
+      "macaulay_cols": 2380,
+      "bezout_bound": 256,
+      "log2_cols": 11.22,
+      "log2_omega2_la_work": 22.43
+    },
+    {
+      "m": 5,
+      "semaev_var_deg": 8,
+      "macaulay_deg": 36,
+      "macaulay_cols": 749398,
+      "bezout_bound": 32768,
+      "log2_cols": 19.52,
+      "log2_omega2_la_work": 39.03
+    },
+    {
+      "m": 6,
+      "semaev_var_deg": 16,
+      "macaulay_deg": 91,
+      "macaulay_cols": 988172368,
+      "bezout_bound": 16777216,
+      "log2_cols": 29.88,
+      "log2_omega2_la_work": 59.76
+    },
+    {
+      "m": 7,
+      "semaev_var_deg": 32,
+      "macaulay_deg": 218,
+      "macaulay_cols": 5271289966800,
+      "bezout_bound": 34359738368,
+      "log2_cols": 42.26,
+      "log2_omega2_la_work": 84.52
+    }
+  ],
+  "concrete_macaulay_eliminations": [
+    {
+      "n": 2,
+      "d": 2,
+      "D_macaulay": 3,
+      "macaulay_rows": 6,
+      "macaulay_cols": 10,
+      "bezout_d_pow_n": 4,
+      "rank": 6,
+      "nullity": 4,
+      "nullity_equals_bezout": true,
+      "rref_field_ops": 278,
+      "planted_root_in_kernel": true
+    },
+    {
+      "n": 2,
+      "d": 3,
+      "D_macaulay": 5,
+      "macaulay_rows": 12,
+      "macaulay_cols": 21,
+      "bezout_d_pow_n": 9,
+      "rank": 12,
+      "nullity": 9,
+      "nullity_equals_bezout": true,
+      "rref_field_ops": 1880,
+      "planted_root_in_kernel": true
+    },
+    {
+      "n": 3,
+      "d": 2,
+      "D_macaulay": 4,
+      "macaulay_rows": 30,
+      "macaulay_cols": 35,
+      "bezout_d_pow_n": 8,
+      "rank": 27,
+      "nullity": 8,
+      "nullity_equals_bezout": true,
+      "rref_field_ops": 12909,
+      "planted_root_in_kernel": true
+    },
+    {
+      "n": 3,
+      "d": 3,
+      "D_macaulay": 7,
+      "macaulay_rows": 105,
+      "macaulay_cols": 120,
+      "bezout_d_pow_n": 27,
+      "rank": 93,
+      "nullity": 27,
+      "nullity_equals_bezout": true,
+      "rref_field_ops": 420481,
+      "planted_root_in_kernel": true
+    },
+    {
+      "n": 4,
+      "d": 2,
+      "D_macaulay": 5,
+      "macaulay_rows": 140,
+      "macaulay_cols": 126,
+      "bezout_d_pow_n": 16,
+      "rank": 110,
+      "nullity": 16,
+      "nullity_equals_bezout": true,
+      "rref_field_ops": 622292,
+      "planted_root_in_kernel": true
+    }
+  ],
+  "semaev_f3_macaulay_experiment": {
+    "p": 101,
+    "degrees": [
+      4,
+      2,
+      2
+    ],
+    "D_macaulay": 6,
+    "macaulay_rows": 80,
+    "macaulay_cols": 84,
+    "rank": 68,
+    "nullity": 16,
+    "bezout_product": 16,
+    "rref_field_ops": 141651,
+    "ec_chord_root_in_kernel": true
+  },
+  "iterated_resultant_growth": [
+    {
+      "k": 0,
+      "d2_elim_deg": 2,
+      "d3_elim_deg": 3
+    },
+    {
+      "k": 1,
+      "d2_elim_deg": 4,
+      "d3_elim_deg": 9
+    },
+    {
+      "k": 2,
+      "d2_elim_deg": 16,
+      "d3_elim_deg": 81
+    },
+    {
+      "k": 3,
+      "d2_elim_deg": 256,
+      "d3_elim_deg": 6561
+    },
+    {
+      "k": 4,
+      "d2_elim_deg": 65536,
+      "d3_elim_deg": 43046721
+    }
+  ],
+  "elapsed_s": 0.027
+}
