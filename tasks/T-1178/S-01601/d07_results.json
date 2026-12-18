@@ -1,0 +1,155 @@
+{
+  "summary": {
+    "ok": true,
+    "velu2_curves_verified": 3,
+    "velu3_curves_verified": 4,
+    "general_velu_degrees_verified": [
+      3,
+      5,
+      7
+    ],
+    "all_order_invariance_exact": true,
+    "all_dlp_transport_exact": true,
+    "total_dlp_transports_verified": 150,
+    "volcano_primes_checked": 4,
+    "max_2_volcano_height_observed": 4,
+    "all_kohel_volcano_bounds_hold": true
+  },
+  "velu2_checks": [
+    {
+      "p": 251,
+      "a": 1,
+      "b": 2,
+      "prime_subgroup_r": 131,
+      "order_invariant": true,
+      "dual_eq_double_x_verified": 15,
+      "dlp_transport_verified": 15
+    },
+    {
+      "p": 503,
+      "a": 1,
+      "b": 19,
+      "prime_subgroup_r": 239,
+      "order_invariant": true,
+      "dual_eq_double_x_verified": 15,
+      "dlp_transport_verified": 15
+    },
+    {
+      "p": 1009,
+      "a": 1,
+      "b": 46,
+      "prime_subgroup_r": 523,
+      "order_invariant": true,
+      "dual_eq_double_x_verified": 15,
+      "dlp_transport_verified": 15
+    }
+  ],
+  "velu3_checks": [
+    {
+      "p": 307,
+      "b": 25,
+      "order_E": 327,
+      "prime_subgroup_r": 109,
+      "order_invariant": true,
+      "dual_eq_triple_verified": 15,
+      "dlp_transport_verified": 15
+    },
+    {
+      "p": 601,
+      "b": 81,
+      "order_E": 579,
+      "prime_subgroup_r": 193,
+      "order_invariant": true,
+      "dual_eq_triple_verified": 15,
+      "dlp_transport_verified": 15
+    },
+    {
+      "p": 1009,
+      "b": 1,
+      "order_E": 948,
+      "prime_subgroup_r": 79,
+      "order_invariant": true,
+      "dual_eq_triple_verified": 15,
+      "dlp_transport_verified": 15
+    },
+    {
+      "p": 2017,
+      "b": 1,
+      "order_E": 2052,
+      "prime_subgroup_r": 19,
+      "order_invariant": true,
+      "dual_eq_triple_verified": 15,
+      "dlp_transport_verified": 15
+    }
+  ],
+  "general_velu_checks": [
+    {
+      "ell": 3,
+      "p": 1009,
+      "a": 18,
+      "b": 1,
+      "a_prime": 346,
+      "b_prime": 923,
+      "prime_subgroup_r": 347,
+      "order_invariant": true,
+      "dlp_transport_verified": 15
+    },
+    {
+      "ell": 5,
+      "p": 1009,
+      "a": 63,
+      "b": 1,
+      "a_prime": 105,
+      "b_prime": 222,
+      "prime_subgroup_r": 211,
+      "order_invariant": true,
+      "dlp_transport_verified": 15
+    },
+    {
+      "ell": 7,
+      "p": 1009,
+      "a": 48,
+      "b": 1,
+      "a_prime": 609,
+      "b_prime": 728,
+      "prime_subgroup_r": 149,
+      "order_invariant": true,
+      "dlp_transport_verified": 15
+    }
+  ],
+  "volcano_height_census": [
+    {
+      "p": 101,
+      "ordinary_curves_checked": 25,
+      "max_2_volcano_height": 2,
+      "max_3_volcano_height": 0,
+      "kohel_2_bound_floor": 4,
+      "all_kohel_bounds_hold": true
+    },
+    {
+      "p": 251,
+      "ordinary_curves_checked": 25,
+      "max_2_volcano_height": 1,
+      "max_3_volcano_height": 0,
+      "kohel_2_bound_floor": 4,
+      "all_kohel_bounds_hold": true
+    },
+    {
+      "p": 503,
+      "ordinary_curves_checked": 25,
+      "max_2_volcano_height": 1,
+      "max_3_volcano_height": 0,
+      "kohel_2_bound_floor": 5,
+      "all_kohel_bounds_hold": true
+    },
+    {
+      "p": 1009,
+      "ordinary_curves_checked": 25,
+      "max_2_volcano_height": 4,
+      "max_3_volcano_height": 1,
+      "kohel_2_bound_floor": 5,
+      "all_kohel_bounds_hold": true
+    }
+  ],
+  "elapsed_s": 0.066
+}
