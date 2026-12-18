@@ -1,0 +1,1 @@
+{"ok":true,"candidate_p":800,"prime_p":69,"eligible_p":36,"twist_orders":216,"prime_order_classes":12,"distinct_p_with_prime_order":12,"t_eq_1":0,"min_abs_t":373,"kappa_below_20":0,"kappa_below_30":0,"min_kappa":149595,"all_curves_rP_equals_O":true,"all_kappa_recomputed":true}
