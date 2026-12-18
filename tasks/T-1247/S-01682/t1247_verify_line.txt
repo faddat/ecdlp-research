@@ -1,0 +1,1 @@
+{"ok": true, "bit_sizes": [24, 28, 32, 36], "records": 200, "verified_scalars": 400, "all_steps_equal_between_variants": true, "all_curves_prime_order": true, "block_entries": 8, "dpbits": 2}
