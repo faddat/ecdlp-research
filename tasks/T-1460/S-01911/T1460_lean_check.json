@@ -1,0 +1,62 @@
+{
+  "ok": true,
+  "id": "LC-4babc820211d",
+  "status": "pass",
+  "path": "T1460_BSGSCoverage.lean",
+  "summary": "Lean kernel accepted 7 theorem(s); axioms used are only propext, Classical.choice, Quot.sound or none",
+  "theorems": [
+    "T1457.exists_decomp",
+    "T1457.decomp_unique",
+    "T1457.recovery",
+    "T1457.recovery_of_Q",
+    "T1460.coverage_decomp",
+    "T1460.coverage_recovery",
+    "T1460.coverage_recovery_Q"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axioms_by_theorem": {
+    "T1457.exists_decomp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1457.decomp_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1457.recovery": [
+      "propext"
+    ],
+    "T1457.recovery_of_Q": [
+      "propext"
+    ],
+    "T1460.coverage_decomp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1460.coverage_recovery": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1460.coverage_recovery_Q": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "errors": [],
+  "exit_code": 0,
+  "duration_ms": 7406,
+  "timeout_s": 180,
+  "image": "bwrap:lean ecdlp-lean:v4.36.0@09c15098fdbc",
+  "log": "exit 0 after 7406 ms\n--- stdout (tail) ---\nMain.lean:37:5: warning: Variable name `hi` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hi\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nMain.lean:37:31: warning: Variable name `hi'` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hi'\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nMain.lean:67:5: warning: Variable name `hr` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hr\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nMain.lean:67:18: warning: Variable name `hm` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hm\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nMain.lean:67:31: warning: Variable name `hi` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hi\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nMain.lean:67:44: warning: Variable name `hj` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hj\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\n'T1457.exists_decomp' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1457.decomp_unique' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1457.recovery' depends on axioms: [propext]\n'T1457.recovery_of_Q' depends on axioms: [propext]\n'T1460.coverage_decomp' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1460.coverage_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1460.coverage_recovery_Q' depends on axioms: [propext, Classical.choice, Quot.sound]\n\n--- stderr (tail) ---\n",
+  "created_at": "2026-12-18T13:40:12.755Z",
+  "updated_at": "2026-12-18T13:40:22.005Z"
+}
