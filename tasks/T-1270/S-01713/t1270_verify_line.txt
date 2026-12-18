@@ -1,0 +1,1 @@
+{"ok":true,"curves":17,"nonanomalous":16,"total_kappa_values":348882,"anomalous_control_n":1008,"anomalous_recovered":1008,"all_TV_chi2_corr_fields_recomputed":true}
