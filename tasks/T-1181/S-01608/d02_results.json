@@ -1,0 +1,109 @@
+{
+  "summary": {
+    "ok": true,
+    "mov_supersingular_curves_verified": 4,
+    "mov_total_solves": 40,
+    "all_mov_exact": true,
+    "hasse_census_primes": [
+      1009,
+      10007,
+      100003,
+      1000003
+    ],
+    "hasse_total_primes_scanned": 457,
+    "hasse_k_le_20_counts": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "hasse_frac_k_le_20": [
+      0.05556,
+      0.0,
+      0.00935,
+      0.0
+    ],
+    "all_bk_caps_hold": true
+  },
+  "supersingular_mov_tate_checks": [
+    {
+      "p": 251,
+      "subgroup_r": 7,
+      "embedding_degree_k": 2,
+      "non_degenerate_order_r": true,
+      "mov_instances_solved": 10,
+      "all_exact": true
+    },
+    {
+      "p": 503,
+      "subgroup_r": 7,
+      "embedding_degree_k": 2,
+      "non_degenerate_order_r": true,
+      "mov_instances_solved": 10,
+      "all_exact": true
+    },
+    {
+      "p": 1019,
+      "subgroup_r": 17,
+      "embedding_degree_k": 2,
+      "non_degenerate_order_r": true,
+      "mov_instances_solved": 10,
+      "all_exact": true
+    },
+    {
+      "p": 2039,
+      "subgroup_r": 17,
+      "embedding_degree_k": 2,
+      "non_degenerate_order_r": true,
+      "mov_instances_solved": 10,
+      "all_exact": true
+    }
+  ],
+  "hasse_embedding_degree_census": [
+    {
+      "p": 1009,
+      "hasse_primes_count": 18,
+      "count_k_le_6": 0,
+      "count_k_le_12": 1,
+      "count_k_le_20": 1,
+      "bk_cap_B20": 420,
+      "frac_k_le_20": 0.05556,
+      "median_k_over_r_minus_1": 0.5,
+      "all_bk_caps_hold": true
+    },
+    {
+      "p": 10007,
+      "hasse_primes_count": 42,
+      "count_k_le_6": 0,
+      "count_k_le_12": 0,
+      "count_k_le_20": 0,
+      "bk_cap_B20": 420,
+      "frac_k_le_20": 0.0,
+      "median_k_over_r_minus_1": 0.5,
+      "all_bk_caps_hold": true
+    },
+    {
+      "p": 100003,
+      "hasse_primes_count": 107,
+      "count_k_le_6": 0,
+      "count_k_le_12": 1,
+      "count_k_le_20": 1,
+      "bk_cap_B20": 420,
+      "frac_k_le_20": 0.00935,
+      "median_k_over_r_minus_1": 0.5,
+      "all_bk_caps_hold": true
+    },
+    {
+      "p": 1000003,
+      "hasse_primes_count": 290,
+      "count_k_le_6": 0,
+      "count_k_le_12": 0,
+      "count_k_le_20": 0,
+      "bk_cap_B20": 420,
+      "frac_k_le_20": 0.0,
+      "median_k_over_r_minus_1": 0.5,
+      "all_bk_caps_hold": true
+    }
+  ],
+  "elapsed_s": 0.013
+}
