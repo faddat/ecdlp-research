@@ -1,0 +1,8 @@
+{"n":250,"bytes":8000,"disk_ns":65020,"mem_ns":280,"reps":100}
+{"n":500,"bytes":16000,"disk_ns":65990,"mem_ns":510,"reps":100}
+{"n":1000,"bytes":32000,"disk_ns":130580,"mem_ns":1030,"reps":100}
+{"n":2000,"bytes":64000,"disk_ns":105700,"mem_ns":1730,"reps":100}
+{"n":4000,"bytes":128000,"disk_ns":141850,"mem_ns":3160,"reps":100}
+{"n":8000,"bytes":256000,"disk_ns":164920,"mem_ns":6570,"reps":100}
+{"n":16000,"bytes":512000,"disk_ns":287920,"mem_ns":13450,"reps":100}
+{"n":32000,"bytes":1024000,"disk_ns":678220,"mem_ns":29870,"reps":100}
