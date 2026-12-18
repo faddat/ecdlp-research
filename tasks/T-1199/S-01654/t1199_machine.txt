@@ -1,0 +1,9 @@
+uname: Darwin MacBook-Air-T0tSamiyDerek.local 25.6.0 Darwin Kernel Version 25.6.0: Fri Jul 31 19:16:20 PDT 2026; root:xnu-12377.161.14~5/RELEASE_ARM64_T8142 arm64
+cpu: Apple M5
+logical_cpus: 10
+physical_cpus: 10
+perflevel0: 4
+perflevel1: 6
+memsize: 17179869184
+clang: Apple clang version 21.0.0 (clang-2100.1.1.101)
+loadavg_before: 13:04  up 3 days, 11:26, 2 users, load averages: 10.59 11.50 12.81

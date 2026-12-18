@@ -1,0 +1,8 @@
+count affine W=1 total_mul=2 total_sqr=1 total_inv=1
+count affine W=4 total_mul=17 total_sqr=4 total_inv=1
+count affine W=16 total_mul=77 total_sqr=16 total_inv=1
+count affine W=64 total_mul=317 total_sqr=64 total_inv=1
+count affine W=256 total_mul=1277 total_sqr=256 total_inv=1
+count affine W=1024 total_mul=5117 total_sqr=1024 total_inv=1
+count jacobian total_mul=7 total_sqr=4 total_inv=0
+count jac_to_affine total_mul=3 total_sqr=1 total_inv=1
