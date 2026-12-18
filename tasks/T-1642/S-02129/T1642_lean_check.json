@@ -1,0 +1,437 @@
+{
+  "ok": true,
+  "id": "LC-69d7a0525f26",
+  "status": "pass",
+  "path": "T1642_Counts.lean",
+  "summary": "Lean kernel accepted 74 theorem(s); axioms used are only propext, Classical.choice, Quot.sound or none",
+  "theorems": [
+    "T1598.sameClass_symm",
+    "T1598.lag2_signed_sum_iff",
+    "T1598.lag2_sameClass_iff",
+    "T1598.lag2_when_aligned",
+    "T1598.canon_canon_of_choice",
+    "T1598.canon_negWalk_succ",
+    "T1598.negWalk_period_two_of_sameClass_two",
+    "T1598.negWalk_period_two_classes",
+    "T1598.negWalk_lag2_iff",
+    "T1604.suffixProd_succ_right",
+    "T1604.lagk_expansion",
+    "T1604.lagk_signed_sum_iff",
+    "T1604.lagk_sameClass_iff",
+    "T1604.lagk_when_aligned",
+    "T1604.lag3_signed_sum_iff",
+    "T1604.negWalk_canonical",
+    "T1604.negWalk_period_k_of_sameClass",
+    "T1604.negWalk_period_k_from_return",
+    "T1604.finite_k2_example",
+    "T1604.finite_k3_example",
+    "T1604.negWalk_period_k_classes",
+    "T1642.suffixProd_unit",
+    "T1642.closure_same_when_total_eq_one",
+    "T1642.closure_same_when_total_eq_neg_one",
+    "T1642.sval_cases",
+    "T1642.sign2_class_test",
+    "T1642.sign4_class_test",
+    "T1642.coeff_sigA",
+    "T1642.coeff_sigB",
+    "T1642.coeff_sigC",
+    "T1642.prod_sigA",
+    "T1642.prod_sigB",
+    "T1642.prod_sigC",
+    "T1642.zeroSum_sigA_iff",
+    "T1642.card_pairAset",
+    "T1642.zeroSum_sigB_iff",
+    "T1642.zeroSum_sigC_iff",
+    "T1642.sum_coeff_eq_zero_of_zeroSum",
+    "T1642.card_pairBset",
+    "T1642.card_pairCset",
+    "T1642.SA_eq_image",
+    "T1642.SB_eq_image",
+    "T1642.SC_eq_image",
+    "T1642.card_SA",
+    "T1642.card_SB",
+    "T1642.card_SC",
+    "T1642.sigA_ne_sigB",
+    "T1642.sigA_ne_sigC",
+    "T1642.sigB_ne_sigC",
+    "T1642.closedSet4_eq",
+    "T1642.disjoint_SA_SB",
+    "T1642.disjoint_SA_SC",
+    "T1642.disjoint_SB_SC",
+    "T1642.closedSet4_card",
+    "T1642.coeff2_plus",
+    "T1642.coeff2_minus0",
+    "T1642.coeff2_minus1",
+    "T1642.prod2_plus",
+    "T1642.prod2_minus",
+    "T1642.zeroSum_plus2_false",
+    "T1642.zeroSum_minus2_iff",
+    "T1642.pairEq2_card",
+    "T1642.zeroSum_two_coeffs_one",
+    "T1642.zeroSum_two_coeffs_sign",
+    "T1642.closedSet2_eq",
+    "T1642.closedSet2_card",
+    "T1642.c1_eq_one",
+    "T1642.c2_eq_one",
+    "T1642.closedSet2_card_c1",
+    "T1642.closedSet4_card_c2",
+    "T1642.signed_sum_by_index",
+    "T1642.suffixProd_cast_zmod2",
+    "T1642.odd_signed_sum_ne_zero",
+    "T1642.no_odd_class_return"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axioms_by_theorem": {
+    "T1598.sameClass_symm": [
+      "propext"
+    ],
+    "T1598.lag2_signed_sum_iff": [
+      "propext"
+    ],
+    "T1598.lag2_sameClass_iff": [
+      "propext"
+    ],
+    "T1598.lag2_when_aligned": [
+      "propext"
+    ],
+    "T1598.canon_canon_of_choice": [
+      "propext"
+    ],
+    "T1598.canon_negWalk_succ": [
+      "propext"
+    ],
+    "T1598.negWalk_period_two_of_sameClass_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "T1598.negWalk_period_two_classes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "T1598.negWalk_lag2_iff": [
+      "propext"
+    ],
+    "T1604.suffixProd_succ_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1604.lagk_expansion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1604.lagk_signed_sum_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1604.lagk_sameClass_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1604.lagk_when_aligned": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1604.lag3_signed_sum_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1604.negWalk_canonical": [
+      "propext"
+    ],
+    "T1604.negWalk_period_k_of_sameClass": [
+      "propext",
+      "Quot.sound"
+    ],
+    "T1604.negWalk_period_k_from_return": [
+      "propext",
+      "Quot.sound"
+    ],
+    "T1604.finite_k2_example": [
+      "propext",
+      "Quot.sound"
+    ],
+    "T1604.finite_k3_example": [
+      "propext",
+      "Quot.sound"
+    ],
+    "T1604.negWalk_period_k_classes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "T1642.suffixProd_unit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.closure_same_when_total_eq_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.closure_same_when_total_eq_neg_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.sval_cases": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.sign2_class_test": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.sign4_class_test": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.coeff_sigA": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.coeff_sigB": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.coeff_sigC": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.prod_sigA": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.prod_sigB": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.prod_sigC": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.zeroSum_sigA_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.card_pairAset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.zeroSum_sigB_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.zeroSum_sigC_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.sum_coeff_eq_zero_of_zeroSum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.card_pairBset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.card_pairCset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.SA_eq_image": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.SB_eq_image": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.SC_eq_image": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.card_SA": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.card_SB": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.card_SC": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.sigA_ne_sigB": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.sigA_ne_sigC": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.sigB_ne_sigC": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.closedSet4_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.disjoint_SA_SB": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.disjoint_SA_SC": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.disjoint_SB_SC": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.closedSet4_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.coeff2_plus": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.coeff2_minus0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.coeff2_minus1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.prod2_plus": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.prod2_minus": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.zeroSum_plus2_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.zeroSum_minus2_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.pairEq2_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.zeroSum_two_coeffs_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.zeroSum_two_coeffs_sign": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.closedSet2_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.closedSet2_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.closedSet2_card_c1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.closedSet4_card_c2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.signed_sum_by_index": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.suffixProd_cast_zmod2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.odd_signed_sum_ne_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.no_odd_class_return": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1642.c1_eq_one": [],
+    "T1642.c2_eq_one": []
+  },
+  "errors": [],
+  "exit_code": 0,
+  "duration_ms": 24380,
+  "timeout_s": 180,
+  "image": "bwrap:lean ecdlp-lean:v4.36.0@09c15098fdbc",
+  "log": "exit 0 after 24380 ms\n--- stdout (tail) ---\n[… 5571 bytes cut]\nnused:\n  h13\n\nHint: Omit it from the simp argument list.\n  [apply] simp_all only [ite_true, ite_false, h02]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nMain.lean:669:52: warning: This simp argument is unused:\n  h03\n\nHint: Omit it from the simp argument list.\n  [apply] simp_all only [ite_true, ite_false, h12]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nMain.lean:669:57: warning: This simp argument is unused:\n  h12\n\nHint: Omit it from the simp argument list.\n  [apply] simp_all only [ite_true, ite_false, h03]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nMain.lean:666:62: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nMain.lean:669:62: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nMain.lean:666:62: warning: Unused tactic linter: `<;>` can be replaced with `;`.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nMain.lean:669:62: warning: Unused tactic linter: `<;>` can be replaced with `;`.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nMain.lean:766:72: warning: This simp argument is unused:\n  e2\n\nHint: Omit it from the simp argument list.\n  [apply] simp [e0]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nMain.lean:769:72: warning: This simp argument is unused:\n  e1\n\nHint: Omit it from the simp argument list.\n  [apply] simp [e0]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nMain.lean:787:72: warning: This simp argument is unused:\n  e1\n\nHint: Omit it from the simp argument list.\n  [apply] simp [e0]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nMain.lean:784:80: warning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\nMain.lean:784:76: warning: Unused tactic linter: `<;>` can be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nMain.lean:784:80: warning: Unused tactic linter: `omega` is never executed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\n'T1598.sameClass_symm' depends on axioms: [propext]\n'T1598.lag2_signed_sum_iff' depends on axioms: [propext]\n'T1598.lag2_sameClass_iff' depends on axioms: [propext]\n'T1598.lag2_when_aligned' depends on axioms: [propext]\n'T1598.canon_canon_of_choice' depends on axioms: [propext]\n'T1598.canon_negWalk_succ' depends on axioms: [propext]\n'T1598.negWalk_period_two_of_sameClass_two' depends on axioms: [propext, Quot.sound]\n'T1598.negWalk_period_two_classes' depends on axioms: [propext, Quot.sound]\n'T1598.negWalk_lag2_iff' depends on axioms: [propext]\n'T1604.suffixProd_succ_right' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1604.lagk_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1604.lagk_signed_sum_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1604.lagk_sameClass_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1604.lagk_when_aligned' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1604.lag3_signed_sum_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1604.negWalk_canonical' depends on axioms: [propext]\n'T1604.negWalk_period_k_of_sameClass' depends on axioms: [propext, Quot.sound]\n'T1604.negWalk_period_k_from_return' depends on axioms: [propext, Quot.sound]\n'T1604.finite_k2_example' depends on axioms: [propext, Quot.sound]\n'T1604.finite_k3_example' depends on axioms: [propext, Quot.sound]\n'T1604.negWalk_period_k_classes' depends on axioms: [propext, Quot.sound]\n'T1642.suffixProd_unit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.closure_same_when_total_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.closure_same_when_total_eq_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.sval_cases' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.sign2_class_test' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.sign4_class_test' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.coeff_sigA' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.coeff_sigB' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.coeff_sigC' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.prod_sigA' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.prod_sigB' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.prod_sigC' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.zeroSum_sigA_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.card_pairAset' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.zeroSum_sigB_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.zeroSum_sigC_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.sum_coeff_eq_zero_of_zeroSum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.card_pairBset' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.card_pairCset' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.SA_eq_image' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.SB_eq_image' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.SC_eq_image' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.card_SA' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.card_SB' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.card_SC' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.sigA_ne_sigB' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.sigA_ne_sigC' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.sigB_ne_sigC' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.closedSet4_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.disjoint_SA_SB' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.disjoint_SA_SC' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.disjoint_SB_SC' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.closedSet4_card' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.coeff2_plus' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.coeff2_minus0' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.coeff2_minus1' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.prod2_plus' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.prod2_minus' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.zeroSum_plus2_false' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.zeroSum_minus2_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.pairEq2_card' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.zeroSum_two_coeffs_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.zeroSum_two_coeffs_sign' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.closedSet2_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.closedSet2_card' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.c1_eq_one' does not depend on any axioms\n'T1642.c2_eq_one' does not depend on any axioms\n'T1642.closedSet2_card_c1' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.closedSet4_card_c2' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.signed_sum_by_index' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.suffixProd_cast_zmod2' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.odd_signed_sum_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1642.no_odd_class_return' depends on axioms: [propext, Classical.choice, Quot.sound]\n\n--- stderr (tail) ---\n",
+  "created_at": "2026-12-18T22:06:35.871Z",
+  "updated_at": "2026-12-18T22:07:01.001Z"
+}
