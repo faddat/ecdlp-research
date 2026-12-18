@@ -1,0 +1,72 @@
+{
+  "ok": true,
+  "id": "LC-de2fe58078e9",
+  "status": "pass",
+  "path": "T1493_Automorphism_fixed.lean",
+  "summary": "Lean kernel accepted 8 theorem(s); axioms used are only propext, Classical.choice, Quot.sound or none",
+  "theorems": [
+    "T1493.intertwine_eval_coboundary",
+    "T1493.intertwine_mem_coboundaryCoset",
+    "T1493.coeff_intertwine",
+    "T1493.coeff_intertwine_mod3",
+    "T1493.intertwine_vanishes",
+    "T1493.intertwine_zero_of_degree_lt",
+    "T1493.coeff_eq_zero_of_mod3_ne_zero",
+    "T1493.agreement_iff_mem_vanishingCoset"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axioms_by_theorem": {
+    "T1493.intertwine_eval_coboundary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1493.intertwine_mem_coboundaryCoset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1493.coeff_intertwine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1493.coeff_intertwine_mod3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1493.intertwine_vanishes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1493.intertwine_zero_of_degree_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1493.coeff_eq_zero_of_mod3_ne_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1493.agreement_iff_mem_vanishingCoset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "errors": [],
+  "exit_code": 0,
+  "duration_ms": 5983,
+  "timeout_s": 180,
+  "image": "bwrap:lean ecdlp-lean:v4.36.0@09c15098fdbc",
+  "log": "exit 0 after 5983 ms\n--- stdout (tail) ---\nMain.lean:49:0: warning: automatically included section variable(s) unused in theorem `T1493.intertwine_eval_coboundary`:\n  [DecidableEq K]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq K] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nMain.lean:81:4: warning: `simp` already closes the goal\n\nHint: Use `simp` instead of `simpa`:\n  [apply] simp\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\nMain.lean:77:0: warning: automatically included section variable(s) unused in theorem `T1493.coeff_intertwine`:\n  [DecidableEq K]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq K] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nMain.lean:108:0: warning: automatically included section variable(s) unused in theorem `T1493.intertwine_vanishes`:\n  [DecidableEq K]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq K] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nMain.lean:143:4: warning: `simp` already closes the goal\n\nHint: Use `simp` instead of `simpa`:\n  [apply] simp [hbeta0]\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\nMain.lean:193:4: warning: `simp` already closes the goal\n\nHint: Use `simp` instead of `simpa`:\n  [apply] simp\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\nMain.lean:213:0: warning: automatically included section variable(s) unused in theorem `T1493.agreement_iff_mem_vanishingCoset`:\n  [Fact (Nat.Prime r)]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fact (Nat.Prime r)] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nMain.lean:252:38: warning: This simp argument is unused:\n  Polynomial.natDegree_X_pow\n\nHint: Omit it from the simp argument list.\n  [apply] simp\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nMain.lean:263:38: warning: This simp argument is unused:\n  Polynomial.natDegree_X_pow\n\nHint: Omit it from the simp argument list.\n  [apply] simp\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nMain.lean:281:38: warning: This simp argument is unused:\n  Polynomial.natDegree_X_pow\n\nHint: Omit it from the simp argument list.\n  [apply] simp\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nMain.lean:292:38: warning: This simp argument is unused:\n  Polynomial.natDegree_X_pow\n\nHint: Omit it from the simp argument list.\n  [apply] simp\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'T1493.intertwine_eval_coboundary' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1493.intertwine_mem_coboundaryCoset' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1493.coeff_intertwine' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1493.coeff_intertwine_mod3' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1493.intertwine_vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1493.intertwine_zero_of_degree_lt' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1493.coeff_eq_zero_of_mod3_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1493.agreement_iff_mem_vanishingCoset' depends on axioms: [propext, Classical.choice, Quot.sound]\n\n--- stderr (tail) ---\n",
+  "created_at": "2026-12-18T15:43:13.420Z",
+  "updated_at": "2026-12-18T15:43:19.923Z"
+}
