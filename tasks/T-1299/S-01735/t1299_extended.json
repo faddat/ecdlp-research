@@ -1,0 +1,38 @@
+{
+ "extended_scan_k45_64": {
+  "k_min": 45,
+  "k_max": 64,
+  "prime_p": 30,
+  "eligible_p": 22,
+  "prime_order": 3
+ },
+ "extended_prime_order_rows": [
+  {
+   "k": 50,
+   "c": 51,
+   "p": 1125899906842573,
+   "t": 16356043,
+   "r": 1125899890486531,
+   "kappa_lt_30": null
+  },
+  {
+   "k": 57,
+   "c": 49,
+   "p": 144115188075855823,
+   "t": -643221335,
+   "r": 144115188719077159,
+   "kappa_lt_30": null
+  },
+  {
+   "k": 59,
+   "c": 55,
+   "p": 576460752303423433,
+   "t": 1285083457,
+   "r": 576460751018339977,
+   "kappa_lt_30": null
+  }
+ ],
+ "trace1_integer_condition_k45_120_hits": [],
+ "trace1_integer_condition_k_max_checked": 120,
+ "runtime_s": 0.01
+}
