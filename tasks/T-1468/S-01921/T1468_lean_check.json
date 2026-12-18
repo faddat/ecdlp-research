@@ -1,0 +1,73 @@
+{
+  "ok": true,
+  "id": "LC-1c4464aef3aa",
+  "status": "pass",
+  "path": "T1468_LambdaOrbit.lean",
+  "summary": "Lean kernel accepted 9 theorem(s); axioms used are only propext, Classical.choice, Quot.sound or none",
+  "theorems": [
+    "T1468.lambda_cube",
+    "T1468.lambda_ne_one",
+    "T1468.lambda_sq_ne_one",
+    "T1468.lambda_sq_ne_lambda",
+    "T1468.orbit3_nodup",
+    "T1468.orbit3_card",
+    "T1468.cube_eq_one_of_mem_G3",
+    "T1468.disjoint_G3_image_neg",
+    "T1468.orbit6_card"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axioms_by_theorem": {
+    "T1468.lambda_cube": [
+      "propext",
+      "Quot.sound"
+    ],
+    "T1468.lambda_ne_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "T1468.lambda_sq_ne_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "T1468.lambda_sq_ne_lambda": [
+      "propext",
+      "Quot.sound"
+    ],
+    "T1468.orbit3_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "T1468.orbit3_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1468.cube_eq_one_of_mem_G3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1468.disjoint_G3_image_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1468.orbit6_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "errors": [],
+  "exit_code": 0,
+  "duration_ms": 7978,
+  "timeout_s": 180,
+  "image": "bwrap:lean ecdlp-lean:v4.36.0@09c15098fdbc",
+  "log": "exit 0 after 7978 ms\n--- stdout (tail) ---\nMain.lean:14:0: warning: automatically included section variable(s) unused in theorem `T1468.lambda_cube`:\n  [DecidableEq K]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq K] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nMain.lean:17:0: warning: automatically included section variable(s) unused in theorem `T1468.lambda_ne_one`:\n  [DecidableEq K]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq K] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\n'T1468.lambda_cube' depends on axioms: [propext, Quot.sound]\n'T1468.lambda_ne_one' depends on axioms: [propext, Quot.sound]\n'T1468.lambda_sq_ne_one' depends on axioms: [propext, Quot.sound]\n'T1468.lambda_sq_ne_lambda' depends on axioms: [propext, Quot.sound]\n'T1468.orbit3_nodup' depends on axioms: [propext, Quot.sound]\n'T1468.orbit3_card' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1468.cube_eq_one_of_mem_G3' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1468.disjoint_G3_image_neg' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1468.orbit6_card' depends on axioms: [propext, Classical.choice, Quot.sound]\n\n--- stderr (tail) ---\n",
+  "created_at": "2026-12-18T14:30:41.399Z",
+  "updated_at": "2026-12-18T14:30:49.389Z"
+}
