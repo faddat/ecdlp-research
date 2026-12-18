@@ -1,0 +1,72 @@
+{
+  "ok": true,
+  "id": "LC-fd44f35ed58e",
+  "status": "pass",
+  "path": "T1450_CollisionAlgebra.lean",
+  "summary": "Lean kernel accepted 8 theorem(s); axioms used are only propext, Classical.choice, Quot.sound or none",
+  "theorems": [
+    "T1450.recover_unique",
+    "T1450.degenerate_all_iff",
+    "T1450.degenerate_collision_iff",
+    "T1450.sign_collision",
+    "T1450.negation_collision",
+    "T1450.numeric_recover",
+    "T1450.numeric_negation",
+    "T1450.numeric_degenerate"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axioms_by_theorem": {
+    "T1450.recover_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1450.degenerate_all_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1450.degenerate_collision_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1450.sign_collision": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1450.negation_collision": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1450.numeric_recover": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1450.numeric_negation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1450.numeric_degenerate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "errors": [],
+  "exit_code": 0,
+  "duration_ms": 6101,
+  "timeout_s": 180,
+  "image": "bwrap:lean ecdlp-lean:v4.36.0@09c15098fdbc",
+  "log": "exit 0 after 6101 ms\n--- stdout (tail) ---\n'T1450.recover_unique' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1450.degenerate_all_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1450.degenerate_collision_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1450.sign_collision' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1450.negation_collision' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1450.numeric_recover' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1450.numeric_negation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1450.numeric_degenerate' depends on axioms: [propext, Classical.choice, Quot.sound]\n\n--- stderr (tail) ---\n",
+  "created_at": "2026-12-18T13:13:29.708Z",
+  "updated_at": "2026-12-18T13:13:37.572Z"
+}
