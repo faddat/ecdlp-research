@@ -1,0 +1,10 @@
+inversion rep=0 n=100000 ns_per_inv=451.180 checksum=6901a776a424c288
+inversion rep=1 n=100000 ns_per_inv=441.430 checksum=62b64611c2303d17
+inversion rep=2 n=100000 ns_per_inv=440.580 checksum=04250ed4127cb8e8
+inversion rep=3 n=100000 ns_per_inv=437.050 checksum=58aa1718a611fc7c
+inversion rep=4 n=100000 ns_per_inv=426.280 checksum=6376ec2a24c42206
+inversion rep=5 n=100000 ns_per_inv=440.580 checksum=43d28da1640936b1
+inversion rep=6 n=100000 ns_per_inv=441.530 checksum=224b8d7dc63dbe82
+inversion rep=7 n=100000 ns_per_inv=445.350 checksum=5173b06a85bd341e
+inversion rep=8 n=100000 ns_per_inv=446.970 checksum=33a09399bcbf0195
+inversion rep=9 n=100000 ns_per_inv=445.460 checksum=c1190f253b3535e0

@@ -1,0 +1,8 @@
+field_euler_ok=1 jump_table_on_curve=32
+verify W=1 trails=1000 identical=1000
+verify W=4 trails=1000 identical=1000
+verify W=16 trails=1008 identical=1008
+verify W=64 trails=1024 identical=1024
+verify W=256 trails=1024 identical=1024
+verify W=1024 trails=1024 identical=1024
+verify_identical_walks=6080
