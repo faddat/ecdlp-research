@@ -1,0 +1,97 @@
+{
+  "summary": {
+    "ok": true,
+    "fruitless_M_values": [
+      8,
+      16,
+      32,
+      64
+    ],
+    "fruitless_ratios_emp_over_1_over_2M": [
+      0.832,
+      1.024,
+      0.864,
+      0.992
+    ],
+    "total_std_solves_verified": 120,
+    "total_g2_solves_verified": 120,
+    "c_std_16b_18b": [
+      1.189,
+      1.219
+    ],
+    "c_g2_16b_18b": [
+      0.88,
+      0.94
+    ],
+    "empirical_speedups_16b_18b": [
+      1.351,
+      1.296
+    ],
+    "all_solves_verified": true
+  },
+  "fruitless_2cycle_census": [
+    {
+      "M": 8,
+      "steps_sampled": 4000,
+      "fruitless_2cycles": 208,
+      "empirical_rate": 0.052,
+      "wiener_zuccherato_1_over_2M": 0.0625,
+      "ratio_emp_over_pred": 0.832
+    },
+    {
+      "M": 16,
+      "steps_sampled": 4000,
+      "fruitless_2cycles": 128,
+      "empirical_rate": 0.032,
+      "wiener_zuccherato_1_over_2M": 0.03125,
+      "ratio_emp_over_pred": 1.024
+    },
+    {
+      "M": 32,
+      "steps_sampled": 4000,
+      "fruitless_2cycles": 54,
+      "empirical_rate": 0.0135,
+      "wiener_zuccherato_1_over_2M": 0.01562,
+      "ratio_emp_over_pred": 0.864
+    },
+    {
+      "M": 64,
+      "steps_sampled": 4000,
+      "fruitless_2cycles": 31,
+      "empirical_rate": 0.00775,
+      "wiener_zuccherato_1_over_2M": 0.00781,
+      "ratio_emp_over_pred": 0.992
+    }
+  ],
+  "std_vs_g2_rho_benchmarks": [
+    {
+      "curve": "16-bit",
+      "p": 32803,
+      "order_r": 32497,
+      "trials": 60,
+      "avg_std_steps": 214.3,
+      "avg_g2_steps": 158.6,
+      "c_std_steps_over_sqrt_r": 1.189,
+      "c_g2_steps_over_sqrt_r": 0.88,
+      "empirical_g2_speedup": 1.351,
+      "theoretical_sqrt2": 1.414,
+      "total_stateless_escapes": 84,
+      "all_solves_verified": true
+    },
+    {
+      "curve": "18-bit",
+      "p": 131113,
+      "order_r": 131797,
+      "trials": 60,
+      "avg_std_steps": 442.5,
+      "avg_g2_steps": 341.3,
+      "c_std_steps_over_sqrt_r": 1.219,
+      "c_g2_steps_over_sqrt_r": 0.94,
+      "empirical_g2_speedup": 1.296,
+      "theoretical_sqrt2": 1.414,
+      "total_stateless_escapes": 228,
+      "all_solves_verified": true
+    }
+  ],
+  "elapsed_s": 0.807
+}
