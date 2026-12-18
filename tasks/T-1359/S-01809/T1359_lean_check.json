@@ -1,0 +1,274 @@
+{
+  "ok": true,
+  "id": "LC-64977e6f1aef",
+  "status": "pass",
+  "path": "T1359_SeedBound.lean",
+  "summary": "Lean kernel accepted 44 theorem(s); axioms used are only propext, Classical.choice, Quot.sound or none",
+  "theorems": [
+    "AllM.ans_le_length",
+    "AllM.ans_lt_eval",
+    "AllM.ans_le_of_eval",
+    "AllM.InFlat.mono",
+    "AllM.InFlat.card_le_one",
+    "AllM.Form.eval_sub",
+    "AllM.eval_comb",
+    "AllM.flat_cut",
+    "AllM.Form.eval_smul",
+    "AllM.ansZ_le_length",
+    "AllM.ansZ_eq_coll",
+    "AllM.ansZ_le_of_coll",
+    "AllM.Uk_pos",
+    "AllM.leaf_cardZ",
+    "AllM.mainZ",
+    "AllM.totalZ",
+    "AllM.Uk_one",
+    "AllM.Uk_M1",
+    "AllM.totalZ_M1",
+    "AllM.Uk_le",
+    "AllM.totalWork_eq",
+    "AllM.sync_le_work",
+    "AllM.shared_inserts_le_work",
+    "AllM.seqRoundAux_hasDepth",
+    "AllM.seqTree_hasDepth",
+    "AllM.ansZ_append_map",
+    "AllM.seqRoundAux_run",
+    "AllM.seqTree_run_eq",
+    "AllM.par_totalZ",
+    "AllM.par_work_bound",
+    "AllM.par_time_lower_M1",
+    "AllM.par_totalZ_one",
+    "AllM.par_G6_bound",
+    "AllM.advice_bound",
+    "AllM.advice_zero_bound",
+    "AllM.advice_G6_bound",
+    "AllM.advice_probability_bound",
+    "AllM.two_mul_choose_two_aux",
+    "AllM.Uk_one_two",
+    "AllM.tree_success_shoup",
+    "AllM.seed_success_card_le",
+    "AllM.seed_success_card_le_simple",
+    "AllM.seed_probability_bound",
+    "AllM.small_instances"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axioms_by_theorem": {
+    "AllM.ans_le_length": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AllM.ans_lt_eval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AllM.ans_le_of_eval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AllM.InFlat.mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AllM.InFlat.card_le_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AllM.Form.eval_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AllM.eval_comb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AllM.flat_cut": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AllM.Form.eval_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AllM.ansZ_le_length": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AllM.ansZ_eq_coll": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AllM.ansZ_le_of_coll": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AllM.Uk_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "AllM.leaf_cardZ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AllM.mainZ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AllM.totalZ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AllM.Uk_one": [
+      "propext"
+    ],
+    "AllM.Uk_M1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AllM.totalZ_M1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AllM.Uk_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AllM.sync_le_work": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AllM.shared_inserts_le_work": [
+      "propext"
+    ],
+    "AllM.seqRoundAux_hasDepth": [
+      "propext"
+    ],
+    "AllM.seqTree_hasDepth": [
+      "propext",
+      "Quot.sound"
+    ],
+    "AllM.ansZ_append_map": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AllM.seqRoundAux_run": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AllM.seqTree_run_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AllM.par_totalZ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AllM.par_work_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AllM.par_time_lower_M1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AllM.par_totalZ_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AllM.par_G6_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AllM.advice_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AllM.advice_zero_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AllM.advice_G6_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AllM.advice_probability_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AllM.two_mul_choose_two_aux": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AllM.Uk_one_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AllM.tree_success_shoup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AllM.seed_success_card_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AllM.seed_success_card_le_simple": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AllM.seed_probability_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AllM.small_instances": [
+      "propext"
+    ],
+    "AllM.totalWork_eq": []
+  },
+  "errors": [],
+  "exit_code": 0,
+  "duration_ms": 10229,
+  "timeout_s": 180,
+  "image": "bwrap:lean ecdlp-lean:v4.36.0@09c15098fdbc",
+  "log": "exit 0 after 10229 ms\n--- stdout (tail) ---\nMain.lean:581:35: warning: Variable name `hl` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hl\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nMain.lean:811:26: warning: This simp argument is unused:\n  Pi.single_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nMain.lean:811:16: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nMain.lean:811:16: warning: Unused tactic linter: `<;>` can be replaced with `;`.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\n'AllM.ans_le_length' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllM.ans_lt_eval' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllM.ans_le_of_eval' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllM.InFlat.mono' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllM.InFlat.card_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllM.Form.eval_sub' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllM.eval_comb' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllM.flat_cut' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllM.Form.eval_smul' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllM.ansZ_le_length' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllM.ansZ_eq_coll' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllM.ansZ_le_of_coll' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllM.Uk_pos' depends on axioms: [propext, Quot.sound]\n'AllM.leaf_cardZ' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllM.mainZ' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllM.totalZ' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllM.Uk_one' depends on axioms: [propext]\n'AllM.Uk_M1' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllM.totalZ_M1' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllM.Uk_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllM.totalWork_eq' does not depend on any axioms\n'AllM.sync_le_work' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllM.shared_inserts_le_work' depends on axioms: [propext]\n'AllM.seqRoundAux_hasDepth' depends on axioms: [propext]\n'AllM.seqTree_hasDepth' depends on axioms: [propext, Quot.sound]\n'AllM.ansZ_append_map' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllM.seqRoundAux_run' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllM.seqTree_run_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllM.par_totalZ' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllM.par_work_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllM.par_time_lower_M1' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllM.par_totalZ_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllM.par_G6_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllM.advice_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllM.advice_zero_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllM.advice_G6_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllM.advice_probability_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllM.two_mul_choose_two_aux' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllM.Uk_one_two' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllM.tree_success_shoup' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllM.seed_success_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllM.seed_success_card_le_simple' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllM.seed_probability_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AllM.small_instances' depends on axioms: [propext]\n\n--- stderr (tail) ---\n",
+  "created_at": "2026-12-18T11:10:19.625Z",
+  "updated_at": "2026-12-18T11:10:31.337Z"
+}
