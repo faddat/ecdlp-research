@@ -1,0 +1,127 @@
+{
+  "ok": true,
+  "id": "LC-da8234178783",
+  "status": "pass",
+  "path": "T1604_LagK.lean",
+  "summary": "Lean kernel accepted 21 theorem(s); axioms used are only propext, Classical.choice, Quot.sound or none",
+  "theorems": [
+    "T1598.sameClass_symm",
+    "T1598.lag2_signed_sum_iff",
+    "T1598.lag2_sameClass_iff",
+    "T1598.lag2_when_aligned",
+    "T1598.canon_canon_of_choice",
+    "T1598.canon_negWalk_succ",
+    "T1598.negWalk_period_two_of_sameClass_two",
+    "T1598.negWalk_period_two_classes",
+    "T1598.negWalk_lag2_iff",
+    "T1604.suffixProd_succ_right",
+    "T1604.lagk_expansion",
+    "T1604.lagk_signed_sum_iff",
+    "T1604.lagk_sameClass_iff",
+    "T1604.lagk_when_aligned",
+    "T1604.lag3_signed_sum_iff",
+    "T1604.negWalk_canonical",
+    "T1604.negWalk_period_k_of_sameClass",
+    "T1604.negWalk_period_k_from_return",
+    "T1604.finite_k2_example",
+    "T1604.finite_k3_example",
+    "T1604.negWalk_period_k_classes"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axioms_by_theorem": {
+    "T1598.sameClass_symm": [
+      "propext"
+    ],
+    "T1598.lag2_signed_sum_iff": [
+      "propext"
+    ],
+    "T1598.lag2_sameClass_iff": [
+      "propext"
+    ],
+    "T1598.lag2_when_aligned": [
+      "propext"
+    ],
+    "T1598.canon_canon_of_choice": [
+      "propext"
+    ],
+    "T1598.canon_negWalk_succ": [
+      "propext"
+    ],
+    "T1598.negWalk_period_two_of_sameClass_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "T1598.negWalk_period_two_classes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "T1598.negWalk_lag2_iff": [
+      "propext"
+    ],
+    "T1604.suffixProd_succ_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1604.lagk_expansion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1604.lagk_signed_sum_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1604.lagk_sameClass_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1604.lagk_when_aligned": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1604.lag3_signed_sum_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1604.negWalk_canonical": [
+      "propext"
+    ],
+    "T1604.negWalk_period_k_of_sameClass": [
+      "propext",
+      "Quot.sound"
+    ],
+    "T1604.negWalk_period_k_from_return": [
+      "propext",
+      "Quot.sound"
+    ],
+    "T1604.finite_k2_example": [
+      "propext",
+      "Quot.sound"
+    ],
+    "T1604.finite_k3_example": [
+      "propext",
+      "Quot.sound"
+    ],
+    "T1604.negWalk_period_k_classes": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "errors": [],
+  "exit_code": 0,
+  "duration_ms": 7169,
+  "timeout_s": 180,
+  "image": "bwrap:lean ecdlp-lean:v4.36.0@09c15098fdbc",
+  "log": "exit 0 after 7169 ms\n--- stdout (tail) ---\nMain.lean:45:5: warning: Variable name `ha` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _ha\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nMain.lean:45:27: warning: Variable name `hb` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hb\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nMain.lean:45:49: warning: Variable name `hc` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hc\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nMain.lean:117:4: warning: `simp` already closes the goal\n\nHint: Use `simp` instead of `simpa`:\n  [apply] simp [hx]\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\nMain.lean:118:4: warning: `simp` already closes the goal\n\nHint: Use `simp` instead of `simpa`:\n  [apply] simp [hx, hneg x]\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\nMain.lean:188:32: warning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\nMain.lean:192:32: warning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\nMain.lean:202:32: warning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\nMain.lean:221:32: warning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\nMain.lean:206:28: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nMain.lean:217:28: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nMain.lean:231:28: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nMain.lean:235:28: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nMain.lean:188:28: warning: Unused tactic linter: `<;>` can be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nMain.lean:188:32: warning: Unused tactic linter: `abel` is never executed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nMain.lean:192:28: warning: Unused tactic linter: `<;>` can be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nMain.lean:192:32: warning: Unused tactic linter: `abel` is never executed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nMain.lean:202:28: warning: Unused tactic linter: `<;>` can be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nMain.lean:202:32: warning: Unused tactic linter: `abel` is never executed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nMain.lean:206:28: warning: Unused tactic linter: `<;>` can be replaced with `;`.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nMain.lean:217:28: warning: Unused tactic linter: `<;>` can be replaced with `;`.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nMain.lean:221:28: warning: Unused tactic linter: `<;>` can be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nMain.lean:221:32: warning: Unused tactic linter: `abel` is never executed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nMain.lean:231:28: warning: Unused tactic linter: `<;>` can be replaced with `;`.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nMain.lean:235:28: warning: Unused tactic linter: `<;>` can be replaced with `;`.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nMain.lean:351:5: warning: Variable name `hstep` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hstep\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nTry this:\n  [apply] abel_nf\nMain.lean:396:2: warning: Unused tactic linter: `congr 1` does not change the goal.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nMain.lean:418:35: warning: Variable name `hk` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hk\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\n'T1598.sameClass_symm' depends on axioms: [propext]\n'T1598.lag2_signed_sum_iff' depends on axioms: [propext]\n'T1598.lag2_sameClass_iff' depends on axioms: [propext]\n'T1598.lag2_when_aligned' depends on axioms: [propext]\n'T1598.canon_canon_of_choice' depends on axioms: [propext]\n'T1598.canon_negWalk_succ' depends on axioms: [propext]\n'T1598.negWalk_period_two_of_sameClass_two' depends on axioms: [propext, Quot.sound]\n'T1598.negWalk_period_two_classes' depends on axioms: [propext, Quot.sound]\n'T1598.negWalk_lag2_iff' depends on axioms: [propext]\n'T1604.suffixProd_succ_right' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1604.lagk_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1604.lagk_signed_sum_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1604.lagk_sameClass_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1604.lagk_when_aligned' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1604.lag3_signed_sum_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1604.negWalk_canonical' depends on axioms: [propext]\n'T1604.negWalk_period_k_of_sameClass' depends on axioms: [propext, Quot.sound]\n'T1604.negWalk_period_k_from_return' depends on axioms: [propext, Quot.sound]\n'T1604.finite_k2_example' depends on axioms: [propext, Quot.sound]\n'T1604.finite_k3_example' depends on axioms: [propext, Quot.sound]\n'T1604.negWalk_period_k_classes' depends on axioms: [propext, Quot.sound]\n\n--- stderr (tail) ---\n",
+  "created_at": "2026-12-18T20:06:38.810Z",
+  "updated_at": "2026-12-18T20:06:47.848Z"
+}
