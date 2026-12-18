@@ -1,0 +1,7 @@
+count_affine W=1 mul=2 sqr=1 inv=1 steps=1
+count_affine W=4 mul=17 sqr=4 inv=1 steps=4
+count_affine W=16 mul=77 sqr=16 inv=1 steps=16
+count_affine W=64 mul=317 sqr=64 inv=1 steps=64
+count_affine W=256 mul=1277 sqr=256 inv=1 steps=256
+count_affine W=1024 mul=5117 sqr=1024 inv=1 steps=1024
+count_jacobian W=16 mul=112 sqr=64 inv=0 steps=16
