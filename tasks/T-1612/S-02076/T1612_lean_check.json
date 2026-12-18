@@ -1,0 +1,419 @@
+{
+  "ok": true,
+  "id": "LC-e30da07f124e",
+  "status": "pass",
+  "path": "T1612_Converse.lean",
+  "summary": "Lean kernel accepted 66 theorem(s); axioms used are only propext, Classical.choice, Quot.sound or none",
+  "theorems": [
+    "T1541.Aff.ext",
+    "T1541.u_phi",
+    "T1541.u_neg",
+    "T1541.phi_apply_three",
+    "T1541.neg_neg",
+    "T1541.neg_comm_phi",
+    "T1541.self_mem_orbit",
+    "T1541.phi_mem_orbit",
+    "T1541.neg_mem_orbit",
+    "T1541.three_ne_zero",
+    "T1541.two_ne_zero",
+    "T1541.beta_cube",
+    "T1541.beta_ne_one",
+    "T1541.beta_sq_ne_one",
+    "T1541.beta_sq_ne_beta",
+    "T1541.cube_roots",
+    "T1541.phi2_mem_orbit",
+    "T1541.neg_phi_mem_orbit",
+    "T1541.neg_phi2_mem_orbit",
+    "T1541.eq_or_neg_of_x_eq",
+    "T1541.cube_eq_zero",
+    "T1541.mem_orbit_of_u_eq",
+    "T1541.u_eq_iff_mem_orbit",
+    "T1541.rot_x",
+    "T1541.rot_y",
+    "T1541.orbit_eq_image_act",
+    "T1541.rot_index_eq",
+    "T1541.rot_injective",
+    "T1541.act_injective",
+    "T1541.orbit_card_six",
+    "T1541.orbit_eq_rotImage_of_y_zero",
+    "T1541.orbit_card_three",
+    "T1541.neg_ne_self_of_y_ne",
+    "T1541.orbit_eq_pair_of_x_zero",
+    "T1541.orbit_card_two",
+    "T1541.orbit_card_of_x_mul_y_ne_zero",
+    "T1541.uProj_eq_none_iff",
+    "T1541.mem_uFiber",
+    "T1541.uFiber_eq_orbit",
+    "T1541.uFiber_card_cases",
+    "T1541.affine_card_eq_sum_uFiber",
+    "T1541.sum_ite_const",
+    "T1541.affine_card_orbit_count",
+    "T1541.yZero_mem_iff_fiber_three",
+    "T1541.yZeroPoints_card_eq_three_B",
+    "T1541.xZero_mem_iff_fiber_two",
+    "T1541.xZeroPoints_card_eq_two_C",
+    "T1541.pointCount_orbit_count",
+    "T1541.pointCount_congruence",
+    "T1541.B_eq_yZero_div_three",
+    "T1541.C_eq_xZero_div_two",
+    "T1541.C_le_one",
+    "T1541.B_le_one",
+    "T1541.C_eq_zero_or_one",
+    "T1541.B_eq_zero_or_one",
+    "T1541.B_eq_zero_of_odd",
+    "T1541.C_eq_zero_of_not_three_dvd",
+    "T1541.B_C_eq_zero_of_odd_not_three_dvd",
+    "T1541.B_C_eq_zero_of_prime_order",
+    "T1541.pointCount_eq_one_add_six_mul_A_of_prime_order",
+    "T1541.pointCount_mod_six_eq_one_of_prime_order",
+    "T1541.b_not_square_of_prime_order",
+    "T1612.b_square_iff_C_eq_one",
+    "T1612.odd_order_equivalences",
+    "T1612.finite_p7_b1",
+    "T1612.finite_p7_b3"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axioms_by_theorem": {
+    "T1541.Aff.ext": [
+      "propext",
+      "Quot.sound"
+    ],
+    "T1541.u_phi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.u_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.phi_apply_three": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.neg_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.neg_comm_phi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.self_mem_orbit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.phi_mem_orbit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.neg_mem_orbit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.three_ne_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.two_ne_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.beta_cube": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.beta_ne_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.beta_sq_ne_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.beta_sq_ne_beta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.cube_roots": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.phi2_mem_orbit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.neg_phi_mem_orbit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.neg_phi2_mem_orbit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.eq_or_neg_of_x_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.cube_eq_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.mem_orbit_of_u_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.u_eq_iff_mem_orbit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.rot_x": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.rot_y": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.orbit_eq_image_act": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.rot_index_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.rot_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.act_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.orbit_card_six": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.orbit_eq_rotImage_of_y_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.orbit_card_three": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.neg_ne_self_of_y_ne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.orbit_eq_pair_of_x_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.orbit_card_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.orbit_card_of_x_mul_y_ne_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.uProj_eq_none_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.mem_uFiber": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.uFiber_eq_orbit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.uFiber_card_cases": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.affine_card_eq_sum_uFiber": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.sum_ite_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.affine_card_orbit_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.yZero_mem_iff_fiber_three": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.yZeroPoints_card_eq_three_B": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.xZero_mem_iff_fiber_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.xZeroPoints_card_eq_two_C": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.pointCount_orbit_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.pointCount_congruence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.B_eq_yZero_div_three": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.C_eq_xZero_div_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.C_le_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.B_le_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.C_eq_zero_or_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.B_eq_zero_or_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.B_eq_zero_of_odd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.C_eq_zero_of_not_three_dvd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.B_C_eq_zero_of_odd_not_three_dvd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.B_C_eq_zero_of_prime_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.pointCount_eq_one_add_six_mul_A_of_prime_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.pointCount_mod_six_eq_one_of_prime_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1541.b_not_square_of_prime_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1612.b_square_iff_C_eq_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1612.odd_order_equivalences": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1612.finite_p7_b1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1612.finite_p7_b3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "errors": [],
+  "exit_code": 0,
+  "duration_ms": 9956,
+  "timeout_s": 180,
+  "image": "bwrap:lean ecdlp-lean:v4.36.0@09c15098fdbc",
+  "log": "exit 0 after 9956 ms\n--- stdout (tail) ---\nMain.lean:68:7: warning: automatically included section variable(s) unused in theorem `T1541.Aff.ext`:\n  [Fact (Nat.Prime p)]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fact (Nat.Prime p)] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nMain.lean:323:43: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nMain.lean:323:43: warning: Unused tactic linter: `<;>` can be replaced with `;`.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nMain.lean:838:4: warning: `simp` already closes the goal\n\nHint: Use `simp` instead of `simpa`:\n  [apply] simp [hu0]\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\nMain.lean:860:4: warning: `simp` already closes the goal\n\nHint: Use `simp` instead of `simpa`:\n  [apply] simp [hu0]\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\n'T1541.Aff.ext' depends on axioms: [propext, Quot.sound]\n'T1541.u_phi' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.u_neg' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.phi_apply_three' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.neg_neg' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.neg_comm_phi' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.self_mem_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.phi_mem_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.neg_mem_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.three_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.two_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.beta_cube' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.beta_ne_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.beta_sq_ne_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.beta_sq_ne_beta' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.cube_roots' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.phi2_mem_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.neg_phi_mem_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.neg_phi2_mem_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.eq_or_neg_of_x_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.cube_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.mem_orbit_of_u_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.u_eq_iff_mem_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.rot_x' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.rot_y' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.orbit_eq_image_act' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.rot_index_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.rot_injective' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.act_injective' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.orbit_card_six' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.orbit_eq_rotImage_of_y_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.orbit_card_three' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.neg_ne_self_of_y_ne' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.orbit_eq_pair_of_x_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.orbit_card_two' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.orbit_card_of_x_mul_y_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.uProj_eq_none_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.mem_uFiber' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.uFiber_eq_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.uFiber_card_cases' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.affine_card_eq_sum_uFiber' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.sum_ite_const' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.affine_card_orbit_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.yZero_mem_iff_fiber_three' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.yZeroPoints_card_eq_three_B' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.xZero_mem_iff_fiber_two' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.xZeroPoints_card_eq_two_C' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.pointCount_orbit_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.pointCount_congruence' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.B_eq_yZero_div_three' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.C_eq_xZero_div_two' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.C_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.B_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.C_eq_zero_or_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.B_eq_zero_or_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.B_eq_zero_of_odd' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.C_eq_zero_of_not_three_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.B_C_eq_zero_of_odd_not_three_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.B_C_eq_zero_of_prime_order' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.pointCount_eq_one_add_six_mul_A_of_prime_order' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.pointCount_mod_six_eq_one_of_prime_order' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1541.b_not_square_of_prime_order' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1612.b_square_iff_C_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1612.odd_order_equivalences' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1612.finite_p7_b1' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1612.finite_p7_b3' depends on axioms: [propext, Classical.choice, Quot.sound]\n\n--- stderr (tail) ---\n",
+  "created_at": "2026-12-18T20:38:04.771Z",
+  "updated_at": "2026-12-18T20:38:15.810Z"
+}
