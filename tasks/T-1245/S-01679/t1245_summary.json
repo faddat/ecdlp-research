@@ -1,0 +1,1 @@
+{"ok": true, "lean_check_id": "LC-96393cf99f26", "status": "pass", "theorems": 26, "axioms": ["Classical.choice", "Quot.sound", "propext"]}
