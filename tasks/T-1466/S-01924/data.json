@@ -1,0 +1,2940 @@
+{
+ "curves": [
+  {
+   "bits": 36,
+   "arm": "sparse",
+   "p": 68719476547,
+   "c": 189,
+   "a": 0,
+   "b": 4,
+   "r": 22906575469,
+   "cof": 3,
+   "N": 68719726407,
+   "P": [
+    59209220831,
+    58495913741
+   ]
+  },
+  {
+   "bits": 36,
+   "arm": "generic",
+   "p": 47902184383,
+   "c": 20817292353,
+   "a": 0,
+   "b": 4,
+   "r": 15967254469,
+   "cof": 3,
+   "N": 47901763407,
+   "P": [
+    9911947895,
+    44484001138
+   ]
+  },
+  {
+   "bits": 40,
+   "arm": "sparse",
+   "p": 1099511627689,
+   "c": 87,
+   "a": 0,
+   "b": 3,
+   "r": 366503480977,
+   "cof": 3,
+   "N": 1099510442931,
+   "P": [
+    215426464217,
+    543142810940
+   ]
+  },
+  {
+   "bits": 40,
+   "arm": "generic",
+   "p": 752316771397,
+   "c": 347194856379,
+   "a": 0,
+   "b": 11,
+   "r": 250772300803,
+   "cof": 3,
+   "N": 752316902409,
+   "P": [
+    137520547308,
+    96234312758
+   ]
+  },
+  {
+   "bits": 44,
+   "arm": "sparse",
+   "p": 17592186044299,
+   "c": 117,
+   "a": 0,
+   "b": 3,
+   "r": 17592178522273,
+   "cof": 1,
+   "N": 17592178522273,
+   "P": [
+    2388136957022,
+    4745880786679
+   ]
+  },
+  {
+   "bits": 44,
+   "arm": "generic",
+   "p": 13796276071159,
+   "c": 3795909973257,
+   "a": 0,
+   "b": 12,
+   "r": 13796271402229,
+   "cof": 1,
+   "N": 13796271402229,
+   "P": [
+    12808988422773,
+    1025530090843
+   ]
+  }
+ ],
+ "vectors": {
+  "36_sparse_sparse": [
+   [
+    49761670443,
+    41350367164,
+    45162417777
+   ],
+   [
+    53108968699,
+    11959515205,
+    60208659324
+   ],
+   [
+    36106240703,
+    66549172580,
+    2687001813
+   ],
+   [
+    7742736890,
+    41078443557,
+    542023269
+   ],
+   [
+    40575807917,
+    41121165316,
+    47158644338
+   ]
+  ],
+  "36_sparse_sparse_checked": 200,
+  "36_sparse_generic": [
+   [
+    49761670443,
+    41350367164,
+    45162417777
+   ],
+   [
+    53108968699,
+    11959515205,
+    60208659324
+   ],
+   [
+    36106240703,
+    66549172580,
+    2687001813
+   ],
+   [
+    7742736890,
+    41078443557,
+    542023269
+   ],
+   [
+    40575807917,
+    41121165316,
+    47158644338
+   ]
+  ],
+  "36_sparse_generic_checked": 200,
+  "36_sparse_mont": [
+   [
+    49761670443,
+    41350367164,
+    45162417777
+   ],
+   [
+    53108968699,
+    11959515205,
+    60208659324
+   ],
+   [
+    36106240703,
+    66549172580,
+    2687001813
+   ],
+   [
+    7742736890,
+    41078443557,
+    542023269
+   ],
+   [
+    40575807917,
+    41121165316,
+    47158644338
+   ]
+  ],
+  "36_sparse_mont_checked": 200,
+  "36_generic_generic": [
+   [
+    46605235846,
+    8787221271,
+    33670367674
+   ],
+   [
+    12631460052,
+    21624283985,
+    6565424039
+   ],
+   [
+    42255641353,
+    39303161928,
+    23897518078
+   ],
+   [
+    2070789932,
+    9729179044,
+    25869452539
+   ],
+   [
+    13326848802,
+    32983678959,
+    21109763097
+   ]
+  ],
+  "36_generic_generic_checked": 200,
+  "36_generic_mont": [
+   [
+    46605235846,
+    8787221271,
+    33670367674
+   ],
+   [
+    12631460052,
+    21624283985,
+    6565424039
+   ],
+   [
+    42255641353,
+    39303161928,
+    23897518078
+   ],
+   [
+    2070789932,
+    9729179044,
+    25869452539
+   ],
+   [
+    13326848802,
+    32983678959,
+    21109763097
+   ]
+  ],
+  "36_generic_mont_checked": 200,
+  "40_sparse_sparse": [
+   [
+    507429046207,
+    376824938928,
+    1004159721921
+   ],
+   [
+    524919036224,
+    1067578929056,
+    526090462721
+   ],
+   [
+    82909373889,
+    225157163978,
+    1055370881685
+   ],
+   [
+    882285988926,
+    408688194855,
+    520250433143
+   ],
+   [
+    751934773102,
+    1033058236777,
+    511232823885
+   ]
+  ],
+  "40_sparse_sparse_checked": 200,
+  "40_sparse_generic": [
+   [
+    507429046207,
+    376824938928,
+    1004159721921
+   ],
+   [
+    524919036224,
+    1067578929056,
+    526090462721
+   ],
+   [
+    82909373889,
+    225157163978,
+    1055370881685
+   ],
+   [
+    882285988926,
+    408688194855,
+    520250433143
+   ],
+   [
+    751934773102,
+    1033058236777,
+    511232823885
+   ]
+  ],
+  "40_sparse_generic_checked": 200,
+  "40_sparse_mont": [
+   [
+    507429046207,
+    376824938928,
+    1004159721921
+   ],
+   [
+    524919036224,
+    1067578929056,
+    526090462721
+   ],
+   [
+    82909373889,
+    225157163978,
+    1055370881685
+   ],
+   [
+    882285988926,
+    408688194855,
+    520250433143
+   ],
+   [
+    751934773102,
+    1033058236777,
+    511232823885
+   ]
+  ],
+  "40_sparse_mont_checked": 200,
+  "40_generic_generic": [
+   [
+    405431638882,
+    492635034459,
+    643847333326
+   ],
+   [
+    667999216953,
+    70924264177,
+    474199707181
+   ],
+   [
+    247204015935,
+    591806105655,
+    101649455711
+   ],
+   [
+    43188181842,
+    596355151742,
+    180822819693
+   ],
+   [
+    375526076986,
+    660487597777,
+    345900271354
+   ]
+  ],
+  "40_generic_generic_checked": 200,
+  "40_generic_mont": [
+   [
+    405431638882,
+    492635034459,
+    643847333326
+   ],
+   [
+    667999216953,
+    70924264177,
+    474199707181
+   ],
+   [
+    247204015935,
+    591806105655,
+    101649455711
+   ],
+   [
+    43188181842,
+    596355151742,
+    180822819693
+   ],
+   [
+    375526076986,
+    660487597777,
+    345900271354
+   ]
+  ],
+  "40_generic_mont_checked": 200,
+  "44_sparse_sparse": [
+   [
+    10402399643008,
+    3675139431870,
+    562890104988
+   ],
+   [
+    524668706549,
+    15360039194388,
+    12350493975887
+   ],
+   [
+    9977919383490,
+    12318494917732,
+    7266304011875
+   ],
+   [
+    12976403537780,
+    407475189180,
+    22912074271
+   ],
+   [
+    750725886952,
+    9828097032189,
+    322485378503
+   ]
+  ],
+  "44_sparse_sparse_checked": 200,
+  "44_sparse_generic": [
+   [
+    10402399643008,
+    3675139431870,
+    562890104988
+   ],
+   [
+    524668706549,
+    15360039194388,
+    12350493975887
+   ],
+   [
+    9977919383490,
+    12318494917732,
+    7266304011875
+   ],
+   [
+    12976403537780,
+    407475189180,
+    22912074271
+   ],
+   [
+    750725886952,
+    9828097032189,
+    322485378503
+   ]
+  ],
+  "44_sparse_generic_checked": 200,
+  "44_sparse_mont": [
+   [
+    10402399643008,
+    3675139431870,
+    562890104988
+   ],
+   [
+    524668706549,
+    15360039194388,
+    12350493975887
+   ],
+   [
+    9977919383490,
+    12318494917732,
+    7266304011875
+   ],
+   [
+    12976403537780,
+    407475189180,
+    22912074271
+   ],
+   [
+    750725886952,
+    9828097032189,
+    322485378503
+   ]
+  ],
+  "44_sparse_mont_checked": 200,
+  "44_generic_generic": [
+   [
+    11978689871114,
+    8599878295689,
+    11096414060868
+   ],
+   [
+    3267701085549,
+    9347997791719,
+    8314380470627
+   ],
+   [
+    9713105115211,
+    7868874363162,
+    2515291972436
+   ],
+   [
+    10751997089693,
+    1033052480802,
+    9071709377921
+   ],
+   [
+    1680607223585,
+    10000291472167,
+    1356939700813
+   ]
+  ],
+  "44_generic_generic_checked": 200,
+  "44_generic_mont": [
+   [
+    11978689871114,
+    8599878295689,
+    11096414060868
+   ],
+   [
+    3267701085549,
+    9347997791719,
+    8314380470627
+   ],
+   [
+    9713105115211,
+    7868874363162,
+    2515291972436
+   ],
+   [
+    10751997089693,
+    1033052480802,
+    9071709377921
+   ],
+   [
+    1680607223585,
+    10000291472167,
+    1356939700813
+   ]
+  ],
+  "44_generic_mont_checked": 200
+ },
+ "scalarmul": {
+  "36_sparse_sparse": {
+   "n": 19706188734,
+   "Q": [
+    43016345023,
+    62137575082
+   ]
+  },
+  "36_sparse_generic": {
+   "n": 19706188734,
+   "Q": [
+    43016345023,
+    62137575082
+   ]
+  },
+  "36_sparse_mont": {
+   "n": 19706188734,
+   "Q": [
+    43016345023,
+    62137575082
+   ]
+  },
+  "36_generic_generic": {
+   "n": 5320111864,
+   "Q": [
+    42574122456,
+    10508333353
+   ]
+  },
+  "36_generic_mont": {
+   "n": 5320111864,
+   "Q": [
+    42574122456,
+    10508333353
+   ]
+  },
+  "40_sparse_sparse": {
+   "n": 9144524322,
+   "Q": [
+    693315005128,
+    15641811991
+   ]
+  },
+  "40_sparse_generic": {
+   "n": 9144524322,
+   "Q": [
+    693315005128,
+    15641811991
+   ]
+  },
+  "40_sparse_mont": {
+   "n": 9144524322,
+   "Q": [
+    693315005128,
+    15641811991
+   ]
+  },
+  "40_generic_generic": {
+   "n": 158532702877,
+   "Q": [
+    350252526832,
+    474738917590
+   ]
+  },
+  "40_generic_mont": {
+   "n": 158532702877,
+   "Q": [
+    350252526832,
+    474738917590
+   ]
+  },
+  "44_sparse_sparse": {
+   "n": 13561757121194,
+   "Q": [
+    11991094100036,
+    7390838274653
+   ]
+  },
+  "44_sparse_generic": {
+   "n": 13561757121194,
+   "Q": [
+    11991094100036,
+    7390838274653
+   ]
+  },
+  "44_sparse_mont": {
+   "n": 13561757121194,
+   "Q": [
+    11991094100036,
+    7390838274653
+   ]
+  },
+  "44_generic_generic": {
+   "n": 11812267641841,
+   "Q": [
+    951445763008,
+    4998042796821
+   ]
+  },
+  "44_generic_mont": {
+   "n": 11812267641841,
+   "Q": [
+    951445763008,
+    4998042796821
+   ]
+  }
+ },
+ "timing": [
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "mul_sparse",
+   "rep": 0,
+   "iters": 30000000,
+   "ns_total": 545050644.0,
+   "ns_per_op": 18.1683548,
+   "chk": 45106188215
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "dbl_sparse",
+   "rep": 0,
+   "iters": 3000000,
+   "ns_total": 393347627.0,
+   "ns_per_op": 131.11587566666665,
+   "chk": 7672429947
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "add_sparse",
+   "rep": 0,
+   "iters": 3000000,
+   "ns_total": 485135416.0,
+   "ns_per_op": 161.71180533333333,
+   "chk": 0
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "mul_generic",
+   "rep": 0,
+   "iters": 30000000,
+   "ns_total": 1956516243.0,
+   "ns_per_op": 65.2172081,
+   "chk": 45106188215
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "mul_mont",
+   "rep": 0,
+   "iters": 30000000,
+   "ns_total": 305819156.0,
+   "ns_per_op": 10.193971866666667,
+   "chk": 45106188215
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "dbl_mont",
+   "rep": 0,
+   "iters": 3000000,
+   "ns_total": 259754327.0,
+   "ns_per_op": 86.58477566666667,
+   "chk": 7672429947
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "add_mont",
+   "rep": 0,
+   "iters": 3000000,
+   "ns_total": 263421319.0,
+   "ns_per_op": 87.80710633333334,
+   "chk": 0
+  },
+  {
+   "bits": 36,
+   "curve_arm": "generic",
+   "mode": "mul_generic",
+   "rep": 0,
+   "iters": 30000000,
+   "ns_total": 1746079756.0,
+   "ns_per_op": 58.202658533333334,
+   "chk": 1304734465
+  },
+  {
+   "bits": 36,
+   "curve_arm": "generic",
+   "mode": "mul_mont",
+   "rep": 0,
+   "iters": 30000000,
+   "ns_total": 312791501.0,
+   "ns_per_op": 10.426383366666666,
+   "chk": 1304734465
+  },
+  {
+   "bits": 36,
+   "curve_arm": "generic",
+   "mode": "dbl_mont",
+   "rep": 0,
+   "iters": 3000000,
+   "ns_total": 263410856.0,
+   "ns_per_op": 87.80361866666667,
+   "chk": 66524541581
+  },
+  {
+   "bits": 36,
+   "curve_arm": "generic",
+   "mode": "add_mont",
+   "rep": 0,
+   "iters": 3000000,
+   "ns_total": 273403289.0,
+   "ns_per_op": 91.13442966666666,
+   "chk": 0
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "mul_sparse",
+   "rep": 0,
+   "iters": 30000000,
+   "ns_total": 556279044.0,
+   "ns_per_op": 18.5426348,
+   "chk": 970617506111
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "dbl_sparse",
+   "rep": 0,
+   "iters": 3000000,
+   "ns_total": 406363619.0,
+   "ns_per_op": 135.45453966666668,
+   "chk": 317912713569
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "add_sparse",
+   "rep": 0,
+   "iters": 3000000,
+   "ns_total": 488231308.0,
+   "ns_per_op": 162.74376933333335,
+   "chk": 0
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "mul_generic",
+   "rep": 0,
+   "iters": 30000000,
+   "ns_total": 2282288109.0,
+   "ns_per_op": 76.0762703,
+   "chk": 970617506111
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "mul_mont",
+   "rep": 0,
+   "iters": 30000000,
+   "ns_total": 305559504.0,
+   "ns_per_op": 10.1853168,
+   "chk": 970617506111
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "dbl_mont",
+   "rep": 0,
+   "iters": 3000000,
+   "ns_total": 267403172.0,
+   "ns_per_op": 89.13439066666666,
+   "chk": 317912713569
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "add_mont",
+   "rep": 0,
+   "iters": 3000000,
+   "ns_total": 257558817.0,
+   "ns_per_op": 85.852939,
+   "chk": 0
+  },
+  {
+   "bits": 40,
+   "curve_arm": "generic",
+   "mode": "mul_generic",
+   "rep": 0,
+   "iters": 30000000,
+   "ns_total": 2294805004.0,
+   "ns_per_op": 76.49350013333333,
+   "chk": 590643003917
+  },
+  {
+   "bits": 40,
+   "curve_arm": "generic",
+   "mode": "mul_mont",
+   "rep": 0,
+   "iters": 30000000,
+   "ns_total": 312940980.0,
+   "ns_per_op": 10.431366,
+   "chk": 590643003917
+  },
+  {
+   "bits": 40,
+   "curve_arm": "generic",
+   "mode": "dbl_mont",
+   "rep": 0,
+   "iters": 3000000,
+   "ns_total": 270769577.0,
+   "ns_per_op": 90.25652566666666,
+   "chk": 748142619833
+  },
+  {
+   "bits": 40,
+   "curve_arm": "generic",
+   "mode": "add_mont",
+   "rep": 0,
+   "iters": 3000000,
+   "ns_total": 266552144.0,
+   "ns_per_op": 88.85071466666666,
+   "chk": 0
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "mul_sparse",
+   "rep": 0,
+   "iters": 30000000,
+   "ns_total": 542109985.0,
+   "ns_per_op": 18.07033283333333,
+   "chk": 3292612765390
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "dbl_sparse",
+   "rep": 0,
+   "iters": 3000000,
+   "ns_total": 395275431.0,
+   "ns_per_op": 131.758477,
+   "chk": 703628701566
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "add_sparse",
+   "rep": 0,
+   "iters": 3000000,
+   "ns_total": 491437795.0,
+   "ns_per_op": 163.81259833333334,
+   "chk": 0
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "mul_generic",
+   "rep": 0,
+   "iters": 30000000,
+   "ns_total": 2214540091.0,
+   "ns_per_op": 73.81800303333333,
+   "chk": 3292612765390
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "mul_mont",
+   "rep": 0,
+   "iters": 30000000,
+   "ns_total": 322797099.0,
+   "ns_per_op": 10.7599033,
+   "chk": 3292612765390
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "dbl_mont",
+   "rep": 0,
+   "iters": 3000000,
+   "ns_total": 277324956.0,
+   "ns_per_op": 92.441652,
+   "chk": 703628701566
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "add_mont",
+   "rep": 0,
+   "iters": 3000000,
+   "ns_total": 281350925.0,
+   "ns_per_op": 93.78364166666667,
+   "chk": 0
+  },
+  {
+   "bits": 44,
+   "curve_arm": "generic",
+   "mode": "mul_generic",
+   "rep": 0,
+   "iters": 30000000,
+   "ns_total": 2248243948.0,
+   "ns_per_op": 74.94146493333334,
+   "chk": 5036574250711
+  },
+  {
+   "bits": 44,
+   "curve_arm": "generic",
+   "mode": "mul_mont",
+   "rep": 0,
+   "iters": 30000000,
+   "ns_total": 308642459.0,
+   "ns_per_op": 10.288081966666667,
+   "chk": 5036574250711
+  },
+  {
+   "bits": 44,
+   "curve_arm": "generic",
+   "mode": "dbl_mont",
+   "rep": 0,
+   "iters": 3000000,
+   "ns_total": 286470719.0,
+   "ns_per_op": 95.49023966666667,
+   "chk": 4244842791732
+  },
+  {
+   "bits": 44,
+   "curve_arm": "generic",
+   "mode": "add_mont",
+   "rep": 0,
+   "iters": 3000000,
+   "ns_total": 261823978.0,
+   "ns_per_op": 87.27465933333333,
+   "chk": 0
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "dbl_sparse",
+   "rep": 1,
+   "iters": 3000000,
+   "ns_total": 413492841.0,
+   "ns_per_op": 137.830947,
+   "chk": 7672429947
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "add_sparse",
+   "rep": 1,
+   "iters": 3000000,
+   "ns_total": 553168018.0,
+   "ns_per_op": 184.38933933333334,
+   "chk": 0
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "mul_generic",
+   "rep": 1,
+   "iters": 30000000,
+   "ns_total": 1906890649.0,
+   "ns_per_op": 63.563021633333335,
+   "chk": 45106188215
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "mul_mont",
+   "rep": 1,
+   "iters": 30000000,
+   "ns_total": 336698789.0,
+   "ns_per_op": 11.223292966666667,
+   "chk": 45106188215
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "dbl_mont",
+   "rep": 1,
+   "iters": 3000000,
+   "ns_total": 266405397.0,
+   "ns_per_op": 88.801799,
+   "chk": 7672429947
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "add_mont",
+   "rep": 1,
+   "iters": 3000000,
+   "ns_total": 261543326.0,
+   "ns_per_op": 87.18110866666666,
+   "chk": 0
+  },
+  {
+   "bits": 36,
+   "curve_arm": "generic",
+   "mode": "mul_generic",
+   "rep": 1,
+   "iters": 30000000,
+   "ns_total": 1728461606.0,
+   "ns_per_op": 57.61538686666667,
+   "chk": 1304734465
+  },
+  {
+   "bits": 36,
+   "curve_arm": "generic",
+   "mode": "mul_mont",
+   "rep": 1,
+   "iters": 30000000,
+   "ns_total": 315840125.0,
+   "ns_per_op": 10.528004166666667,
+   "chk": 1304734465
+  },
+  {
+   "bits": 36,
+   "curve_arm": "generic",
+   "mode": "dbl_mont",
+   "rep": 1,
+   "iters": 3000000,
+   "ns_total": 266867920.0,
+   "ns_per_op": 88.95597333333333,
+   "chk": 66524541581
+  },
+  {
+   "bits": 36,
+   "curve_arm": "generic",
+   "mode": "add_mont",
+   "rep": 1,
+   "iters": 3000000,
+   "ns_total": 265781230.0,
+   "ns_per_op": 88.59374333333334,
+   "chk": 0
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "mul_sparse",
+   "rep": 1,
+   "iters": 30000000,
+   "ns_total": 549986822.0,
+   "ns_per_op": 18.332894066666668,
+   "chk": 970617506111
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "dbl_sparse",
+   "rep": 1,
+   "iters": 3000000,
+   "ns_total": 449124256.0,
+   "ns_per_op": 149.70808533333334,
+   "chk": 317912713569
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "add_sparse",
+   "rep": 1,
+   "iters": 3000000,
+   "ns_total": 493027215.0,
+   "ns_per_op": 164.342405,
+   "chk": 0
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "mul_generic",
+   "rep": 1,
+   "iters": 30000000,
+   "ns_total": 2260816841.0,
+   "ns_per_op": 75.36056136666667,
+   "chk": 970617506111
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "mul_mont",
+   "rep": 1,
+   "iters": 30000000,
+   "ns_total": 305031169.0,
+   "ns_per_op": 10.167705633333334,
+   "chk": 970617506111
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "dbl_mont",
+   "rep": 1,
+   "iters": 3000000,
+   "ns_total": 259402021.0,
+   "ns_per_op": 86.46734033333334,
+   "chk": 317912713569
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "add_mont",
+   "rep": 1,
+   "iters": 3000000,
+   "ns_total": 258343094.0,
+   "ns_per_op": 86.11436466666666,
+   "chk": 0
+  },
+  {
+   "bits": 40,
+   "curve_arm": "generic",
+   "mode": "mul_generic",
+   "rep": 1,
+   "iters": 30000000,
+   "ns_total": 2223858311.0,
+   "ns_per_op": 74.12861036666666,
+   "chk": 590643003917
+  },
+  {
+   "bits": 40,
+   "curve_arm": "generic",
+   "mode": "mul_mont",
+   "rep": 1,
+   "iters": 30000000,
+   "ns_total": 305510026.0,
+   "ns_per_op": 10.183667533333333,
+   "chk": 590643003917
+  },
+  {
+   "bits": 40,
+   "curve_arm": "generic",
+   "mode": "dbl_mont",
+   "rep": 1,
+   "iters": 3000000,
+   "ns_total": 261993203.0,
+   "ns_per_op": 87.33106766666667,
+   "chk": 748142619833
+  },
+  {
+   "bits": 40,
+   "curve_arm": "generic",
+   "mode": "add_mont",
+   "rep": 1,
+   "iters": 3000000,
+   "ns_total": 261098614.0,
+   "ns_per_op": 87.03287133333333,
+   "chk": 0
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "mul_sparse",
+   "rep": 1,
+   "iters": 30000000,
+   "ns_total": 558172478.0,
+   "ns_per_op": 18.605749266666667,
+   "chk": 3292612765390
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "dbl_sparse",
+   "rep": 1,
+   "iters": 3000000,
+   "ns_total": 395704766.0,
+   "ns_per_op": 131.90158866666667,
+   "chk": 703628701566
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "add_sparse",
+   "rep": 1,
+   "iters": 3000000,
+   "ns_total": 490891478.0,
+   "ns_per_op": 163.63049266666667,
+   "chk": 0
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "mul_generic",
+   "rep": 1,
+   "iters": 30000000,
+   "ns_total": 2239603875.0,
+   "ns_per_op": 74.6534625,
+   "chk": 3292612765390
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "mul_mont",
+   "rep": 1,
+   "iters": 30000000,
+   "ns_total": 306059866.0,
+   "ns_per_op": 10.201995533333333,
+   "chk": 3292612765390
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "dbl_mont",
+   "rep": 1,
+   "iters": 3000000,
+   "ns_total": 258508912.0,
+   "ns_per_op": 86.16963733333333,
+   "chk": 703628701566
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "add_mont",
+   "rep": 1,
+   "iters": 3000000,
+   "ns_total": 266459433.0,
+   "ns_per_op": 88.819811,
+   "chk": 0
+  },
+  {
+   "bits": 44,
+   "curve_arm": "generic",
+   "mode": "mul_generic",
+   "rep": 1,
+   "iters": 30000000,
+   "ns_total": 2220132307.0,
+   "ns_per_op": 74.00441023333333,
+   "chk": 5036574250711
+  },
+  {
+   "bits": 44,
+   "curve_arm": "generic",
+   "mode": "mul_mont",
+   "rep": 1,
+   "iters": 30000000,
+   "ns_total": 302889813.0,
+   "ns_per_op": 10.0963271,
+   "chk": 5036574250711
+  },
+  {
+   "bits": 44,
+   "curve_arm": "generic",
+   "mode": "dbl_mont",
+   "rep": 1,
+   "iters": 3000000,
+   "ns_total": 261478276.0,
+   "ns_per_op": 87.15942533333333,
+   "chk": 4244842791732
+  },
+  {
+   "bits": 44,
+   "curve_arm": "generic",
+   "mode": "add_mont",
+   "rep": 1,
+   "iters": 3000000,
+   "ns_total": 331275613.0,
+   "ns_per_op": 110.42520433333334,
+   "chk": 0
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "mul_sparse",
+   "rep": 1,
+   "iters": 30000000,
+   "ns_total": 540256182.0,
+   "ns_per_op": 18.0085394,
+   "chk": 45106188215
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "add_sparse",
+   "rep": 2,
+   "iters": 3000000,
+   "ns_total": 483056743.0,
+   "ns_per_op": 161.01891433333333,
+   "chk": 0
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "mul_generic",
+   "rep": 2,
+   "iters": 30000000,
+   "ns_total": 1895205844.0,
+   "ns_per_op": 63.173528133333335,
+   "chk": 45106188215
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "mul_mont",
+   "rep": 2,
+   "iters": 30000000,
+   "ns_total": 307056739.0,
+   "ns_per_op": 10.235224633333333,
+   "chk": 45106188215
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "dbl_mont",
+   "rep": 2,
+   "iters": 3000000,
+   "ns_total": 260873774.0,
+   "ns_per_op": 86.95792466666667,
+   "chk": 7672429947
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "add_mont",
+   "rep": 2,
+   "iters": 3000000,
+   "ns_total": 257622939.0,
+   "ns_per_op": 85.874313,
+   "chk": 0
+  },
+  {
+   "bits": 36,
+   "curve_arm": "generic",
+   "mode": "mul_generic",
+   "rep": 2,
+   "iters": 30000000,
+   "ns_total": 1739007622.0,
+   "ns_per_op": 57.96692073333333,
+   "chk": 1304734465
+  },
+  {
+   "bits": 36,
+   "curve_arm": "generic",
+   "mode": "mul_mont",
+   "rep": 2,
+   "iters": 30000000,
+   "ns_total": 307838217.0,
+   "ns_per_op": 10.2612739,
+   "chk": 1304734465
+  },
+  {
+   "bits": 36,
+   "curve_arm": "generic",
+   "mode": "dbl_mont",
+   "rep": 2,
+   "iters": 3000000,
+   "ns_total": 313070661.0,
+   "ns_per_op": 104.356887,
+   "chk": 66524541581
+  },
+  {
+   "bits": 36,
+   "curve_arm": "generic",
+   "mode": "add_mont",
+   "rep": 2,
+   "iters": 3000000,
+   "ns_total": 255481076.0,
+   "ns_per_op": 85.16035866666667,
+   "chk": 0
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "mul_sparse",
+   "rep": 2,
+   "iters": 30000000,
+   "ns_total": 556353977.0,
+   "ns_per_op": 18.545132566666666,
+   "chk": 970617506111
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "dbl_sparse",
+   "rep": 2,
+   "iters": 3000000,
+   "ns_total": 488473823.0,
+   "ns_per_op": 162.82460766666668,
+   "chk": 317912713569
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "add_sparse",
+   "rep": 2,
+   "iters": 3000000,
+   "ns_total": 533632022.0,
+   "ns_per_op": 177.87734066666667,
+   "chk": 0
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "mul_generic",
+   "rep": 2,
+   "iters": 30000000,
+   "ns_total": 2234150726.0,
+   "ns_per_op": 74.47169086666666,
+   "chk": 970617506111
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "mul_mont",
+   "rep": 2,
+   "iters": 30000000,
+   "ns_total": 303368018.0,
+   "ns_per_op": 10.112267266666667,
+   "chk": 970617506111
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "dbl_mont",
+   "rep": 2,
+   "iters": 3000000,
+   "ns_total": 258626709.0,
+   "ns_per_op": 86.208903,
+   "chk": 317912713569
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "add_mont",
+   "rep": 2,
+   "iters": 3000000,
+   "ns_total": 258925615.0,
+   "ns_per_op": 86.30853833333333,
+   "chk": 0
+  },
+  {
+   "bits": 40,
+   "curve_arm": "generic",
+   "mode": "mul_generic",
+   "rep": 2,
+   "iters": 30000000,
+   "ns_total": 2244032259.0,
+   "ns_per_op": 74.8010753,
+   "chk": 590643003917
+  },
+  {
+   "bits": 40,
+   "curve_arm": "generic",
+   "mode": "mul_mont",
+   "rep": 2,
+   "iters": 30000000,
+   "ns_total": 311427795.0,
+   "ns_per_op": 10.3809265,
+   "chk": 590643003917
+  },
+  {
+   "bits": 40,
+   "curve_arm": "generic",
+   "mode": "dbl_mont",
+   "rep": 2,
+   "iters": 3000000,
+   "ns_total": 274847315.0,
+   "ns_per_op": 91.61577166666666,
+   "chk": 748142619833
+  },
+  {
+   "bits": 40,
+   "curve_arm": "generic",
+   "mode": "add_mont",
+   "rep": 2,
+   "iters": 3000000,
+   "ns_total": 263712435.0,
+   "ns_per_op": 87.904145,
+   "chk": 0
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "mul_sparse",
+   "rep": 2,
+   "iters": 30000000,
+   "ns_total": 560383307.0,
+   "ns_per_op": 18.679443566666666,
+   "chk": 3292612765390
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "dbl_sparse",
+   "rep": 2,
+   "iters": 3000000,
+   "ns_total": 399687662.0,
+   "ns_per_op": 133.22922066666666,
+   "chk": 703628701566
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "add_sparse",
+   "rep": 2,
+   "iters": 3000000,
+   "ns_total": 543951935.0,
+   "ns_per_op": 181.31731166666665,
+   "chk": 0
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "mul_generic",
+   "rep": 2,
+   "iters": 30000000,
+   "ns_total": 2277752116.0,
+   "ns_per_op": 75.92507053333334,
+   "chk": 3292612765390
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "mul_mont",
+   "rep": 2,
+   "iters": 30000000,
+   "ns_total": 308455044.0,
+   "ns_per_op": 10.2818348,
+   "chk": 3292612765390
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "dbl_mont",
+   "rep": 2,
+   "iters": 3000000,
+   "ns_total": 259458655.0,
+   "ns_per_op": 86.48621833333333,
+   "chk": 703628701566
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "add_mont",
+   "rep": 2,
+   "iters": 3000000,
+   "ns_total": 259410361.0,
+   "ns_per_op": 86.47012033333333,
+   "chk": 0
+  },
+  {
+   "bits": 44,
+   "curve_arm": "generic",
+   "mode": "mul_generic",
+   "rep": 2,
+   "iters": 30000000,
+   "ns_total": 2276634597.0,
+   "ns_per_op": 75.8878199,
+   "chk": 5036574250711
+  },
+  {
+   "bits": 44,
+   "curve_arm": "generic",
+   "mode": "mul_mont",
+   "rep": 2,
+   "iters": 30000000,
+   "ns_total": 308660667.0,
+   "ns_per_op": 10.2886889,
+   "chk": 5036574250711
+  },
+  {
+   "bits": 44,
+   "curve_arm": "generic",
+   "mode": "dbl_mont",
+   "rep": 2,
+   "iters": 3000000,
+   "ns_total": 263875316.0,
+   "ns_per_op": 87.95843866666667,
+   "chk": 4244842791732
+  },
+  {
+   "bits": 44,
+   "curve_arm": "generic",
+   "mode": "add_mont",
+   "rep": 2,
+   "iters": 3000000,
+   "ns_total": 263602299.0,
+   "ns_per_op": 87.867433,
+   "chk": 0
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "mul_sparse",
+   "rep": 2,
+   "iters": 30000000,
+   "ns_total": 538287116.0,
+   "ns_per_op": 17.942903866666665,
+   "chk": 45106188215
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "dbl_sparse",
+   "rep": 2,
+   "iters": 3000000,
+   "ns_total": 413715375.0,
+   "ns_per_op": 137.905125,
+   "chk": 7672429947
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "mul_generic",
+   "rep": 3,
+   "iters": 30000000,
+   "ns_total": 1915558295.0,
+   "ns_per_op": 63.851943166666665,
+   "chk": 45106188215
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "mul_mont",
+   "rep": 3,
+   "iters": 30000000,
+   "ns_total": 309033041.0,
+   "ns_per_op": 10.301101366666666,
+   "chk": 45106188215
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "dbl_mont",
+   "rep": 3,
+   "iters": 3000000,
+   "ns_total": 267097868.0,
+   "ns_per_op": 89.03262266666667,
+   "chk": 7672429947
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "add_mont",
+   "rep": 3,
+   "iters": 3000000,
+   "ns_total": 293677063.0,
+   "ns_per_op": 97.89235433333333,
+   "chk": 0
+  },
+  {
+   "bits": 36,
+   "curve_arm": "generic",
+   "mode": "mul_generic",
+   "rep": 3,
+   "iters": 30000000,
+   "ns_total": 1716229750.0,
+   "ns_per_op": 57.207658333333335,
+   "chk": 1304734465
+  },
+  {
+   "bits": 36,
+   "curve_arm": "generic",
+   "mode": "mul_mont",
+   "rep": 3,
+   "iters": 30000000,
+   "ns_total": 305693716.0,
+   "ns_per_op": 10.189790533333333,
+   "chk": 1304734465
+  },
+  {
+   "bits": 36,
+   "curve_arm": "generic",
+   "mode": "dbl_mont",
+   "rep": 3,
+   "iters": 3000000,
+   "ns_total": 265167188.0,
+   "ns_per_op": 88.38906266666666,
+   "chk": 66524541581
+  },
+  {
+   "bits": 36,
+   "curve_arm": "generic",
+   "mode": "add_mont",
+   "rep": 3,
+   "iters": 3000000,
+   "ns_total": 258681441.0,
+   "ns_per_op": 86.227147,
+   "chk": 0
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "mul_sparse",
+   "rep": 3,
+   "iters": 30000000,
+   "ns_total": 546309632.0,
+   "ns_per_op": 18.210321066666666,
+   "chk": 970617506111
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "dbl_sparse",
+   "rep": 3,
+   "iters": 3000000,
+   "ns_total": 399167935.0,
+   "ns_per_op": 133.05597833333334,
+   "chk": 317912713569
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "add_sparse",
+   "rep": 3,
+   "iters": 3000000,
+   "ns_total": 495198466.0,
+   "ns_per_op": 165.06615533333334,
+   "chk": 0
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "mul_generic",
+   "rep": 3,
+   "iters": 30000000,
+   "ns_total": 2260046329.0,
+   "ns_per_op": 75.33487763333333,
+   "chk": 970617506111
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "mul_mont",
+   "rep": 3,
+   "iters": 30000000,
+   "ns_total": 312290509.0,
+   "ns_per_op": 10.409683633333334,
+   "chk": 970617506111
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "dbl_mont",
+   "rep": 3,
+   "iters": 3000000,
+   "ns_total": 257476968.0,
+   "ns_per_op": 85.825656,
+   "chk": 317912713569
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "add_mont",
+   "rep": 3,
+   "iters": 3000000,
+   "ns_total": 263174224.0,
+   "ns_per_op": 87.72474133333333,
+   "chk": 0
+  },
+  {
+   "bits": 40,
+   "curve_arm": "generic",
+   "mode": "mul_generic",
+   "rep": 3,
+   "iters": 30000000,
+   "ns_total": 2265760258.0,
+   "ns_per_op": 75.52534193333334,
+   "chk": 590643003917
+  },
+  {
+   "bits": 40,
+   "curve_arm": "generic",
+   "mode": "mul_mont",
+   "rep": 3,
+   "iters": 30000000,
+   "ns_total": 312537300.0,
+   "ns_per_op": 10.41791,
+   "chk": 590643003917
+  },
+  {
+   "bits": 40,
+   "curve_arm": "generic",
+   "mode": "dbl_mont",
+   "rep": 3,
+   "iters": 3000000,
+   "ns_total": 270343738.0,
+   "ns_per_op": 90.11457933333334,
+   "chk": 748142619833
+  },
+  {
+   "bits": 40,
+   "curve_arm": "generic",
+   "mode": "add_mont",
+   "rep": 3,
+   "iters": 3000000,
+   "ns_total": 259659710.0,
+   "ns_per_op": 86.55323666666666,
+   "chk": 0
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "mul_sparse",
+   "rep": 3,
+   "iters": 30000000,
+   "ns_total": 542329959.0,
+   "ns_per_op": 18.0776653,
+   "chk": 3292612765390
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "dbl_sparse",
+   "rep": 3,
+   "iters": 3000000,
+   "ns_total": 400496471.0,
+   "ns_per_op": 133.49882366666668,
+   "chk": 703628701566
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "add_sparse",
+   "rep": 3,
+   "iters": 3000000,
+   "ns_total": 487068423.0,
+   "ns_per_op": 162.356141,
+   "chk": 0
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "mul_generic",
+   "rep": 3,
+   "iters": 30000000,
+   "ns_total": 2234688843.0,
+   "ns_per_op": 74.4896281,
+   "chk": 3292612765390
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "mul_mont",
+   "rep": 3,
+   "iters": 30000000,
+   "ns_total": 309674003.0,
+   "ns_per_op": 10.322466766666667,
+   "chk": 3292612765390
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "dbl_mont",
+   "rep": 3,
+   "iters": 3000000,
+   "ns_total": 266677838.0,
+   "ns_per_op": 88.89261266666666,
+   "chk": 703628701566
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "add_mont",
+   "rep": 3,
+   "iters": 3000000,
+   "ns_total": 263758481.0,
+   "ns_per_op": 87.91949366666667,
+   "chk": 0
+  },
+  {
+   "bits": 44,
+   "curve_arm": "generic",
+   "mode": "mul_generic",
+   "rep": 3,
+   "iters": 30000000,
+   "ns_total": 2250880799.0,
+   "ns_per_op": 75.02935996666666,
+   "chk": 5036574250711
+  },
+  {
+   "bits": 44,
+   "curve_arm": "generic",
+   "mode": "mul_mont",
+   "rep": 3,
+   "iters": 30000000,
+   "ns_total": 321645784.0,
+   "ns_per_op": 10.721526133333333,
+   "chk": 5036574250711
+  },
+  {
+   "bits": 44,
+   "curve_arm": "generic",
+   "mode": "dbl_mont",
+   "rep": 3,
+   "iters": 3000000,
+   "ns_total": 269244985.0,
+   "ns_per_op": 89.74832833333333,
+   "chk": 4244842791732
+  },
+  {
+   "bits": 44,
+   "curve_arm": "generic",
+   "mode": "add_mont",
+   "rep": 3,
+   "iters": 3000000,
+   "ns_total": 267685633.0,
+   "ns_per_op": 89.22854433333333,
+   "chk": 0
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "mul_sparse",
+   "rep": 3,
+   "iters": 30000000,
+   "ns_total": 559293159.0,
+   "ns_per_op": 18.6431053,
+   "chk": 45106188215
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "dbl_sparse",
+   "rep": 3,
+   "iters": 3000000,
+   "ns_total": 403035805.0,
+   "ns_per_op": 134.34526833333334,
+   "chk": 7672429947
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "add_sparse",
+   "rep": 3,
+   "iters": 3000000,
+   "ns_total": 500420068.0,
+   "ns_per_op": 166.80668933333334,
+   "chk": 0
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "mul_mont",
+   "rep": 4,
+   "iters": 30000000,
+   "ns_total": 322002360.0,
+   "ns_per_op": 10.733412,
+   "chk": 45106188215
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "dbl_mont",
+   "rep": 4,
+   "iters": 3000000,
+   "ns_total": 342418379.0,
+   "ns_per_op": 114.13945966666667,
+   "chk": 7672429947
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "add_mont",
+   "rep": 4,
+   "iters": 3000000,
+   "ns_total": 268105453.0,
+   "ns_per_op": 89.36848433333333,
+   "chk": 0
+  },
+  {
+   "bits": 36,
+   "curve_arm": "generic",
+   "mode": "mul_generic",
+   "rep": 4,
+   "iters": 30000000,
+   "ns_total": 1732052045.0,
+   "ns_per_op": 57.735068166666665,
+   "chk": 1304734465
+  },
+  {
+   "bits": 36,
+   "curve_arm": "generic",
+   "mode": "mul_mont",
+   "rep": 4,
+   "iters": 30000000,
+   "ns_total": 317440393.0,
+   "ns_per_op": 10.581346433333334,
+   "chk": 1304734465
+  },
+  {
+   "bits": 36,
+   "curve_arm": "generic",
+   "mode": "dbl_mont",
+   "rep": 4,
+   "iters": 3000000,
+   "ns_total": 278792661.0,
+   "ns_per_op": 92.930887,
+   "chk": 66524541581
+  },
+  {
+   "bits": 36,
+   "curve_arm": "generic",
+   "mode": "add_mont",
+   "rep": 4,
+   "iters": 3000000,
+   "ns_total": 260757911.0,
+   "ns_per_op": 86.91930366666666,
+   "chk": 0
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "mul_sparse",
+   "rep": 4,
+   "iters": 30000000,
+   "ns_total": 540496542.0,
+   "ns_per_op": 18.0165514,
+   "chk": 970617506111
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "dbl_sparse",
+   "rep": 4,
+   "iters": 3000000,
+   "ns_total": 410857912.0,
+   "ns_per_op": 136.95263733333334,
+   "chk": 317912713569
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "add_sparse",
+   "rep": 4,
+   "iters": 3000000,
+   "ns_total": 482510372.0,
+   "ns_per_op": 160.83679066666667,
+   "chk": 0
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "mul_generic",
+   "rep": 4,
+   "iters": 30000000,
+   "ns_total": 2279345074.0,
+   "ns_per_op": 75.97816913333334,
+   "chk": 970617506111
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "mul_mont",
+   "rep": 4,
+   "iters": 30000000,
+   "ns_total": 309737513.0,
+   "ns_per_op": 10.324583766666667,
+   "chk": 970617506111
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "dbl_mont",
+   "rep": 4,
+   "iters": 3000000,
+   "ns_total": 262161857.0,
+   "ns_per_op": 87.38728566666667,
+   "chk": 317912713569
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "add_mont",
+   "rep": 4,
+   "iters": 3000000,
+   "ns_total": 263852344.0,
+   "ns_per_op": 87.95078133333334,
+   "chk": 0
+  },
+  {
+   "bits": 40,
+   "curve_arm": "generic",
+   "mode": "mul_generic",
+   "rep": 4,
+   "iters": 30000000,
+   "ns_total": 2253620882.0,
+   "ns_per_op": 75.12069606666667,
+   "chk": 590643003917
+  },
+  {
+   "bits": 40,
+   "curve_arm": "generic",
+   "mode": "mul_mont",
+   "rep": 4,
+   "iters": 30000000,
+   "ns_total": 308338515.0,
+   "ns_per_op": 10.2779505,
+   "chk": 590643003917
+  },
+  {
+   "bits": 40,
+   "curve_arm": "generic",
+   "mode": "dbl_mont",
+   "rep": 4,
+   "iters": 3000000,
+   "ns_total": 260062442.0,
+   "ns_per_op": 86.68748066666667,
+   "chk": 748142619833
+  },
+  {
+   "bits": 40,
+   "curve_arm": "generic",
+   "mode": "add_mont",
+   "rep": 4,
+   "iters": 3000000,
+   "ns_total": 264375795.0,
+   "ns_per_op": 88.125265,
+   "chk": 0
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "mul_sparse",
+   "rep": 4,
+   "iters": 30000000,
+   "ns_total": 545772269.0,
+   "ns_per_op": 18.192408966666665,
+   "chk": 3292612765390
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "dbl_sparse",
+   "rep": 4,
+   "iters": 3000000,
+   "ns_total": 403513400.0,
+   "ns_per_op": 134.50446666666667,
+   "chk": 703628701566
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "add_sparse",
+   "rep": 4,
+   "iters": 3000000,
+   "ns_total": 504378646.0,
+   "ns_per_op": 168.12621533333333,
+   "chk": 0
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "mul_generic",
+   "rep": 4,
+   "iters": 30000000,
+   "ns_total": 2269763630.0,
+   "ns_per_op": 75.65878766666667,
+   "chk": 3292612765390
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "mul_mont",
+   "rep": 4,
+   "iters": 30000000,
+   "ns_total": 319152132.0,
+   "ns_per_op": 10.6384044,
+   "chk": 3292612765390
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "dbl_mont",
+   "rep": 4,
+   "iters": 3000000,
+   "ns_total": 263945736.0,
+   "ns_per_op": 87.981912,
+   "chk": 703628701566
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "add_mont",
+   "rep": 4,
+   "iters": 3000000,
+   "ns_total": 260375784.0,
+   "ns_per_op": 86.791928,
+   "chk": 0
+  },
+  {
+   "bits": 44,
+   "curve_arm": "generic",
+   "mode": "mul_generic",
+   "rep": 4,
+   "iters": 30000000,
+   "ns_total": 2276508668.0,
+   "ns_per_op": 75.88362226666666,
+   "chk": 5036574250711
+  },
+  {
+   "bits": 44,
+   "curve_arm": "generic",
+   "mode": "mul_mont",
+   "rep": 4,
+   "iters": 30000000,
+   "ns_total": 306483065.0,
+   "ns_per_op": 10.216102166666667,
+   "chk": 5036574250711
+  },
+  {
+   "bits": 44,
+   "curve_arm": "generic",
+   "mode": "dbl_mont",
+   "rep": 4,
+   "iters": 3000000,
+   "ns_total": 259671255.0,
+   "ns_per_op": 86.557085,
+   "chk": 4244842791732
+  },
+  {
+   "bits": 44,
+   "curve_arm": "generic",
+   "mode": "add_mont",
+   "rep": 4,
+   "iters": 3000000,
+   "ns_total": 268108470.0,
+   "ns_per_op": 89.36949,
+   "chk": 0
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "mul_sparse",
+   "rep": 4,
+   "iters": 30000000,
+   "ns_total": 554523626.0,
+   "ns_per_op": 18.484120866666668,
+   "chk": 45106188215
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "dbl_sparse",
+   "rep": 4,
+   "iters": 3000000,
+   "ns_total": 403787986.0,
+   "ns_per_op": 134.59599533333332,
+   "chk": 7672429947
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "add_sparse",
+   "rep": 4,
+   "iters": 3000000,
+   "ns_total": 487313558.0,
+   "ns_per_op": 162.43785266666666,
+   "chk": 0
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "mul_generic",
+   "rep": 4,
+   "iters": 30000000,
+   "ns_total": 1904021014.0,
+   "ns_per_op": 63.46736713333333,
+   "chk": 45106188215
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "dbl_mont",
+   "rep": 5,
+   "iters": 3000000,
+   "ns_total": 260550174.0,
+   "ns_per_op": 86.850058,
+   "chk": 7672429947
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "add_mont",
+   "rep": 5,
+   "iters": 3000000,
+   "ns_total": 265967488.0,
+   "ns_per_op": 88.65582933333333,
+   "chk": 0
+  },
+  {
+   "bits": 36,
+   "curve_arm": "generic",
+   "mode": "mul_generic",
+   "rep": 5,
+   "iters": 30000000,
+   "ns_total": 1749534686.0,
+   "ns_per_op": 58.31782286666667,
+   "chk": 1304734465
+  },
+  {
+   "bits": 36,
+   "curve_arm": "generic",
+   "mode": "mul_mont",
+   "rep": 5,
+   "iters": 30000000,
+   "ns_total": 304197009.0,
+   "ns_per_op": 10.1399003,
+   "chk": 1304734465
+  },
+  {
+   "bits": 36,
+   "curve_arm": "generic",
+   "mode": "dbl_mont",
+   "rep": 5,
+   "iters": 3000000,
+   "ns_total": 259430061.0,
+   "ns_per_op": 86.476687,
+   "chk": 66524541581
+  },
+  {
+   "bits": 36,
+   "curve_arm": "generic",
+   "mode": "add_mont",
+   "rep": 5,
+   "iters": 3000000,
+   "ns_total": 258888040.0,
+   "ns_per_op": 86.29601333333333,
+   "chk": 0
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "mul_sparse",
+   "rep": 5,
+   "iters": 30000000,
+   "ns_total": 549828764.0,
+   "ns_per_op": 18.327625466666667,
+   "chk": 970617506111
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "dbl_sparse",
+   "rep": 5,
+   "iters": 3000000,
+   "ns_total": 404273156.0,
+   "ns_per_op": 134.75771866666668,
+   "chk": 317912713569
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "add_sparse",
+   "rep": 5,
+   "iters": 3000000,
+   "ns_total": 490971457.0,
+   "ns_per_op": 163.65715233333333,
+   "chk": 0
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "mul_generic",
+   "rep": 5,
+   "iters": 30000000,
+   "ns_total": 2275495444.0,
+   "ns_per_op": 75.84984813333334,
+   "chk": 970617506111
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "mul_mont",
+   "rep": 5,
+   "iters": 30000000,
+   "ns_total": 308921998.0,
+   "ns_per_op": 10.297399933333333,
+   "chk": 970617506111
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "dbl_mont",
+   "rep": 5,
+   "iters": 3000000,
+   "ns_total": 283644186.0,
+   "ns_per_op": 94.548062,
+   "chk": 317912713569
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "add_mont",
+   "rep": 5,
+   "iters": 3000000,
+   "ns_total": 270574805.0,
+   "ns_per_op": 90.19160166666667,
+   "chk": 0
+  },
+  {
+   "bits": 40,
+   "curve_arm": "generic",
+   "mode": "mul_generic",
+   "rep": 5,
+   "iters": 30000000,
+   "ns_total": 2394919244.0,
+   "ns_per_op": 79.83064146666666,
+   "chk": 590643003917
+  },
+  {
+   "bits": 40,
+   "curve_arm": "generic",
+   "mode": "mul_mont",
+   "rep": 5,
+   "iters": 30000000,
+   "ns_total": 307395772.0,
+   "ns_per_op": 10.246525733333334,
+   "chk": 590643003917
+  },
+  {
+   "bits": 40,
+   "curve_arm": "generic",
+   "mode": "dbl_mont",
+   "rep": 5,
+   "iters": 3000000,
+   "ns_total": 318037366.0,
+   "ns_per_op": 106.01245533333334,
+   "chk": 748142619833
+  },
+  {
+   "bits": 40,
+   "curve_arm": "generic",
+   "mode": "add_mont",
+   "rep": 5,
+   "iters": 3000000,
+   "ns_total": 271536730.0,
+   "ns_per_op": 90.51224333333333,
+   "chk": 0
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "mul_sparse",
+   "rep": 5,
+   "iters": 30000000,
+   "ns_total": 556704287.0,
+   "ns_per_op": 18.556809566666665,
+   "chk": 3292612765390
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "dbl_sparse",
+   "rep": 5,
+   "iters": 3000000,
+   "ns_total": 402740065.0,
+   "ns_per_op": 134.24668833333334,
+   "chk": 703628701566
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "add_sparse",
+   "rep": 5,
+   "iters": 3000000,
+   "ns_total": 501414214.0,
+   "ns_per_op": 167.13807133333333,
+   "chk": 0
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "mul_generic",
+   "rep": 5,
+   "iters": 30000000,
+   "ns_total": 2231720914.0,
+   "ns_per_op": 74.39069713333333,
+   "chk": 3292612765390
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "mul_mont",
+   "rep": 5,
+   "iters": 30000000,
+   "ns_total": 308479152.0,
+   "ns_per_op": 10.2826384,
+   "chk": 3292612765390
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "dbl_mont",
+   "rep": 5,
+   "iters": 3000000,
+   "ns_total": 263355274.0,
+   "ns_per_op": 87.78509133333333,
+   "chk": 703628701566
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "add_mont",
+   "rep": 5,
+   "iters": 3000000,
+   "ns_total": 262982049.0,
+   "ns_per_op": 87.660683,
+   "chk": 0
+  },
+  {
+   "bits": 44,
+   "curve_arm": "generic",
+   "mode": "mul_generic",
+   "rep": 5,
+   "iters": 30000000,
+   "ns_total": 2306309864.0,
+   "ns_per_op": 76.87699546666667,
+   "chk": 5036574250711
+  },
+  {
+   "bits": 44,
+   "curve_arm": "generic",
+   "mode": "mul_mont",
+   "rep": 5,
+   "iters": 30000000,
+   "ns_total": 307820458.0,
+   "ns_per_op": 10.260681933333334,
+   "chk": 5036574250711
+  },
+  {
+   "bits": 44,
+   "curve_arm": "generic",
+   "mode": "dbl_mont",
+   "rep": 5,
+   "iters": 3000000,
+   "ns_total": 259575706.0,
+   "ns_per_op": 86.52523533333333,
+   "chk": 4244842791732
+  },
+  {
+   "bits": 44,
+   "curve_arm": "generic",
+   "mode": "add_mont",
+   "rep": 5,
+   "iters": 3000000,
+   "ns_total": 262352674.0,
+   "ns_per_op": 87.45089133333333,
+   "chk": 0
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "mul_sparse",
+   "rep": 5,
+   "iters": 30000000,
+   "ns_total": 542753140.0,
+   "ns_per_op": 18.091771333333334,
+   "chk": 45106188215
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "dbl_sparse",
+   "rep": 5,
+   "iters": 3000000,
+   "ns_total": 412900750.0,
+   "ns_per_op": 137.63358333333332,
+   "chk": 7672429947
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "add_sparse",
+   "rep": 5,
+   "iters": 3000000,
+   "ns_total": 491784641.0,
+   "ns_per_op": 163.92821366666666,
+   "chk": 0
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "mul_generic",
+   "rep": 5,
+   "iters": 30000000,
+   "ns_total": 1935614888.0,
+   "ns_per_op": 64.52049626666667,
+   "chk": 45106188215
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "mul_mont",
+   "rep": 5,
+   "iters": 30000000,
+   "ns_total": 304858139.0,
+   "ns_per_op": 10.161937966666667,
+   "chk": 45106188215
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "add_mont",
+   "rep": 6,
+   "iters": 3000000,
+   "ns_total": 263402603.0,
+   "ns_per_op": 87.80086766666666,
+   "chk": 0
+  },
+  {
+   "bits": 36,
+   "curve_arm": "generic",
+   "mode": "mul_generic",
+   "rep": 6,
+   "iters": 30000000,
+   "ns_total": 1749018465.0,
+   "ns_per_op": 58.3006155,
+   "chk": 1304734465
+  },
+  {
+   "bits": 36,
+   "curve_arm": "generic",
+   "mode": "mul_mont",
+   "rep": 6,
+   "iters": 30000000,
+   "ns_total": 306541694.0,
+   "ns_per_op": 10.218056466666667,
+   "chk": 1304734465
+  },
+  {
+   "bits": 36,
+   "curve_arm": "generic",
+   "mode": "dbl_mont",
+   "rep": 6,
+   "iters": 3000000,
+   "ns_total": 269713947.0,
+   "ns_per_op": 89.904649,
+   "chk": 66524541581
+  },
+  {
+   "bits": 36,
+   "curve_arm": "generic",
+   "mode": "add_mont",
+   "rep": 6,
+   "iters": 3000000,
+   "ns_total": 260331289.0,
+   "ns_per_op": 86.77709633333333,
+   "chk": 0
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "mul_sparse",
+   "rep": 6,
+   "iters": 30000000,
+   "ns_total": 564714270.0,
+   "ns_per_op": 18.823809,
+   "chk": 970617506111
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "dbl_sparse",
+   "rep": 6,
+   "iters": 3000000,
+   "ns_total": 393975775.0,
+   "ns_per_op": 131.32525833333332,
+   "chk": 317912713569
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "add_sparse",
+   "rep": 6,
+   "iters": 3000000,
+   "ns_total": 493104428.0,
+   "ns_per_op": 164.36814266666667,
+   "chk": 0
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "mul_generic",
+   "rep": 6,
+   "iters": 30000000,
+   "ns_total": 2273481587.0,
+   "ns_per_op": 75.78271956666667,
+   "chk": 970617506111
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "mul_mont",
+   "rep": 6,
+   "iters": 30000000,
+   "ns_total": 304281417.0,
+   "ns_per_op": 10.1427139,
+   "chk": 970617506111
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "dbl_mont",
+   "rep": 6,
+   "iters": 3000000,
+   "ns_total": 263994046.0,
+   "ns_per_op": 87.99801533333333,
+   "chk": 317912713569
+  },
+  {
+   "bits": 40,
+   "curve_arm": "sparse",
+   "mode": "add_mont",
+   "rep": 6,
+   "iters": 3000000,
+   "ns_total": 330631550.0,
+   "ns_per_op": 110.21051666666666,
+   "chk": 0
+  },
+  {
+   "bits": 40,
+   "curve_arm": "generic",
+   "mode": "mul_generic",
+   "rep": 6,
+   "iters": 30000000,
+   "ns_total": 2306458698.0,
+   "ns_per_op": 76.8819566,
+   "chk": 590643003917
+  },
+  {
+   "bits": 40,
+   "curve_arm": "generic",
+   "mode": "mul_mont",
+   "rep": 6,
+   "iters": 30000000,
+   "ns_total": 308336456.0,
+   "ns_per_op": 10.277881866666666,
+   "chk": 590643003917
+  },
+  {
+   "bits": 40,
+   "curve_arm": "generic",
+   "mode": "dbl_mont",
+   "rep": 6,
+   "iters": 3000000,
+   "ns_total": 273943400.0,
+   "ns_per_op": 91.31446666666666,
+   "chk": 748142619833
+  },
+  {
+   "bits": 40,
+   "curve_arm": "generic",
+   "mode": "add_mont",
+   "rep": 6,
+   "iters": 3000000,
+   "ns_total": 266012574.0,
+   "ns_per_op": 88.670858,
+   "chk": 0
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "mul_sparse",
+   "rep": 6,
+   "iters": 30000000,
+   "ns_total": 572684682.0,
+   "ns_per_op": 19.0894894,
+   "chk": 3292612765390
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "dbl_sparse",
+   "rep": 6,
+   "iters": 3000000,
+   "ns_total": 398861096.0,
+   "ns_per_op": 132.95369866666667,
+   "chk": 703628701566
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "add_sparse",
+   "rep": 6,
+   "iters": 3000000,
+   "ns_total": 495234152.0,
+   "ns_per_op": 165.07805066666666,
+   "chk": 0
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "mul_generic",
+   "rep": 6,
+   "iters": 30000000,
+   "ns_total": 2242432134.0,
+   "ns_per_op": 74.7477378,
+   "chk": 3292612765390
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "mul_mont",
+   "rep": 6,
+   "iters": 30000000,
+   "ns_total": 307934240.0,
+   "ns_per_op": 10.264474666666667,
+   "chk": 3292612765390
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "dbl_mont",
+   "rep": 6,
+   "iters": 3000000,
+   "ns_total": 263344446.0,
+   "ns_per_op": 87.781482,
+   "chk": 703628701566
+  },
+  {
+   "bits": 44,
+   "curve_arm": "sparse",
+   "mode": "add_mont",
+   "rep": 6,
+   "iters": 3000000,
+   "ns_total": 266036123.0,
+   "ns_per_op": 88.67870766666667,
+   "chk": 0
+  },
+  {
+   "bits": 44,
+   "curve_arm": "generic",
+   "mode": "mul_generic",
+   "rep": 6,
+   "iters": 30000000,
+   "ns_total": 2334618460.0,
+   "ns_per_op": 77.82061533333334,
+   "chk": 5036574250711
+  },
+  {
+   "bits": 44,
+   "curve_arm": "generic",
+   "mode": "mul_mont",
+   "rep": 6,
+   "iters": 30000000,
+   "ns_total": 306738819.0,
+   "ns_per_op": 10.2246273,
+   "chk": 5036574250711
+  },
+  {
+   "bits": 44,
+   "curve_arm": "generic",
+   "mode": "dbl_mont",
+   "rep": 6,
+   "iters": 3000000,
+   "ns_total": 263483099.0,
+   "ns_per_op": 87.82769966666666,
+   "chk": 4244842791732
+  },
+  {
+   "bits": 44,
+   "curve_arm": "generic",
+   "mode": "add_mont",
+   "rep": 6,
+   "iters": 3000000,
+   "ns_total": 271627007.0,
+   "ns_per_op": 90.54233566666667,
+   "chk": 0
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "mul_sparse",
+   "rep": 6,
+   "iters": 30000000,
+   "ns_total": 550407126.0,
+   "ns_per_op": 18.3469042,
+   "chk": 45106188215
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "dbl_sparse",
+   "rep": 6,
+   "iters": 3000000,
+   "ns_total": 408912284.0,
+   "ns_per_op": 136.30409466666666,
+   "chk": 7672429947
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "add_sparse",
+   "rep": 6,
+   "iters": 3000000,
+   "ns_total": 503487746.0,
+   "ns_per_op": 167.82924866666667,
+   "chk": 0
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "mul_generic",
+   "rep": 6,
+   "iters": 30000000,
+   "ns_total": 1915569328.0,
+   "ns_per_op": 63.852310933333335,
+   "chk": 45106188215
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "mul_mont",
+   "rep": 6,
+   "iters": 30000000,
+   "ns_total": 311198992.0,
+   "ns_per_op": 10.373299733333333,
+   "chk": 45106188215
+  },
+  {
+   "bits": 36,
+   "curve_arm": "sparse",
+   "mode": "dbl_mont",
+   "rep": 6,
+   "iters": 3000000,
+   "ns_total": 270236817.0,
+   "ns_per_op": 90.078939,
+   "chk": 7672429947
+  }
+ ],
+ "env": {
+  "gcc": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "cpu": "Intel(R) Xeon(R) Platinum 8321HC CPU @ 1.40GHz",
+  "platform": "Linux-7.0.0-57-generic-x86_64-with-glibc2.39"
+ }
+}
