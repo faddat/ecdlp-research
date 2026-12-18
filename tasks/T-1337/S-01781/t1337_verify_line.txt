@@ -1,0 +1,1 @@
+{"ok":true,"curves":4,"cells":4,"values":20,"leaves_checked":92,"U":{"5":[1,2,4,5,5],"7":[1,2,4,7,7],"11":[1,2,4,8,11],"13":[1,2,4,8,13]},"all_r301_slack_zero":true,"d4_equals_d3_t0_to_3":true}
