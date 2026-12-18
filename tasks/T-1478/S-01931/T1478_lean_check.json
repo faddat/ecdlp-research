@@ -1,0 +1,54 @@
+{
+  "ok": true,
+  "id": "LC-e9b70a25c555",
+  "status": "pass",
+  "path": "T1478_ChordVieta.lean",
+  "summary": "Lean kernel accepted 5 theorem(s); axioms used are only propext, Classical.choice, Quot.sound or none",
+  "theorems": [
+    "T1478.chord_factorization_general",
+    "T1478.chord_factorization",
+    "T1478.xAdd_third_intersection",
+    "T1478.chord_factorization_a0",
+    "T1478.chord_sum_x_coordinate"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axioms_by_theorem": {
+    "T1478.chord_factorization_general": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1478.chord_factorization": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1478.xAdd_third_intersection": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1478.chord_factorization_a0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "T1478.chord_sum_x_coordinate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "errors": [],
+  "exit_code": 0,
+  "duration_ms": 6444,
+  "timeout_s": 180,
+  "image": "bwrap:lean ecdlp-lean:v4.36.0@09c15098fdbc",
+  "log": "exit 0 after 6444 ms\n--- stdout (tail) ---\nMain.lean:19:10: warning: Variable name `a` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _a\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nMain.lean:19:12: warning: Variable name `b` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _b\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nMain.lean:56:34: warning: This simp argument is unused:\n  C_neg\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [C_add, C_mul, C_pow, C_sub, C_ofNat]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'T1478.chord_factorization_general' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1478.chord_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1478.xAdd_third_intersection' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1478.chord_factorization_a0' depends on axioms: [propext, Classical.choice, Quot.sound]\n'T1478.chord_sum_x_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]\n\n--- stderr (tail) ---\n",
+  "created_at": "2026-12-18T14:52:41.951Z",
+  "updated_at": "2026-12-18T14:52:49.665Z"
+}
