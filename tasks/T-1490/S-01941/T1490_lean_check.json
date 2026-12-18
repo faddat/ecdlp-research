@@ -1,0 +1,654 @@
+{
+  "ok": true,
+  "id": "LC-fd49797a9429",
+  "status": "pass",
+  "path": "T1490_NewFibers.lean",
+  "summary": "Lean kernel accepted 121 theorem(s); axioms used are only propext, Classical.choice, Quot.sound or none",
+  "theorems": [
+    "GLVTimingLeak.card_named_le",
+    "GLVTimingLeak.success_in_fiber_le",
+    "GLVTimingLeak.guess_success_le",
+    "GLVTimingLeak.total_success_le",
+    "GLVTimingLeak.int_emod_to_zmod",
+    "GLVTimingLeak.shoup_budget",
+    "GLVTimingLeak.lam7_rel",
+    "GLVTimingLeak.rep7_valid",
+    "GLVTimingLeak.rep7_valid_zmod",
+    "GLVTimingLeak.rep7_canonical",
+    "GLVTimingLeak.leak7_mem",
+    "GLVTimingLeak.leaks7_card",
+    "GLVTimingLeak.fiber7_cards",
+    "GLVTimingLeak.cost_pins_leak_7",
+    "GLVTimingLeak.guess7_le",
+    "GLVTimingLeak.total7_T0",
+    "GLVTimingLeak.lam13_rel",
+    "GLVTimingLeak.rep13_valid",
+    "GLVTimingLeak.rep13_valid_zmod",
+    "GLVTimingLeak.rep13_canonical",
+    "GLVTimingLeak.leak13_mem",
+    "GLVTimingLeak.leaks13_card",
+    "GLVTimingLeak.fiber13_cards",
+    "GLVTimingLeak.sumfiber13_cards",
+    "GLVTimingLeak.cost_pins_leak_13",
+    "GLVTimingLeak.guess13_le",
+    "GLVTimingLeak.total13_T0",
+    "GLVTimingLeak.total13_T1",
+    "GLVTimingLeak.total13_T2",
+    "GLVTimingLeak.total13_T1_tight",
+    "GLVTimingLeak.budget13_saturates",
+    "GLVTimingLeak.lam19_rel",
+    "GLVTimingLeak.rep19_valid",
+    "GLVTimingLeak.rep19_valid_zmod",
+    "GLVTimingLeak.rep19_canonical",
+    "GLVTimingLeak.leak19_mem",
+    "GLVTimingLeak.leaks19_card",
+    "GLVTimingLeak.fiber19_cards",
+    "GLVTimingLeak.cost_pins_leak_19",
+    "GLVTimingLeak.guess19_le",
+    "GLVTimingLeak.total19_T0",
+    "GLVTimingLeak.total19_T1",
+    "GLVTimingLeak.total19_T2",
+    "GLVTimingLeak.total19_T2_tight",
+    "GLVTimingLeak.budget19_saturates",
+    "GLVTimingLeak.no_cube_root_11",
+    "GLVTimingLeak.no_cube_root_17",
+    "GLVTimingLeak.plain11_cards",
+    "GLVTimingLeak.plain17_cards",
+    "GLVTimingLeak.lam31_rel",
+    "GLVTimingLeak.rep31_valid",
+    "GLVTimingLeak.rep31_valid_zmod",
+    "GLVTimingLeak.rep31_canonical",
+    "GLVTimingLeak.leak31_mem",
+    "GLVTimingLeak.leaks31_card",
+    "GLVTimingLeak.fiber31_cards",
+    "GLVTimingLeak.largest31",
+    "GLVTimingLeak.total31_T0",
+    "GLVTimingLeak.total31_T1",
+    "GLVTimingLeak.total31_T2",
+    "GLVTimingLeak.total31_T3",
+    "GLVTimingLeak.total31_T4",
+    "GLVTimingLeak.budget31_saturates",
+    "GLVTimingLeak.lam37_rel",
+    "GLVTimingLeak.rep37_valid",
+    "GLVTimingLeak.rep37_valid_zmod",
+    "GLVTimingLeak.rep37_canonical",
+    "GLVTimingLeak.leak37_mem",
+    "GLVTimingLeak.leaks37_card",
+    "GLVTimingLeak.fiber37_cards",
+    "GLVTimingLeak.largest37",
+    "GLVTimingLeak.total37_T0",
+    "GLVTimingLeak.total37_T1",
+    "GLVTimingLeak.total37_T2",
+    "GLVTimingLeak.total37_T3",
+    "GLVTimingLeak.total37_T4",
+    "GLVTimingLeak.budget37_saturates",
+    "GLVTimingLeak.lam43_rel",
+    "GLVTimingLeak.rep43_valid",
+    "GLVTimingLeak.rep43_valid_zmod",
+    "GLVTimingLeak.rep43_canonical",
+    "GLVTimingLeak.leak43_mem",
+    "GLVTimingLeak.leaks43_card",
+    "GLVTimingLeak.fiber43_cards",
+    "GLVTimingLeak.largest43",
+    "GLVTimingLeak.total43_T0",
+    "GLVTimingLeak.total43_T1",
+    "GLVTimingLeak.total43_T2",
+    "GLVTimingLeak.total43_T3",
+    "GLVTimingLeak.total43_T4",
+    "GLVTimingLeak.budget43_saturates",
+    "GLVTimingLeak.lam61_rel",
+    "GLVTimingLeak.rep61_valid",
+    "GLVTimingLeak.rep61_valid_zmod",
+    "GLVTimingLeak.rep61_canonical",
+    "GLVTimingLeak.leak61_mem",
+    "GLVTimingLeak.leaks61_card",
+    "GLVTimingLeak.fiber61_cards",
+    "GLVTimingLeak.largest61",
+    "GLVTimingLeak.total61_T0",
+    "GLVTimingLeak.total61_T1",
+    "GLVTimingLeak.total61_T2",
+    "GLVTimingLeak.total61_T3",
+    "GLVTimingLeak.total61_T4",
+    "GLVTimingLeak.budget61_saturates",
+    "GLVTimingLeak.lam67_rel",
+    "GLVTimingLeak.rep67_valid",
+    "GLVTimingLeak.rep67_valid_zmod",
+    "GLVTimingLeak.rep67_canonical",
+    "GLVTimingLeak.leak67_mem",
+    "GLVTimingLeak.leaks67_card",
+    "GLVTimingLeak.fiber67_cards",
+    "GLVTimingLeak.largest67",
+    "GLVTimingLeak.total67_T0",
+    "GLVTimingLeak.total67_T1",
+    "GLVTimingLeak.total67_T2",
+    "GLVTimingLeak.total67_T3",
+    "GLVTimingLeak.total67_T4",
+    "GLVTimingLeak.budget67_saturates",
+    "GLVTimingLeak.total31_T1_tight",
+    "GLVTimingLeak.total37_T1_tight"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axioms_by_theorem": {
+    "GLVTimingLeak.card_named_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.success_in_fiber_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.guess_success_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.total_success_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.int_emod_to_zmod": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.lam7_rel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.rep7_valid_zmod": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.leak7_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.leaks7_card": [
+      "propext",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.fiber7_cards": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.guess7_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.total7_T0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.lam13_rel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.rep13_valid_zmod": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.leak13_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.leaks13_card": [
+      "propext",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.fiber13_cards": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.sumfiber13_cards": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.guess13_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.total13_T0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.total13_T1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.total13_T2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.total13_T1_tight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.budget13_saturates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.lam19_rel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.rep19_valid_zmod": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.leak19_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.leaks19_card": [
+      "propext",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.fiber19_cards": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.guess19_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.total19_T0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.total19_T1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.total19_T2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.total19_T2_tight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.budget19_saturates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.no_cube_root_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.no_cube_root_17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.plain11_cards": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.plain17_cards": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.lam31_rel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.rep31_valid_zmod": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.leak31_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.leaks31_card": [
+      "propext",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.fiber31_cards": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.largest31": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.total31_T0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.total31_T1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.total31_T2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.total31_T3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.total31_T4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.budget31_saturates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.lam37_rel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.rep37_valid_zmod": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.leak37_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.leaks37_card": [
+      "propext",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.fiber37_cards": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.largest37": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.total37_T0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.total37_T1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.total37_T2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.total37_T3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.total37_T4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.budget37_saturates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.lam43_rel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.rep43_valid_zmod": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.leak43_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.leaks43_card": [
+      "propext",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.fiber43_cards": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.largest43": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.total43_T0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.total43_T1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.total43_T2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.total43_T3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.total43_T4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.budget43_saturates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.lam61_rel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.rep61_valid_zmod": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.leak61_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.leaks61_card": [
+      "propext",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.fiber61_cards": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.largest61": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.total61_T0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.total61_T1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.total61_T2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.total61_T3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.total61_T4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.budget61_saturates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.lam67_rel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.rep67_valid_zmod": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.leak67_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.leaks67_card": [
+      "propext",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.fiber67_cards": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.largest67": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.total67_T0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.total67_T1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.total67_T2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.total67_T3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.total67_T4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.budget67_saturates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.total31_T1_tight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.total37_T1_tight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GLVTimingLeak.shoup_budget": [],
+    "GLVTimingLeak.rep7_valid": [],
+    "GLVTimingLeak.rep7_canonical": [],
+    "GLVTimingLeak.cost_pins_leak_7": [],
+    "GLVTimingLeak.rep13_valid": [],
+    "GLVTimingLeak.rep13_canonical": [],
+    "GLVTimingLeak.cost_pins_leak_13": [],
+    "GLVTimingLeak.rep19_valid": [],
+    "GLVTimingLeak.rep19_canonical": [],
+    "GLVTimingLeak.cost_pins_leak_19": [],
+    "GLVTimingLeak.rep31_valid": [],
+    "GLVTimingLeak.rep31_canonical": [],
+    "GLVTimingLeak.rep37_valid": [],
+    "GLVTimingLeak.rep37_canonical": [],
+    "GLVTimingLeak.rep43_valid": [],
+    "GLVTimingLeak.rep43_canonical": [],
+    "GLVTimingLeak.rep61_valid": [],
+    "GLVTimingLeak.rep61_canonical": [],
+    "GLVTimingLeak.rep67_valid": [],
+    "GLVTimingLeak.rep67_canonical": []
+  },
+  "errors": [],
+  "exit_code": 0,
+  "duration_ms": 41644,
+  "timeout_s": 180,
+  "image": "bwrap:lean ecdlp-lean:v4.36.0@09c15098fdbc",
+  "log": "exit 0 after 41644 ms\n--- stdout (tail) ---\n[… 1614 bytes cut]\nchoice, Quot.sound]\n'GLVTimingLeak.leaks13_card' depends on axioms: [propext, Quot.sound]\n'GLVTimingLeak.fiber13_cards' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.sumfiber13_cards' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.cost_pins_leak_13' does not depend on any axioms\n'GLVTimingLeak.guess13_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.total13_T0' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.total13_T1' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.total13_T2' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.total13_T1_tight' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.budget13_saturates' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.lam19_rel' depends on axioms: [propext, Quot.sound]\n'GLVTimingLeak.rep19_valid' does not depend on any axioms\n'GLVTimingLeak.rep19_valid_zmod' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.rep19_canonical' does not depend on any axioms\n'GLVTimingLeak.leak19_mem' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.leaks19_card' depends on axioms: [propext, Quot.sound]\n'GLVTimingLeak.fiber19_cards' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.cost_pins_leak_19' does not depend on any axioms\n'GLVTimingLeak.guess19_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.total19_T0' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.total19_T1' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.total19_T2' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.total19_T2_tight' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.budget19_saturates' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.no_cube_root_11' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.no_cube_root_17' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.plain11_cards' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.plain17_cards' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.lam31_rel' depends on axioms: [propext, Quot.sound]\n'GLVTimingLeak.rep31_valid' does not depend on any axioms\n'GLVTimingLeak.rep31_valid_zmod' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.rep31_canonical' does not depend on any axioms\n'GLVTimingLeak.leak31_mem' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.leaks31_card' depends on axioms: [propext, Quot.sound]\n'GLVTimingLeak.fiber31_cards' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.largest31' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.total31_T0' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.total31_T1' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.total31_T2' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.total31_T3' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.total31_T4' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.budget31_saturates' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.lam37_rel' depends on axioms: [propext, Quot.sound]\n'GLVTimingLeak.rep37_valid' does not depend on any axioms\n'GLVTimingLeak.rep37_valid_zmod' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.rep37_canonical' does not depend on any axioms\n'GLVTimingLeak.leak37_mem' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.leaks37_card' depends on axioms: [propext, Quot.sound]\n'GLVTimingLeak.fiber37_cards' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.largest37' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.total37_T0' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.total37_T1' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.total37_T2' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.total37_T3' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.total37_T4' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.budget37_saturates' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.lam43_rel' depends on axioms: [propext, Quot.sound]\n'GLVTimingLeak.rep43_valid' does not depend on any axioms\n'GLVTimingLeak.rep43_valid_zmod' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.rep43_canonical' does not depend on any axioms\n'GLVTimingLeak.leak43_mem' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.leaks43_card' depends on axioms: [propext, Quot.sound]\n'GLVTimingLeak.fiber43_cards' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.largest43' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.total43_T0' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.total43_T1' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.total43_T2' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.total43_T3' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.total43_T4' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.budget43_saturates' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.lam61_rel' depends on axioms: [propext, Quot.sound]\n'GLVTimingLeak.rep61_valid' does not depend on any axioms\n'GLVTimingLeak.rep61_valid_zmod' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.rep61_canonical' does not depend on any axioms\n'GLVTimingLeak.leak61_mem' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.leaks61_card' depends on axioms: [propext, Quot.sound]\n'GLVTimingLeak.fiber61_cards' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.largest61' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.total61_T0' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.total61_T1' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.total61_T2' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.total61_T3' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.total61_T4' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.budget61_saturates' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.lam67_rel' depends on axioms: [propext, Quot.sound]\n'GLVTimingLeak.rep67_valid' does not depend on any axioms\n'GLVTimingLeak.rep67_valid_zmod' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.rep67_canonical' does not depend on any axioms\n'GLVTimingLeak.leak67_mem' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.leaks67_card' depends on axioms: [propext, Quot.sound]\n'GLVTimingLeak.fiber67_cards' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.largest67' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.total67_T0' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.total67_T1' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.total67_T2' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.total67_T3' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.total67_T4' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.budget67_saturates' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.total31_T1_tight' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GLVTimingLeak.total37_T1_tight' depends on axioms: [propext, Classical.choice, Quot.sound]\n\n--- stderr (tail) ---\n",
+  "created_at": "2026-12-18T15:21:14.191Z",
+  "updated_at": "2026-12-18T15:21:56.654Z"
+}
