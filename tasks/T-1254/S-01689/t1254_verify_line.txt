@@ -1,0 +1,1 @@
+{"ok":true,"curves":150,"solves":3000,"verified_curves":150,"verified_solves":3000,"sizes":[24,28,32],"per_curve":20,"per_size":50,"all_primality_order_checks":true}
