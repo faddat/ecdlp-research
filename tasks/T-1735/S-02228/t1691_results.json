@@ -1,0 +1,11 @@
+{
+ "rmax": 100,
+ "num_r": 18,
+ "worst_ratio": 0.601669,
+ "worst_r": 37,
+ "median_ratio": 0.324937,
+ "share_le_4_3": 1.0,
+ "share_le_1_3": 0.5556,
+ "bound_4_3_holds": true,
+ "bound_1_3_holds": false
+}
