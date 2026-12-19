@@ -1,0 +1,44 @@
+verified 8007 unsolved 93 curves 30
+--- 40 bits: adds/solve cell means (rows: A, w; columns: DB ascending), theta = w*2^DB/sqrt(r)
+  A=1 w= 4 DB15:1.436M(th 0.12) DB17:2.076M(th 0.50) DB18:3.097M(th 1.00)[cens 5/150]
+  A=1 w=16 DB13:1.356M(th 0.12) DB15:1.673M(th 0.50) DB16:1.988M(th 1.00)
+  A=1 w=64 DB11:1.403M(th 0.12) DB13:1.633M(th 0.50) DB14:1.921M(th 1.00)
+  A=2 w= 4 DB15:1.060M(th 0.12) DB17:2.277M(th 0.50) DB18:5.766M(th 1.00)[cens 21/150]
+  A=2 w=16 DB13:0.994M(th 0.12) DB15:1.308M(th 0.50) DB16:1.536M(th 1.00)
+  A=2 w=64 DB11:1.003M(th 0.12) DB13:1.243M(th 0.50) DB14:1.498M(th 1.00)
+  A=6 w= 4 DB15:0.666M(th 0.12) DB17:2.757M(th 0.50)[cens 2/150] DB18:6.182M(th 1.00)[cens 26/150]
+  A=6 w=16 DB13:0.594M(th 0.12) DB15:0.817M(th 0.50) DB16:1.042M(th 1.00)
+  A=6 w=64 DB11:0.619M(th 0.12) DB13:0.826M(th 0.50) DB14:0.995M(th 1.00)
+fit adds = beta0_A + kappa_{A,w}*w*2^DB:  beta0/sqrt(r) [CI] and kappa [CI] (intercept and kappa for w=16,64 from the joint fit; kappa for w=4 from the through-origin fit with that intercept; w=4 cells with censoring are lower bounds; kappa=1 means the end-game term is exactly w*2^DB additions)
+  A=1 beta0/sqrt(r)=1.247 [1.158,1.333] (sqrt(pi/2A)=1.253) | w=4 kappa=1.650 [0.987,2.443] | w=16 kappa=0.655 [0.516,0.809] | w=64 kappa=0.593 [0.472,0.748]
+  A=2 beta0/sqrt(r)=0.902 [0.857,0.943] (sqrt(pi/2A)=0.886) | w=4 kappa=4.144 [2.941,5.590] | w=16 kappa=0.586 [0.482,0.690] | w=64 kappa=0.534 [0.464,0.606]
+  A=6 beta0/sqrt(r)=0.537 [0.508,0.563] (sqrt(pi/2A)=0.512) | w=4 kappa=5.071 [3.939,6.196] | w=16 kappa=0.460 [0.408,0.511] | w=64 kappa=0.430 [0.385,0.474]
+A-dependence of kappa (same w): kappa(A)-kappa(A=2) [CI]
+  w=4 A=1 minus A=2: -2.495 [-4.360,-0.855]
+  w=4 A=6 minus A=2: 0.926 [-0.608,2.498]
+  w=16 A=1 minus A=2: 0.069 [-0.100,0.248]
+  w=16 A=6 minus A=2: -0.126 [-0.251,-0.003]
+  w=64 A=1 minus A=2: 0.060 [-0.068,0.188]
+  w=64 A=6 minus A=2: -0.104 [-0.175,-0.034]
+--- 44 bits: adds/solve cell means (rows: A, w; columns: DB ascending), theta = w*2^DB/sqrt(r)
+  A=1 w= 4 DB17:5.635M(th 0.12) DB19:7.407M(th 0.50) DB20:9.942M(th 1.00)[cens 2/150]
+  A=1 w=16 DB15:5.441M(th 0.12) DB17:6.698M(th 0.50) DB18:8.010M(th 1.00)
+  A=1 w=64 DB13:5.407M(th 0.12) DB15:6.436M(th 0.50) DB16:7.620M(th 1.00)
+  A=2 w= 4 DB17:4.399M(th 0.12) DB19:6.591M(th 0.50) DB20:11.759M(th 1.00)[cens 6/150]
+  A=2 w=16 DB15:3.937M(th 0.12) DB17:4.911M(th 0.50) DB18:6.048M(th 1.00)
+  A=2 w=64 DB13:4.015M(th 0.12) DB15:5.206M(th 0.50) DB16:6.142M(th 1.00)
+  A=6 w= 4 DB17:2.640M(th 0.12) DB19:9.354M(th 0.50)[cens 3/150] DB20:25.649M(th 1.00)[cens 28/150]
+  A=6 w=16 DB15:2.445M(th 0.12) DB17:3.418M(th 0.50) DB18:4.253M(th 1.00)
+  A=6 w=64 DB13:2.504M(th 0.12) DB15:3.308M(th 0.50) DB16:4.052M(th 1.00)
+fit adds = beta0_A + kappa_{A,w}*w*2^DB:  beta0/sqrt(r) [CI] and kappa [CI] (intercept and kappa for w=16,64 from the joint fit; kappa for w=4 from the through-origin fit with that intercept; w=4 cells with censoring are lower bounds; kappa=1 means the end-game term is exactly w*2^DB additions)
+  A=1 beta0/sqrt(r)=1.223 [1.144,1.292] (sqrt(pi/2A)=1.253) | w=4 kappa=1.133 [0.730,1.627] | w=16 kappa=0.698 [0.618,0.779] | w=64 kappa=0.599 [0.494,0.733]
+  A=2 beta0/sqrt(r)=0.892 [0.832,0.943] (sqrt(pi/2A)=0.886) | w=4 kappa=1.794 [1.121,2.588] | w=16 kappa=0.549 [0.460,0.645] | w=64 kappa=0.597 [0.510,0.688]
+  A=6 beta0/sqrt(r)=0.549 [0.514,0.584] (sqrt(pi/2A)=0.512) | w=4 kappa=5.070 [3.499,6.804] | w=16 kappa=0.476 [0.406,0.541] | w=64 kappa=0.429 [0.347,0.505]
+A-dependence of kappa (same w): kappa(A)-kappa(A=2) [CI]
+  w=4 A=1 minus A=2: -0.661 [-1.437,0.066]
+  w=4 A=6 minus A=2: 3.276 [1.508,4.925]
+  w=16 A=1 minus A=2: 0.149 [0.023,0.271]
+  w=16 A=6 minus A=2: -0.073 [-0.184,0.030]
+  w=64 A=1 minus A=2: 0.002 [-0.150,0.188]
+  w=64 A=6 minus A=2: -0.167 [-0.272,-0.060]
+{"cells": 54, "curves": 30, "unsolved": 93, "verified": 8007}
