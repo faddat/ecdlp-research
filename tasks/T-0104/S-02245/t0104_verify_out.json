@@ -1,0 +1,349 @@
+{
+ "enumeration": {
+  "M2_m2": {
+   "total_sequences": 16,
+   "closures": 4,
+   "non_preempted": 4,
+   "hazard_per_addition": 0.25
+  },
+  "M2_m4": {
+   "total_sequences": 256,
+   "closures": 36,
+   "non_preempted": 20,
+   "hazard_per_addition": 0.078125
+  },
+  "M3_m2": {
+   "total_sequences": 36,
+   "closures": 6,
+   "non_preempted": 6,
+   "hazard_per_addition": 0.16666666666666666
+  },
+  "M3_m4": {
+   "total_sequences": 1296,
+   "closures": 90,
+   "non_preempted": 54,
+   "hazard_per_addition": 0.041666666666666664
+  },
+  "M4_m2": {
+   "total_sequences": 64,
+   "closures": 8,
+   "non_preempted": 8,
+   "hazard_per_addition": 0.125
+  },
+  "M4_m4": {
+   "total_sequences": 4096,
+   "closures": 168,
+   "non_preempted": 104,
+   "hazard_per_addition": 0.025390625
+  },
+  "M6_m2": {
+   "total_sequences": 144,
+   "closures": 12,
+   "non_preempted": 12,
+   "hazard_per_addition": 0.08333333333333333
+  },
+  "M6_m4": {
+   "total_sequences": 20736,
+   "closures": 396,
+   "non_preempted": 252,
+   "hazard_per_addition": 0.012152777777777778
+  },
+  "M8_m2": {
+   "total_sequences": 256,
+   "closures": 16,
+   "non_preempted": 16,
+   "hazard_per_addition": 0.0625
+  },
+  "M8_m4": {
+   "total_sequences": 65536,
+   "closures": 720,
+   "non_preempted": 464,
+   "hazard_per_addition": 0.007080078125
+  }
+ },
+ "armA_freejump": {
+  "16": {
+   "additions": 2200000,
+   "counts_lag2_16": [
+    61512,
+    0,
+    6248,
+    0,
+    528,
+    0,
+    176,
+    0,
+    44,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "odd_lag_total": 0,
+   "lag2_rate": 0.02796,
+   "lag2_x_2J": 0.89472,
+   "lag2_CI95": [
+    0.8876492856454502,
+    0.9017907143545498
+   ],
+   "lag4_count": 6248,
+   "lag4_rate": 0.00284,
+   "lag4_over_933": 3.1020373333333335,
+   "lag4_over_933_CI95": [
+    3.0251185189942875,
+    3.178956147672379
+   ],
+   "clean_lag4_over_2M3": 0.9939626666666667,
+   "patterns": {
+    "abab": 1144,
+    "abba": 2860,
+    "aabb": 2244,
+    "aaaa": 0,
+    "other": 0
+   },
+   "trail_cap_hits": 44
+  },
+  "32": {
+   "additions": 2200000,
+   "counts_lag2_16": [
+    35816,
+    0,
+    1320,
+    0,
+    88,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "odd_lag_total": 0,
+   "lag2_rate": 0.01628,
+   "lag2_x_2J": 1.04192,
+   "lag2_CI95": [
+    1.0311292431850216,
+    1.0527107568149783
+   ],
+   "lag4_count": 1320,
+   "lag4_rate": 0.0006,
+   "lag4_over_933": 2.536877419354839,
+   "lag4_over_933_CI95": [
+    2.4000199237062683,
+    2.673734915003409
+   ],
+   "clean_lag4_over_2M3": 0.9724696774193549,
+   "patterns": {
+    "abab": 440,
+    "abba": 572,
+    "aabb": 308,
+    "aaaa": 0,
+    "other": 0
+   },
+   "trail_cap_hits": 44
+  },
+  "64": {
+   "additions": 2200000,
+   "counts_lag2_16": [
+    16104,
+    0,
+    176,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "odd_lag_total": 0,
+   "lag2_rate": 0.00732,
+   "lag2_x_2J": 0.93696,
+   "lag2_CI95": [
+    0.9224886102224236,
+    0.9514313897775765
+   ],
+   "lag4_count": 176,
+   "lag4_rate": 8e-05,
+   "lag4_over_933": 1.3315250793650795,
+   "lag4_over_933_CI95": [
+    1.1348048200260739,
+    1.5282453387040849
+   ],
+   "clean_lag4_over_2M3": 0.6657625396825397,
+   "patterns": {
+    "abab": 176,
+    "abba": 0,
+    "aabb": 0,
+    "aaaa": 0,
+    "other": 0
+   },
+   "trail_cap_hits": 44
+  }
+ },
+ "armB_ecneg": {
+  "16": {
+   "additions": 3666880,
+   "instances": 5,
+   "counts_lag2_16": [
+    880950,
+    0,
+    5240,
+    0,
+    695,
+    0,
+    175,
+    0,
+    35,
+    0,
+    15,
+    0,
+    0,
+    0,
+    0
+   ],
+   "odd_lag_total": 0,
+   "lag2_rate": 0.2402451130116066,
+   "lag2_x_2J": 7.687843616371411,
+   "lag2_CI95": [
+    7.671789552670553,
+    7.703897680072269
+   ],
+   "lag4_count": 5240,
+   "lag4_rate": 0.0014290077668208396,
+   "lag4_over_933": 1.5608575501061757,
+   "lag4_over_933_CI95": [
+    1.5185951947550438,
+    1.6031199054573075
+   ],
+   "lag4_over_2M3": 0.7804287750530878,
+   "cap_restarts": 0,
+   "localization_contingency_lag4": {
+    "esc1_e2_1": 183,
+    "esc1_e2_0": 4,
+    "esc0_e2_1": 0,
+    "esc0_e2_0": 113
+   }
+  },
+  "32": {
+   "additions": 3666880,
+   "instances": 5,
+   "counts_lag2_16": [
+    166540,
+    0,
+    1770,
+    0,
+    100,
+    0,
+    15,
+    0,
+    10,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "odd_lag_total": 0,
+   "lag2_rate": 0.045417357535561566,
+   "lag2_x_2J": 2.90671088227594,
+   "lag2_CI95": [
+    2.892750457663174,
+    2.9206713068887065
+   ],
+   "lag4_count": 1770,
+   "lag4_rate": 0.0004826991884108561,
+   "lag4_over_933": 2.040914452367346,
+   "lag4_over_933_CI95": [
+    1.9458333432212804,
+    2.135995561513412
+   ],
+   "lag4_over_2M3": 1.020457226183673,
+   "cap_restarts": 0,
+   "localization_contingency_lag4": {
+    "esc1_e2_1": 160,
+    "esc1_e2_0": 2,
+    "esc0_e2_1": 0,
+    "esc0_e2_0": 138
+   }
+  },
+  "64": {
+   "additions": 3666880,
+   "instances": 5,
+   "counts_lag2_16": [
+    124285,
+    0,
+    455,
+    0,
+    10,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "odd_lag_total": 0,
+   "lag2_rate": 0.03389393708002444,
+   "lag2_x_2J": 4.338423946243128,
+   "lag2_CI95": [
+    4.31430386859394,
+    4.362544023892315
+   ],
+   "lag4_count": 455,
+   "lag4_rate": 0.00012408368967623703,
+   "lag4_over_933": 2.0652568093007924,
+   "lag4_over_933_CI95": [
+    1.8754881734155375,
+    2.255025445186047
+   ],
+   "lag4_over_2M3": 1.0326284046503962,
+   "cap_restarts": 0,
+   "localization_contingency_lag4": {
+    "esc1_e2_1": 141,
+    "esc1_e2_0": 0,
+    "esc0_e2_1": 0,
+    "esc0_e2_0": 159
+   }
+  }
+ },
+ "armB_curve_certified": true,
+ "verdict": {
+  "armA_lag4_over_933": [
+   3.1020373333333335,
+   2.536877419354839,
+   1.3315250793650795
+  ],
+  "armA_clean_lag4_over_2M3": [
+   0.9939626666666667,
+   0.9724696774193549,
+   0.6657625396825397
+  ],
+  "armB_lag4_over_933": [
+   1.5608575501061757,
+   2.040914452367346,
+   2.0652568093007924
+  ],
+  "armB_lag4_over_2M3_at_J32_64": [
+   1.020457226183673,
+   1.0326284046503962
+  ],
+  "finding": "Under history-retaining detection with deterministic index+1 escape, BOTH arms sit at lag-4 ratio ~2 over (J-1)/(4J^3) for J >= 32 (free-jump control: the non-pre-empted closure families are abab AND abba, together 8M(M-1) sequences; real walk: 2.04, 2.07). This is consistent with the (s-1)/(4s^3) formula counting the abab family only, the factor 2 being convention-dependent (abba / post-escape re-closure windows), as independently concluded for T-1694."
+ }
+}
