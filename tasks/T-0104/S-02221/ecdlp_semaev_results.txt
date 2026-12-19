@@ -1,0 +1,11 @@
+S3 built; total degree: 6
+S3 = (x1 - x2)**2*(-4*b*x1 - 4*b*x2 - 4*b*x3 + x1**2*x2**2 - 2*x1**2*x2*x3 + x1**2*x3**2 - 2*x1*x2**2*x3 - 2*x1*x2*x3**2 + x2**2*x3**2)
+S4 built; total degree: 20
+S4 degree per variable max: 8
+S4 size terms: 1087
+check x(P1+P2)==x(P3+P4): True
+S3(P1,P2,-(P1+P2)) == 0 mod p: True
+quadruple found: True
+S3(P1,P2,P3) == 0 mod p: False
+S4(P1,P2,P3,P4) == 0 mod p: True
+FINAL: semaev degree measurement done
