@@ -1,0 +1,40 @@
+  inst 0: negAJ 0.738 classAJ 0.802 R 2.760
+  inst 1: negAJ 0.975 classAJ 0.489 R 5.982
+  inst 2: negAJ 0.963 classAJ 0.923 R 3.129
+  inst 3: negAJ 0.744 classAJ 1.049 R 2.127
+  inst 4: negAJ 1.011 classAJ 1.017 R 2.982
+  inst 5: negAJ 0.943 classAJ 0.352 R 8.040
+  inst 6: negAJ 1.002 classAJ 0.770 R 3.905
+  inst 7: negAJ 0.950 classAJ 0.308 R 9.239
+  inst 8: negAJ 0.505 classAJ 0.891 R 1.701
+  inst 9: negAJ 0.992 classAJ 0.784 R 3.797
+  inst 10: negAJ 0.590 classAJ 1.097 R 1.614
+  inst 11: negAJ 0.825 classAJ 0.333 R 7.438
+J=16: rate_neg*2J=0.853 rate_class*6J=0.735 R=3.4845 CI=[2.6677,4.6965] pred=2.81543 inCI=True 3inCI=True solves 24ok/0bad
+  inst 0: negAJ 0.968 classAJ 0.646 R 4.491
+  inst 1: negAJ 0.584 classAJ 0.803 R 2.183
+  inst 2: negAJ 0.966 classAJ 0.699 R 4.145
+  inst 3: negAJ 0.985 classAJ 0.753 R 3.927
+  inst 4: negAJ 1.002 classAJ 0.390 R 7.698
+  inst 5: negAJ 0.973 classAJ 0.940 R 3.106
+  inst 6: negAJ 0.312 classAJ 0.698 R 1.343
+  inst 7: negAJ 0.698 classAJ 1.024 R 2.046
+  inst 8: negAJ 0.768 classAJ 1.010 R 2.283
+  inst 9: negAJ 0.825 classAJ 0.863 R 2.868
+  inst 10: negAJ 0.998 classAJ 0.712 R 4.205
+  inst 11: negAJ 0.960 classAJ 0.943 R 3.052
+J=32: rate_neg*2J=0.837 rate_class*6J=0.790 R=3.1767 CI=[2.5592,3.9390] pred=2.90698 inCI=True 3inCI=True solves 24ok/0bad
+  inst 0: negAJ 1.045 classAJ 0.361 R 8.688
+  inst 1: negAJ 0.941 classAJ 1.149 R 2.457
+  inst 2: negAJ 0.990 classAJ 1.178 R 2.522
+  inst 3: negAJ 1.026 classAJ 0.323 R 9.540
+  inst 4: negAJ 0.785 classAJ 0.535 R 4.402
+  inst 5: negAJ 1.017 classAJ 0.940 R 3.248
+  inst 6: negAJ 1.044 classAJ 0.366 R 8.559
+  inst 7: negAJ 1.031 classAJ 0.097 R 31.789
+  inst 8: negAJ 0.574 classAJ 0.840 R 2.052
+  inst 9: negAJ 1.011 classAJ 0.356 R 8.525
+  inst 10: negAJ 0.217 classAJ 0.028 R 23.091
+  inst 11: negAJ 0.589 classAJ 0.049 R 36.316
+J=64: rate_neg*2J=0.856 rate_class*6J=0.518 R=4.9531 CI=[3.4750,8.1965] pred=2.95331 inCI=False 3inCI=False solves 24ok/0bad
+RESULT_JSON {"J16": {"J": 16, "n_inst": 12, "trails_per_cell": 0, "L": 1500, "rate_neg": 0.026662222222222223, "rate_neg_AJ": 0.8531911111111111, "rate_class": 0.007651666666666667, "rate_class_AJ": 0.73456, "R": 3.4844986567922747, "CI95": [2.6677272995109305, 4.696507388217233], "pred_R": 2.8154296875, "ci_contains_pred": true, "ci_contains_3": true, "solves_ok": 24, "solves_bad": 0}, "J32": {"J": 32, "n_inst": 12, "trails_per_cell": 0, "L": 1500, "rate_neg": 0.013070555555555556, "rate_neg_AJ": 0.8365155555555556, "rate_class": 0.004114444444444445, "rate_class_AJ": 0.7899733333333334, "R": 3.1767485822306236, "CI95": [2.559243640321045, 3.9389784541208375], "pred_R": 2.906982421875, "ci_contains_pred": true, "ci_contains_3": true, "solves_ok": 24, "solves_bad": 0}, "J64": {"J": 64, "n_inst": 12, "trails_per_cell": 0, "L": 1500, "rate_neg": 0.006686666666666666, "rate_neg_AJ": 0.8558933333333333, "rate_class": 0.00135, "rate_class_AJ": 0.5184, "R": 4.9530864197530855, "CI95": [3.474956319161328, 8.196450428396572], "pred_R": 2.95330810546875, "ci_contains_pred": false, "ci_contains_3": false, "solves_ok": 24, "solves_bad": 0}}
