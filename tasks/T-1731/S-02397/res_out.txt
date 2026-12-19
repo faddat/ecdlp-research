@@ -1,0 +1,23 @@
+verified 2800 cap-bound/unsolved 0 curves 28
+size arm x n c0=adds/(sqrt(1+x)sqrt r) [CI] | |c0-0.8862|
+44 R10 2 200 0.890 [0.830,0.942] | 0.004
+44 R12 8 200 0.939 [0.886,0.994] | 0.053
+44 R14 32 200 0.864 [0.817,0.917] | 0.022
+48 R8 8 200 0.872 [0.807,0.936] | 0.014
+48 R16a 16 200 0.857 [0.784,0.921] | 0.030
+48 R16b 16 200 0.923 [0.864,0.983] | 0.037
+48 R32 32 200 0.898 [0.840,0.953] | 0.012
+pooled c0 over the 3 random-escape cells at 44 bits: 0.898 [0.853,0.944]  (sqrt(pi/4)=0.8862 inside CI)
+pooled c0 over the 4 random-escape cells at 48 bits: 0.888 [0.846,0.927]  (sqrt(pi/4)=0.8862 inside CI)
+point-functional (index+1) constant adds/sqrt(r) [CI] (paired arm, same instances)
+44 D10 2 200 0.861 [0.781,0.944]
+44 D12 8 200 0.877 [0.800,0.962]
+44 D14 32 200 0.917 [0.837,1.006]
+48 D8 8 200 0.863 [0.790,0.943]
+48 D16a 16 200 0.872 [0.794,0.952]
+48 D16b 16 200 0.899 [0.838,0.955]
+48 D32 32 200 0.889 [0.810,0.967]
+size trend at matched x (44 -> 48): c0 difference with independent cluster bootstrap
+x=8 c0(48)-c0(44) = -0.067 [-0.157,0.025]; |c0-sqrt(pi/4)| change (48 minus 44) = -0.039 [-0.090,0.050]
+x=32 c0(48)-c0(44) = 0.034 [-0.042,0.103]; |c0-sqrt(pi/4)| change (48 minus 44) = -0.010 [-0.048,0.053]
+{"cells": 14, "curves": 28, "unsolved": 0, "verified": 2800}
