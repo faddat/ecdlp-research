@@ -1,0 +1,228 @@
+{
+ "sessions": 1900,
+ "cells": {
+  "b24_m1": {
+   "n": 150,
+   "solved": 97,
+   "censored": 53,
+   "indep_median": 1.0,
+   "indep_mean": 0.6,
+   "indep_CI": [
+    1.0,
+    1.0
+   ],
+   "m": 1,
+   "mHm": 1.0,
+   "m2_half": 0.5,
+   "within_cross_ratio_geo_add1": 2.7,
+   "tot_collisions_median": 1,
+   "useless_share": 0.9997
+  },
+  "b24_m2": {
+   "n": 150,
+   "solved": 104,
+   "censored": 46,
+   "indep_median": 2.0,
+   "indep_mean": 1.7,
+   "indep_CI": [
+    2.0,
+    2.0
+   ],
+   "m": 2,
+   "mHm": 3.0,
+   "m2_half": 2.0,
+   "within_cross_ratio_geo_add1": 71.6,
+   "tot_collisions_median": 22.5,
+   "useless_share": 0.9995
+  },
+  "b24_m4": {
+   "n": 150,
+   "solved": 106,
+   "censored": 44,
+   "indep_median": 4.0,
+   "indep_mean": 3.7,
+   "indep_CI": [
+    4.0,
+    4.0
+   ],
+   "m": 4,
+   "mHm": 8.3,
+   "m2_half": 8.0,
+   "within_cross_ratio_geo_add1": 96.8,
+   "tot_collisions_median": 83.5,
+   "useless_share": 0.9992
+  },
+  "b24_m8": {
+   "n": 150,
+   "solved": 109,
+   "censored": 41,
+   "indep_median": 8.0,
+   "indep_mean": 7.7,
+   "indep_CI": [
+    8.0,
+    8.0
+   ],
+   "m": 8,
+   "mHm": 21.7,
+   "m2_half": 32.0,
+   "within_cross_ratio_geo_add1": 96.6,
+   "tot_collisions_median": 198,
+   "useless_share": 0.999
+  },
+  "b24_m16": {
+   "n": 150,
+   "solved": 88,
+   "censored": 62,
+   "indep_median": 16.0,
+   "indep_mean": 15.5,
+   "indep_CI": [
+    16.0,
+    16.0
+   ],
+   "m": 16,
+   "mHm": 54.1,
+   "m2_half": 128.0,
+   "within_cross_ratio_geo_add1": 174.6,
+   "tot_collisions_median": 423.0,
+   "useless_share": 0.9992
+  },
+  "b24_m32": {
+   "n": 150,
+   "solved": 99,
+   "censored": 51,
+   "indep_median": 32.0,
+   "indep_mean": 31.6,
+   "indep_CI": [
+    32.0,
+    32.0
+   ],
+   "m": 32,
+   "mHm": 129.9,
+   "m2_half": 512.0,
+   "within_cross_ratio_geo_add1": 112.0,
+   "tot_collisions_median": 769,
+   "useless_share": 0.9987
+  },
+  "b24_m64": {
+   "n": 150,
+   "solved": 108,
+   "censored": 42,
+   "indep_median": 64.0,
+   "indep_mean": 63.6,
+   "indep_CI": [
+    64.0,
+    64.0
+   ],
+   "m": 64,
+   "mHm": 303.6,
+   "m2_half": 2048.0,
+   "within_cross_ratio_geo_add1": 73.0,
+   "tot_collisions_median": 1398.5,
+   "useless_share": 0.9981
+  },
+  "b28_m1": {
+   "n": 150,
+   "solved": 101,
+   "censored": 49,
+   "indep_median": 1.0,
+   "indep_mean": 0.7,
+   "indep_CI": [
+    1.0,
+    1.0
+   ],
+   "m": 1,
+   "mHm": 1.0,
+   "m2_half": 0.5,
+   "within_cross_ratio_geo_add1": 2.3,
+   "tot_collisions_median": 1,
+   "useless_share": 0.9999
+  },
+  "b28_m2": {
+   "n": 150,
+   "solved": 102,
+   "censored": 48,
+   "indep_median": 2.0,
+   "indep_mean": 1.6,
+   "indep_CI": [
+    2.0,
+    2.0
+   ],
+   "m": 2,
+   "mHm": 3.0,
+   "m2_half": 2.0,
+   "within_cross_ratio_geo_add1": 313.5,
+   "tot_collisions_median": 119.5,
+   "useless_share": 0.9999
+  },
+  "b28_m4": {
+   "n": 150,
+   "solved": 99,
+   "censored": 51,
+   "indep_median": 4.0,
+   "indep_mean": 3.6,
+   "indep_CI": [
+    4.0,
+    4.0
+   ],
+   "m": 4,
+   "mHm": 8.3,
+   "m2_half": 8.0,
+   "within_cross_ratio_geo_add1": 485.9,
+   "tot_collisions_median": 297,
+   "useless_share": 0.9998
+  },
+  "b28_m8": {
+   "n": 150,
+   "solved": 97,
+   "censored": 53,
+   "indep_median": 8.0,
+   "indep_mean": 7.6,
+   "indep_CI": [
+    8.0,
+    8.0
+   ],
+   "m": 8,
+   "mHm": 21.7,
+   "m2_half": 32.0,
+   "within_cross_ratio_geo_add1": 534.9,
+   "tot_collisions_median": 734,
+   "useless_share": 0.9998
+  },
+  "b28_m16": {
+   "n": 150,
+   "solved": 116,
+   "censored": 34,
+   "indep_median": 16.0,
+   "indep_mean": 15.7,
+   "indep_CI": [
+    16.0,
+    16.0
+   ],
+   "m": 16,
+   "mHm": 54.1,
+   "m2_half": 128.0,
+   "within_cross_ratio_geo_add1": 275.9,
+   "tot_collisions_median": 1550.5,
+   "useless_share": 0.9996
+  },
+  "b28_m32": {
+   "n": 100,
+   "solved": 75,
+   "censored": 25,
+   "indep_median": 32.0,
+   "indep_mean": 31.7,
+   "indep_CI": [
+    32.0,
+    32
+   ],
+   "m": 32,
+   "mHm": 129.9,
+   "m2_half": 512.0,
+   "within_cross_ratio_geo_add1": 274.5,
+   "tot_collisions_median": 2918,
+   "useless_share": 0.9996
+  }
+ },
+ "power_law_slope_b24": 1.0,
+ "power_law_slope_b28": 1.0
+}
