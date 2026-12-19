@@ -1,0 +1,64 @@
+{
+ "task": "T-1753",
+ "p": 16777213,
+ "b": 7,
+ "r": 16770451,
+ "steps_per_run": 3000000,
+ "rows": [
+  {
+   "J": 64,
+   "adds": 3000000,
+   "escapes": 1498686,
+   "lags": {
+    "2": 1498686
+   },
+   "c1": 63.9439,
+   "c2": 0.0,
+   "odd_lag_events": 0,
+   "rate2": 0.499562,
+   "rate4": 0.0
+  },
+  {
+   "J": 64,
+   "adds": 3000000,
+   "escapes": 19022,
+   "lags": {
+    "2": 19022
+   },
+   "c1": 0.8116,
+   "c2": 0.0,
+   "odd_lag_events": 0,
+   "rate2": 0.006340666666666666,
+   "rate4": 0.0
+  },
+  {
+   "J": 128,
+   "adds": 3000000,
+   "escapes": 11366,
+   "lags": {
+    "2": 11366
+   },
+   "c1": 0.9699,
+   "c2": 0.0,
+   "odd_lag_events": 0,
+   "rate2": 0.0037886666666666667,
+   "rate4": 0.0
+  },
+  {
+   "J": 128,
+   "adds": 3000000,
+   "escapes": 15483,
+   "lags": {
+    "2": 15483
+   },
+   "c1": 1.3212,
+   "c2": 0.0,
+   "odd_lag_events": 0,
+   "rate2": 0.005161,
+   "rate4": 0.0
+  }
+ ],
+ "total_adds": 12000000,
+ "total_odd_lag_events": 0,
+ "note": "reduced-scale run; 1e8-addition criterion not reached in this lease"
+}
