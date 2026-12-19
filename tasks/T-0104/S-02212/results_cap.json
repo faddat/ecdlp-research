@@ -1,0 +1,89 @@
+{
+ "cells": [
+  {
+   "bits": 20,
+   "r": 433571,
+   "DB": 10,
+   "t": 0.6430284029796617,
+   "n_ok": 97,
+   "censored": 3,
+   "mean_additions": 55893.63917525773,
+   "A_over_sqrtr": 84.88525818479911,
+   "mean_cap_restarts_all_runs": 2.84,
+   "mean_cap_restarts_ok": 2.804123711340206,
+   "mean_self_restarts_all_runs": 0,
+   "secs": 100.7
+  },
+  {
+   "bits": 20,
+   "r": 433571,
+   "DB": 11,
+   "t": 0.32151420148983084,
+   "n_ok": 45,
+   "censored": 55,
+   "mean_additions": 106024.86666666667,
+   "A_over_sqrtr": 161.01918418281988,
+   "mean_cap_restarts_all_runs": 3.36,
+   "mean_cap_restarts_ok": 3.6,
+   "mean_self_restarts_all_runs": 0,
+   "secs": 294.4
+  },
+  {
+   "bits": 20,
+   "r": 433571,
+   "DB": 12,
+   "t": 0.16075710074491542,
+   "n_ok": 16,
+   "censored": 84,
+   "mean_additions": 133528.9375,
+   "A_over_sqrtr": 202.78941400270952,
+   "mean_cap_restarts_all_runs": 1.94,
+   "mean_cap_restarts_ok": 2,
+   "mean_self_restarts_all_runs": 0,
+   "secs": 337.8
+  },
+  {
+   "bits": 24,
+   "r": 2574217,
+   "DB": 10,
+   "t": 1.566832677013199,
+   "n_ok": 100,
+   "censored": 0,
+   "mean_additions": 69921.19,
+   "A_over_sqrtr": 43.579900464891686,
+   "mean_cap_restarts_all_runs": 3.01,
+   "mean_cap_restarts_ok": 3.01,
+   "mean_self_restarts_all_runs": 0.61,
+   "secs": 126.4
+  },
+  {
+   "bits": 24,
+   "r": 2574217,
+   "DB": 11,
+   "t": 0.7834163385065995,
+   "n_ok": 97,
+   "censored": 3,
+   "mean_additions": 139957.15463917525,
+   "A_over_sqrtr": 87.23133671673367,
+   "mean_cap_restarts_all_runs": 3.28,
+   "mean_cap_restarts_ok": 3.2371134020618557,
+   "mean_self_restarts_all_runs": 0.68,
+   "secs": 296.2
+  },
+  {
+   "bits": 24,
+   "r": 2574217,
+   "DB": 12,
+   "t": 0.39170816925329976,
+   "n_ok": 55,
+   "censored": 45,
+   "mean_additions": 182689.58181818182,
+   "A_over_sqrtr": 113.86525017107188,
+   "mean_cap_restarts_all_runs": 2.89,
+   "mean_cap_restarts_ok": 3.0727272727272728,
+   "mean_self_restarts_all_runs": 0.72,
+   "secs": 618.2
+  }
+ ],
+ "note": "corrected cap-restart accounting for S-02189; identical solver design, seeds and targets"
+}

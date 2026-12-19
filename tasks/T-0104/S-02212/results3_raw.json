@@ -1,0 +1,348 @@
+{
+ "cells": [
+  {
+   "bits": 20,
+   "p": 612439,
+   "b": 197840,
+   "r": 153487,
+   "beta": 32896,
+   "lambda": 90059,
+   "DB": 6,
+   "escape": true,
+   "t": 2.4990802344521006,
+   "n_ok": 100,
+   "censored": 0,
+   "mean_additions": 3493.14,
+   "A_over_sqrtr6": 21.840160130739545,
+   "mean_escapes": 0.42,
+   "mean_cap_restarts": 2.26,
+   "census": {
+    "completed": 20,
+    "median_period": 76.0,
+    "periods": [
+     2,
+     4,
+     44,
+     76
+    ],
+    "dp_free_fraction": 0.95
+   },
+   "secs": 13.0
+  },
+  {
+   "bits": 20,
+   "p": 612439,
+   "b": 197840,
+   "r": 153487,
+   "beta": 32896,
+   "lambda": 90059,
+   "DB": 6,
+   "escape": false,
+   "t": 2.4990802344521006,
+   "n_ok": 100,
+   "censored": 0,
+   "mean_additions": 3701.99,
+   "A_over_sqrtr6": 23.14595304007182,
+   "mean_escapes": 0,
+   "mean_cap_restarts": 2.4,
+   "census": {
+    "completed": 20,
+    "median_period": 76.0,
+    "periods": [
+     2,
+     4,
+     44,
+     76
+    ],
+    "dp_free_fraction": 0.85
+   },
+   "secs": 10.9
+  },
+  {
+   "bits": 20,
+   "p": 612439,
+   "b": 197840,
+   "r": 153487,
+   "beta": 32896,
+   "lambda": 90059,
+   "DB": 8,
+   "escape": true,
+   "t": 0.6247700586130251,
+   "n_ok": 5,
+   "censored": 95,
+   "mean_additions": 59459.2,
+   "A_over_sqrtr6": 371.7567716282968,
+   "mean_escapes": 2.4,
+   "mean_cap_restarts": 11.2,
+   "census": {
+    "completed": 20,
+    "median_period": 76.0,
+    "periods": [
+     2,
+     42,
+     76
+    ],
+    "dp_free_fraction": 1.0
+   },
+   "secs": 296.0
+  },
+  {
+   "bits": 20,
+   "p": 612439,
+   "b": 197840,
+   "r": 153487,
+   "beta": 32896,
+   "lambda": 90059,
+   "DB": 8,
+   "escape": false,
+   "t": 0.6247700586130251,
+   "n_ok": 5,
+   "censored": 95,
+   "mean_additions": 69768.8,
+   "A_over_sqrtr6": 436.2154863903368,
+   "mean_escapes": 0,
+   "mean_cap_restarts": 13.6,
+   "census": {
+    "completed": 20,
+    "median_period": 76.0,
+    "periods": [
+     42,
+     44,
+     76
+    ],
+    "dp_free_fraction": 1.0
+   },
+   "secs": 214.4
+  },
+  {
+   "bits": 20,
+   "p": 612439,
+   "b": 197840,
+   "r": 153487,
+   "beta": 32896,
+   "lambda": 90059,
+   "DB": 10,
+   "escape": true,
+   "t": 0.1561925146532563,
+   "n_ok": 0,
+   "censored": 100,
+   "mean_additions": null,
+   "A_over_sqrtr6": null,
+   "mean_escapes": null,
+   "mean_cap_restarts": null,
+   "census": {
+    "completed": 20,
+    "median_period": 76.0,
+    "periods": [
+     2,
+     76
+    ],
+    "dp_free_fraction": 1.0
+   },
+   "secs": 218.9
+  },
+  {
+   "bits": 20,
+   "p": 612439,
+   "b": 197840,
+   "r": 153487,
+   "beta": 32896,
+   "lambda": 90059,
+   "DB": 10,
+   "escape": false,
+   "t": 0.1561925146532563,
+   "n_ok": 0,
+   "censored": 100,
+   "mean_additions": null,
+   "A_over_sqrtr6": null,
+   "mean_escapes": null,
+   "mean_cap_restarts": null,
+   "census": {
+    "completed": 20,
+    "median_period": 76.0,
+    "periods": [
+     2,
+     44,
+     76
+    ],
+    "dp_free_fraction": 1.0
+   },
+   "secs": 159.5
+  },
+  {
+   "bits": 24,
+   "p": 12083167,
+   "b": 3498543,
+   "r": 12076237,
+   "beta": 270219,
+   "lambda": 1967682,
+   "DB": 6,
+   "escape": true,
+   "t": 22.167168097692457,
+   "n_ok": 100,
+   "censored": 0,
+   "mean_additions": 2158.43,
+   "A_over_sqrtr6": 1.5214153021878662,
+   "mean_escapes": 0.41,
+   "mean_cap_restarts": 0,
+   "census": {
+    "completed": 20,
+    "median_period": 1149.0,
+    "periods": [
+     2,
+     212,
+     1149,
+     1403
+    ],
+    "dp_free_fraction": 0.35
+   },
+   "secs": 4.1
+  },
+  {
+   "bits": 24,
+   "p": 12083167,
+   "b": 3498543,
+   "r": 12076237,
+   "beta": 270219,
+   "lambda": 1967682,
+   "DB": 6,
+   "escape": false,
+   "t": 22.167168097692457,
+   "n_ok": 100,
+   "censored": 0,
+   "mean_additions": 2870.14,
+   "A_over_sqrtr6": 2.023079236028726,
+   "mean_escapes": 0,
+   "mean_cap_restarts": 0.45,
+   "census": {
+    "completed": 20,
+    "median_period": 1149.0,
+    "periods": [
+     2,
+     212,
+     1149,
+     1403
+    ],
+    "dp_free_fraction": 0.2
+   },
+   "secs": 4.7
+  },
+  {
+   "bits": 24,
+   "p": 12083167,
+   "b": 3498543,
+   "r": 12076237,
+   "beta": 270219,
+   "lambda": 1967682,
+   "DB": 8,
+   "escape": true,
+   "t": 5.541792024423114,
+   "n_ok": 100,
+   "censored": 0,
+   "mean_additions": 2629.15,
+   "A_over_sqrtr6": 1.8532123079030727,
+   "mean_escapes": 0.53,
+   "mean_cap_restarts": 0,
+   "census": {
+    "completed": 20,
+    "median_period": 1149.0,
+    "periods": [
+     2,
+     212,
+     1149,
+     1403
+    ],
+    "dp_free_fraction": 0.2
+   },
+   "secs": 5.0
+  },
+  {
+   "bits": 24,
+   "p": 12083167,
+   "b": 3498543,
+   "r": 12076237,
+   "beta": 270219,
+   "lambda": 1967682,
+   "DB": 8,
+   "escape": false,
+   "t": 5.541792024423114,
+   "n_ok": 100,
+   "censored": 0,
+   "mean_additions": 3544.38,
+   "A_over_sqrtr6": 2.498331643263219,
+   "mean_escapes": 0,
+   "mean_cap_restarts": 0.14,
+   "census": {
+    "completed": 20,
+    "median_period": 1149.0,
+    "periods": [
+     2,
+     212,
+     1149,
+     1403
+    ],
+    "dp_free_fraction": 0.35
+   },
+   "secs": 5.8
+  },
+  {
+   "bits": 24,
+   "p": 12083167,
+   "b": 3498543,
+   "r": 12076237,
+   "beta": 270219,
+   "lambda": 1967682,
+   "DB": 10,
+   "escape": true,
+   "t": 1.3854480061057786,
+   "n_ok": 100,
+   "censored": 0,
+   "mean_additions": 2925.23,
+   "A_over_sqrtr6": 2.0619105944686704,
+   "mean_escapes": 0.48,
+   "mean_cap_restarts": 0,
+   "census": {
+    "completed": 20,
+    "median_period": 1149.0,
+    "periods": [
+     2,
+     1149,
+     1403
+    ],
+    "dp_free_fraction": 0.3
+   },
+   "secs": 5.4
+  },
+  {
+   "bits": 24,
+   "p": 12083167,
+   "b": 3498543,
+   "r": 12076237,
+   "beta": 270219,
+   "lambda": 1967682,
+   "DB": 10,
+   "escape": false,
+   "t": 1.3854480061057786,
+   "n_ok": 100,
+   "censored": 0,
+   "mean_additions": 4698.4,
+   "A_over_sqrtr6": 3.311767189948004,
+   "mean_escapes": 0,
+   "mean_cap_restarts": 0.06,
+   "census": {
+    "completed": 20,
+    "median_period": 1149.0,
+    "periods": [
+     2,
+     212,
+     1149,
+     1403
+    ],
+    "dp_free_fraction": 0.4
+   },
+   "secs": 7.0
+  }
+ ],
+ "design": "order-6 class walk, J=256 shared P-multiple jump table, canonical class via beta^i x and y<=p-y, escape index+1 lag 2..12 (and control without escape), DP on canonical x low bits",
+ "seed_base": 20261219
+}
