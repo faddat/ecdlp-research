@@ -1,0 +1,82 @@
+verified solves 3000 of 3000 curves certified 8
+('G', 10) n 200 solved 200
+('G', 12) n 200 solved 200
+('G', 14) n 200 solved 200
+('I', 10) n 200 solved 200
+('I', 12) n 200 solved 200
+('I', 14) n 200 solved 200
+('P1024', 10) n 200 solved 200
+('P1024', 12) n 200 solved 200
+('P1024', 14) n 200 solved 200
+('P512', 10) n 200 solved 200
+('P512', 12) n 200 solved 200
+('P512', 14) n 200 solved 200
+('Z16', 10) n 200 solved 200
+('Z16', 12) n 200 solved 200
+('Z16', 14) n 200 solved 200
+--- gamma = nominal
+B(DB): {10: 3681247, 12: 3787166, 14: 4113351}
+G K=1011.1 [923.0,1101.1]  W: {10: 910.2, 12: 4045.4, 14: 16369.0}
+I K=-32.0 [-52.3,-11.7]  W: {10: 910.2, 12: 4045.4, 14: 16369.0}
+P512 K=2216.5 [2052.4,2378.5]  W: {10: 973.7, 12: 4080.3, 14: 16379.9}
+P1024 K=1662.9 [1559.7,1769.4]  W: {10: 932.9, 12: 4062.8, 14: 16374.8}
+K_shared=1215.4 [1134.7,1294.8]
+cell: mean adds [CI], fitted B+Ksh*W, covered?, fit/mean, ratio to B (sqrt(1+x) form pred)
+  G 10 mean 6132030 [5713173,6533826] fit 4787546 MISSED fit/mean 0.781  mean/B 1.666 sqrt(1+x) 1.732
+  G 12 mean 11202010 [10479356,11913159] fit 8704048 MISSED fit/mean 0.777  mean/B 2.958 sqrt(1+x) 3.000
+  G 14 mean 19757004 [18424328,21221393] fit 24008436 MISSED fit/mean 1.215  mean/B 4.803 sqrt(1+x) 5.745
+  I 10 mean 3420142 [3088948,3743203] fit 4787546 MISSED fit/mean 1.400  mean/B 0.929 sqrt(1+x) 1.732
+  I 12 mean 3484160 [3158713,3809888] fit 8704048 MISSED fit/mean 2.498  mean/B 0.920 sqrt(1+x) 3.000
+  I 14 mean 3645118 [3304524,3979526] fit 24008436 MISSED fit/mean 6.586  mean/B 0.886 sqrt(1+x) 5.745
+  P512 10 mean 9251388 [8737139,9793549] fit 4864686 MISSED fit/mean 0.526  mean/B 2.513 sqrt(1+x) 1.732
+  P512 12 mean 20171649 [18380496,22217945] fit 8746449 MISSED fit/mean 0.434  mean/B 5.326 sqrt(1+x) 3.000
+  P512 14 mean 38387050 [35977410,40722043] fit 24021680 MISSED fit/mean 0.626  mean/B 9.332 sqrt(1+x) 5.745
+  P1024 10 mean 7836780 [7283203,8375854] fit 4815085 MISSED fit/mean 0.614  mean/B 2.129 sqrt(1+x) 1.732
+  P1024 12 mean 16254926 [15377011,17335286] fit 8725101 MISSED fit/mean 0.537  mean/B 4.292 sqrt(1+x) 3.000
+  P1024 14 mean 29777264 [28113251,31438540] fit 24015556 MISSED fit/mean 0.807  mean/B 7.239 sqrt(1+x) 5.745
+alternative: cost/B vs usable-fraction law f^-1/2, f = P(DP before first break) (index+1 treated as f=1, merge-preserving)
+  G 10 f=0.3333  (cost/B)*sqrt(f) = 0.962 [0.890,1.026]
+  G 12 f=0.1111  (cost/B)*sqrt(f) = 0.986 [0.902,1.075]
+  G 14 f=0.0303  (cost/B)*sqrt(f) = 0.836 [0.768,0.902]
+  I 10 f=1.0000  (cost/B)*sqrt(f) = 0.929 [0.854,1.002]
+  I 12 f=1.0000  (cost/B)*sqrt(f) = 0.920 [0.852,0.990]
+  I 14 f=1.0000  (cost/B)*sqrt(f) = 0.886 [0.821,0.952]
+  P512 10 f=0.2590  (cost/B)*sqrt(f) = 1.279 [1.186,1.384]
+  P512 12 f=0.0750  (cost/B)*sqrt(f) = 1.459 [1.293,1.670]
+  P512 14 f=0.0195  (cost/B)*sqrt(f) = 1.303 [1.184,1.431]
+  P1024 10 f=0.3167  (cost/B)*sqrt(f) = 1.198 [1.110,1.312]
+  P1024 12 f=0.0994  (cost/B)*sqrt(f) = 1.353 [1.234,1.492]
+  P1024 14 f=0.0265  (cost/B)*sqrt(f) = 1.177 [1.093,1.269]
+  K(G)-K(I)=1043.1 [968.7,1118.1] DIFFER
+  K(G)-K(P512)=-1205.4 [-1345.3,-1075.4] DIFFER
+  K(G)-K(P1024)=-651.8 [-739.3,-547.4] DIFFER
+  K(I)-K(P512)=-2248.5 [-2407.1,-2088.1] DIFFER
+  K(I)-K(P1024)=-1694.9 [-1796.9,-1593.2] DIFFER
+  K(P512)-K(P1024)=553.6 [430.9,682.2] DIFFER
+--- gamma = measured
+B(DB): {10: 3681247, 12: 3787166, 14: 4113351}
+G K=1011.1 [930.0,1100.5]  W: {10: 910.3, 12: 4045.3, 14: 16368.6}
+I K=-32.0 [-51.9,-11.3]  W: {10: 926.8, 12: 4066.4, 14: 16376.4}
+P512 K=2216.4 [2042.4,2387.5]  W: {10: 973.7, 12: 4080.3, 14: 16379.9}
+P1024 K=1662.9 [1553.9,1772.7]  W: {10: 933.0, 12: 4062.8, 14: 16374.8}
+K_shared=1214.9 [1134.7,1298.4]
+cell: mean adds [CI], fitted B+Ksh*W, covered?, fit/mean, ratio to B (sqrt(1+x) form pred)
+  G 10 mean 6132030 [5678832,6523986] fit 4787257 MISSED fit/mean 0.781  mean/B 1.666 sqrt(1+x) 1.732
+  G 12 mean 11202010 [10466214,11888734] fit 8701898 MISSED fit/mean 0.777  mean/B 2.958 sqrt(1+x) 3.000
+  G 14 mean 19757004 [18488759,21239130] fit 24000210 MISSED fit/mean 1.215  mean/B 4.803 sqrt(1+x) 5.745
+  I 10 mean 3420142 [3109309,3761115] fit 4807267 MISSED fit/mean 1.406  mean/B 0.929 sqrt(1+x) 1.732
+  I 12 mean 3484160 [3177455,3834136] fit 8727578 MISSED fit/mean 2.505  mean/B 0.920 sqrt(1+x) 3.000
+  I 14 mean 3645118 [3330239,4004778] fit 24009675 MISSED fit/mean 6.587  mean/B 0.886 sqrt(1+x) 5.745
+  P512 10 mean 9251388 [8705902,9807182] fit 4864269 MISSED fit/mean 0.526  mean/B 2.513 sqrt(1+x) 1.732
+  P512 12 mean 20171649 [18450174,22274176] fit 8744522 MISSED fit/mean 0.434  mean/B 5.326 sqrt(1+x) 3.000
+  P512 14 mean 38387050 [35773724,40827612] fit 24013863 MISSED fit/mean 0.626  mean/B 9.332 sqrt(1+x) 5.745
+  P1024 10 mean 7836780 [7313068,8398353] fit 4814823 MISSED fit/mean 0.614  mean/B 2.129 sqrt(1+x) 1.732
+  P1024 12 mean 16254926 [15311445,17343014] fit 8723212 MISSED fit/mean 0.537  mean/B 4.292 sqrt(1+x) 3.000
+  P1024 14 mean 29777264 [28081662,31461849] fit 24007748 MISSED fit/mean 0.806  mean/B 7.239 sqrt(1+x) 5.745
+  K(G)-K(I)=1043.1 [974.0,1118.7] DIFFER
+  K(G)-K(P512)=-1205.3 [-1341.3,-1069.0] DIFFER
+  K(G)-K(P1024)=-651.8 [-739.3,-544.3] DIFFER
+  K(I)-K(P512)=-2248.5 [-2409.2,-2082.2] DIFFER
+  K(I)-K(P1024)=-1694.9 [-1800.6,-1590.5] DIFFER
+  K(P512)-K(P1024)=553.6 [433.5,686.4] DIFFER
+RESULT {"curves": 8, "measured": {"K_shared": 1214.9, "covered": 0, "pairs_differ": 6}, "nominal": {"K_shared": 1215.4, "covered": 0, "pairs_differ": 6}, "rows": 3000, "verified": 3000}
