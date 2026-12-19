@@ -1,0 +1,675 @@
+{
+ "p": 16777213,
+ "b": 7,
+ "r": 16770451,
+ "steps": 120000,
+ "seeds": 8,
+ "summary": {
+  "g2": {
+   "runs": 16,
+   "collapsed_runs": 3,
+   "collapse_fraction": 0.188,
+   "healthy_c1_median": 0.9
+  },
+  "g6": {
+   "runs": 16,
+   "collapsed_runs": 2,
+   "collapse_fraction": 0.125,
+   "healthy_c1_median": 0.286
+  },
+  "g2h": {
+   "runs": 16,
+   "collapsed_runs": 7,
+   "collapse_fraction": 0.438,
+   "healthy_c1_median": 0.774
+  },
+  "g6h": {
+   "runs": 16,
+   "collapsed_runs": 1,
+   "collapse_fraction": 0.062,
+   "healthy_c1_median": 0.238
+  }
+ },
+ "rows": [
+  {
+   "kind": "g2",
+   "J": 64,
+   "seed": 0,
+   "rate2": 0.496867,
+   "c1": 63.599,
+   "collapsed": true,
+   "escapes": 59624,
+   "pred_rate2": 0.0078125
+  },
+  {
+   "kind": "g2",
+   "J": 64,
+   "seed": 1,
+   "rate2": 0.005325,
+   "c1": 0.682,
+   "collapsed": false,
+   "escapes": 639,
+   "pred_rate2": 0.0078125
+  },
+  {
+   "kind": "g2",
+   "J": 64,
+   "seed": 2,
+   "rate2": 0.498567,
+   "c1": 63.817,
+   "collapsed": true,
+   "escapes": 59828,
+   "pred_rate2": 0.0078125
+  },
+  {
+   "kind": "g2",
+   "J": 64,
+   "seed": 3,
+   "rate2": 0.019708,
+   "c1": 2.523,
+   "collapsed": false,
+   "escapes": 2365,
+   "pred_rate2": 0.0078125
+  },
+  {
+   "kind": "g2",
+   "J": 64,
+   "seed": 4,
+   "rate2": 0.004308,
+   "c1": 0.551,
+   "collapsed": false,
+   "escapes": 517,
+   "pred_rate2": 0.0078125
+  },
+  {
+   "kind": "g2",
+   "J": 64,
+   "seed": 5,
+   "rate2": 0.006567,
+   "c1": 0.841,
+   "collapsed": false,
+   "escapes": 788,
+   "pred_rate2": 0.0078125
+  },
+  {
+   "kind": "g2",
+   "J": 64,
+   "seed": 6,
+   "rate2": 0.00785,
+   "c1": 1.005,
+   "collapsed": false,
+   "escapes": 942,
+   "pred_rate2": 0.0078125
+  },
+  {
+   "kind": "g2",
+   "J": 64,
+   "seed": 7,
+   "rate2": 0.007758,
+   "c1": 0.993,
+   "collapsed": false,
+   "escapes": 931,
+   "pred_rate2": 0.0078125
+  },
+  {
+   "kind": "g2",
+   "J": 128,
+   "seed": 0,
+   "rate2": 0.002233,
+   "c1": 0.572,
+   "collapsed": false,
+   "escapes": 268,
+   "pred_rate2": 0.00390625
+  },
+  {
+   "kind": "g2",
+   "J": 128,
+   "seed": 1,
+   "rate2": 0.004267,
+   "c1": 1.092,
+   "collapsed": false,
+   "escapes": 512,
+   "pred_rate2": 0.00390625
+  },
+  {
+   "kind": "g2",
+   "J": 128,
+   "seed": 2,
+   "rate2": 2.5e-05,
+   "c1": 0.006,
+   "collapsed": false,
+   "escapes": 3,
+   "pred_rate2": 0.00390625
+  },
+  {
+   "kind": "g2",
+   "J": 128,
+   "seed": 3,
+   "rate2": 0.003517,
+   "c1": 0.9,
+   "collapsed": false,
+   "escapes": 422,
+   "pred_rate2": 0.00390625
+  },
+  {
+   "kind": "g2",
+   "J": 128,
+   "seed": 4,
+   "rate2": 0.498058,
+   "c1": 127.503,
+   "collapsed": true,
+   "escapes": 59767,
+   "pred_rate2": 0.00390625
+  },
+  {
+   "kind": "g2",
+   "J": 128,
+   "seed": 5,
+   "rate2": 0.0022,
+   "c1": 0.563,
+   "collapsed": false,
+   "escapes": 264,
+   "pred_rate2": 0.00390625
+  },
+  {
+   "kind": "g2",
+   "J": 128,
+   "seed": 6,
+   "rate2": 0.004317,
+   "c1": 1.105,
+   "collapsed": false,
+   "escapes": 519,
+   "pred_rate2": 0.00390625
+  },
+  {
+   "kind": "g2",
+   "J": 128,
+   "seed": 7,
+   "rate2": 0.006142,
+   "c1": 1.572,
+   "collapsed": false,
+   "escapes": 737,
+   "pred_rate2": 0.00390625
+  },
+  {
+   "kind": "g6",
+   "J": 64,
+   "seed": 0,
+   "rate2": 0.494458,
+   "c1": 63.291,
+   "collapsed": true,
+   "escapes": 59335,
+   "pred_rate2": 0.00260417
+  },
+  {
+   "kind": "g6",
+   "J": 64,
+   "seed": 1,
+   "rate2": 0.001625,
+   "c1": 0.208,
+   "collapsed": false,
+   "escapes": 195,
+   "pred_rate2": 0.00260417
+  },
+  {
+   "kind": "g6",
+   "J": 64,
+   "seed": 2,
+   "rate2": 6.7e-05,
+   "c1": 0.009,
+   "collapsed": false,
+   "escapes": 8,
+   "pred_rate2": 0.00260417
+  },
+  {
+   "kind": "g6",
+   "J": 64,
+   "seed": 3,
+   "rate2": 0.001908,
+   "c1": 0.244,
+   "collapsed": false,
+   "escapes": 229,
+   "pred_rate2": 0.00260417
+  },
+  {
+   "kind": "g6",
+   "J": 64,
+   "seed": 4,
+   "rate2": 0.002358,
+   "c1": 0.302,
+   "collapsed": false,
+   "escapes": 283,
+   "pred_rate2": 0.00260417
+  },
+  {
+   "kind": "g6",
+   "J": 64,
+   "seed": 5,
+   "rate2": 0.003042,
+   "c1": 0.389,
+   "collapsed": false,
+   "escapes": 365,
+   "pred_rate2": 0.00260417
+  },
+  {
+   "kind": "g6",
+   "J": 64,
+   "seed": 6,
+   "rate2": 0.494083,
+   "c1": 63.243,
+   "collapsed": true,
+   "escapes": 59290,
+   "pred_rate2": 0.00260417
+  },
+  {
+   "kind": "g6",
+   "J": 64,
+   "seed": 7,
+   "rate2": 0.002233,
+   "c1": 0.286,
+   "collapsed": false,
+   "escapes": 268,
+   "pred_rate2": 0.00260417
+  },
+  {
+   "kind": "g6",
+   "J": 128,
+   "seed": 0,
+   "rate2": 4.2e-05,
+   "c1": 0.011,
+   "collapsed": false,
+   "escapes": 5,
+   "pred_rate2": 0.00130208
+  },
+  {
+   "kind": "g6",
+   "J": 128,
+   "seed": 1,
+   "rate2": 0.0,
+   "c1": 0.0,
+   "collapsed": false,
+   "escapes": 0,
+   "pred_rate2": 0.00130208
+  },
+  {
+   "kind": "g6",
+   "J": 128,
+   "seed": 2,
+   "rate2": 0.001258,
+   "c1": 0.322,
+   "collapsed": false,
+   "escapes": 151,
+   "pred_rate2": 0.00130208
+  },
+  {
+   "kind": "g6",
+   "J": 128,
+   "seed": 3,
+   "rate2": 0.001867,
+   "c1": 0.478,
+   "collapsed": false,
+   "escapes": 224,
+   "pred_rate2": 0.00130208
+  },
+  {
+   "kind": "g6",
+   "J": 128,
+   "seed": 4,
+   "rate2": 0.004483,
+   "c1": 1.148,
+   "collapsed": false,
+   "escapes": 538,
+   "pred_rate2": 0.00130208
+  },
+  {
+   "kind": "g6",
+   "J": 128,
+   "seed": 5,
+   "rate2": 0.002025,
+   "c1": 0.518,
+   "collapsed": false,
+   "escapes": 243,
+   "pred_rate2": 0.00130208
+  },
+  {
+   "kind": "g6",
+   "J": 128,
+   "seed": 6,
+   "rate2": 8e-06,
+   "c1": 0.002,
+   "collapsed": false,
+   "escapes": 1,
+   "pred_rate2": 0.00130208
+  },
+  {
+   "kind": "g6",
+   "J": 128,
+   "seed": 7,
+   "rate2": 0.0,
+   "c1": 0.0,
+   "collapsed": false,
+   "escapes": 0,
+   "pred_rate2": 0.00130208
+  },
+  {
+   "kind": "g2h",
+   "J": 64,
+   "seed": 0,
+   "rate2": 0.011267,
+   "c1": 1.442,
+   "collapsed": false,
+   "escapes": 1352,
+   "pred_rate2": 0.0078125
+  },
+  {
+   "kind": "g2h",
+   "J": 64,
+   "seed": 1,
+   "rate2": 0.497117,
+   "c1": 63.631,
+   "collapsed": true,
+   "escapes": 59654,
+   "pred_rate2": 0.0078125
+  },
+  {
+   "kind": "g2h",
+   "J": 64,
+   "seed": 2,
+   "rate2": 0.00395,
+   "c1": 0.506,
+   "collapsed": false,
+   "escapes": 475,
+   "pred_rate2": 0.0078125
+  },
+  {
+   "kind": "g2h",
+   "J": 64,
+   "seed": 3,
+   "rate2": 0.003067,
+   "c1": 0.393,
+   "collapsed": false,
+   "escapes": 368,
+   "pred_rate2": 0.0078125
+  },
+  {
+   "kind": "g2h",
+   "J": 64,
+   "seed": 4,
+   "rate2": 0.487025,
+   "c1": 62.339,
+   "collapsed": true,
+   "escapes": 58443,
+   "pred_rate2": 0.0078125
+  },
+  {
+   "kind": "g2h",
+   "J": 64,
+   "seed": 5,
+   "rate2": 0.006842,
+   "c1": 0.876,
+   "collapsed": false,
+   "escapes": 821,
+   "pred_rate2": 0.0078125
+  },
+  {
+   "kind": "g2h",
+   "J": 64,
+   "seed": 6,
+   "rate2": 0.005883,
+   "c1": 0.753,
+   "collapsed": false,
+   "escapes": 762,
+   "pred_rate2": 0.0078125
+  },
+  {
+   "kind": "g2h",
+   "J": 64,
+   "seed": 7,
+   "rate2": 0.4854,
+   "c1": 62.131,
+   "collapsed": true,
+   "escapes": 58248,
+   "pred_rate2": 0.0078125
+  },
+  {
+   "kind": "g2h",
+   "J": 128,
+   "seed": 0,
+   "rate2": 0.00515,
+   "c1": 1.318,
+   "collapsed": false,
+   "escapes": 618,
+   "pred_rate2": 0.00390625
+  },
+  {
+   "kind": "g2h",
+   "J": 128,
+   "seed": 1,
+   "rate2": 0.485433,
+   "c1": 124.271,
+   "collapsed": true,
+   "escapes": 58252,
+   "pred_rate2": 0.00390625
+  },
+  {
+   "kind": "g2h",
+   "J": 128,
+   "seed": 2,
+   "rate2": 0.482792,
+   "c1": 123.595,
+   "collapsed": true,
+   "escapes": 57935,
+   "pred_rate2": 0.00390625
+  },
+  {
+   "kind": "g2h",
+   "J": 128,
+   "seed": 3,
+   "rate2": 0.00105,
+   "c1": 0.269,
+   "collapsed": false,
+   "escapes": 126,
+   "pred_rate2": 0.00390625
+  },
+  {
+   "kind": "g2h",
+   "J": 128,
+   "seed": 4,
+   "rate2": 0.003025,
+   "c1": 0.774,
+   "collapsed": false,
+   "escapes": 363,
+   "pred_rate2": 0.00390625
+  },
+  {
+   "kind": "g2h",
+   "J": 128,
+   "seed": 5,
+   "rate2": 0.495142,
+   "c1": 126.756,
+   "collapsed": true,
+   "escapes": 59417,
+   "pred_rate2": 0.00390625
+  },
+  {
+   "kind": "g2h",
+   "J": 128,
+   "seed": 6,
+   "rate2": 0.496392,
+   "c1": 127.076,
+   "collapsed": true,
+   "escapes": 59567,
+   "pred_rate2": 0.00390625
+  },
+  {
+   "kind": "g2h",
+   "J": 128,
+   "seed": 7,
+   "rate2": 0.004925,
+   "c1": 1.261,
+   "collapsed": false,
+   "escapes": 591,
+   "pred_rate2": 0.00390625
+  },
+  {
+   "kind": "g6h",
+   "J": 64,
+   "seed": 0,
+   "rate2": 0.001392,
+   "c1": 0.178,
+   "collapsed": false,
+   "escapes": 167,
+   "pred_rate2": 0.00260417
+  },
+  {
+   "kind": "g6h",
+   "J": 64,
+   "seed": 1,
+   "rate2": 5.8e-05,
+   "c1": 0.007,
+   "collapsed": false,
+   "escapes": 7,
+   "pred_rate2": 0.00260417
+  },
+  {
+   "kind": "g6h",
+   "J": 64,
+   "seed": 2,
+   "rate2": 5.8e-05,
+   "c1": 0.007,
+   "collapsed": false,
+   "escapes": 7,
+   "pred_rate2": 0.00260417
+  },
+  {
+   "kind": "g6h",
+   "J": 64,
+   "seed": 3,
+   "rate2": 0.001858,
+   "c1": 0.238,
+   "collapsed": false,
+   "escapes": 223,
+   "pred_rate2": 0.00260417
+  },
+  {
+   "kind": "g6h",
+   "J": 64,
+   "seed": 4,
+   "rate2": 0.004,
+   "c1": 0.512,
+   "collapsed": false,
+   "escapes": 480,
+   "pred_rate2": 0.00260417
+  },
+  {
+   "kind": "g6h",
+   "J": 64,
+   "seed": 5,
+   "rate2": 0.00365,
+   "c1": 0.467,
+   "collapsed": false,
+   "escapes": 438,
+   "pred_rate2": 0.00260417
+  },
+  {
+   "kind": "g6h",
+   "J": 64,
+   "seed": 6,
+   "rate2": 0.003242,
+   "c1": 0.415,
+   "collapsed": false,
+   "escapes": 389,
+   "pred_rate2": 0.00260417
+  },
+  {
+   "kind": "g6h",
+   "J": 64,
+   "seed": 7,
+   "rate2": 0.006633,
+   "c1": 0.849,
+   "collapsed": false,
+   "escapes": 796,
+   "pred_rate2": 0.00260417
+  },
+  {
+   "kind": "g6h",
+   "J": 128,
+   "seed": 0,
+   "rate2": 0.0,
+   "c1": 0.0,
+   "collapsed": false,
+   "escapes": 0,
+   "pred_rate2": 0.00130208
+  },
+  {
+   "kind": "g6h",
+   "J": 128,
+   "seed": 1,
+   "rate2": 0.0,
+   "c1": 0.0,
+   "collapsed": false,
+   "escapes": 0,
+   "pred_rate2": 0.00130208
+  },
+  {
+   "kind": "g6h",
+   "J": 128,
+   "seed": 2,
+   "rate2": 8e-06,
+   "c1": 0.002,
+   "collapsed": false,
+   "escapes": 2,
+   "pred_rate2": 0.00130208
+  },
+  {
+   "kind": "g6h",
+   "J": 128,
+   "seed": 3,
+   "rate2": 0.001025,
+   "c1": 0.262,
+   "collapsed": false,
+   "escapes": 123,
+   "pred_rate2": 0.00130208
+  },
+  {
+   "kind": "g6h",
+   "J": 128,
+   "seed": 4,
+   "rate2": 0.001925,
+   "c1": 0.493,
+   "collapsed": false,
+   "escapes": 231,
+   "pred_rate2": 0.00130208
+  },
+  {
+   "kind": "g6h",
+   "J": 128,
+   "seed": 5,
+   "rate2": 0.489242,
+   "c1": 125.246,
+   "collapsed": true,
+   "escapes": 58709,
+   "pred_rate2": 0.00130208
+  },
+  {
+   "kind": "g6h",
+   "J": 128,
+   "seed": 6,
+   "rate2": 0.002075,
+   "c1": 0.531,
+   "collapsed": false,
+   "escapes": 249,
+   "pred_rate2": 0.00130208
+  },
+  {
+   "kind": "g6h",
+   "J": 128,
+   "seed": 7,
+   "rate2": 0.0,
+   "c1": 0.0,
+   "collapsed": false,
+   "escapes": 0,
+   "pred_rate2": 0.00130208
+  }
+ ]
+}
