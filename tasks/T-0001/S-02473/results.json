@@ -1,0 +1,165 @@
+{
+ "E1_baseline_rho": {
+  "24": {
+   "p": 16777213,
+   "c": 3,
+   "b": 7,
+   "r": 16770451,
+   "theory_sqrt_pi_r_over_2": 5132.539608175839,
+   "mean_adds": 6172.458333333333,
+   "min": 1134,
+   "max": 12838,
+   "samples": 24,
+   "sec_per_solve": 0.12,
+   "ratio_meas_over_theory": 1.2026128982036424
+  },
+  "28": {
+   "p": 268435147,
+   "c": 309,
+   "b": 3,
+   "r": 268402669,
+   "theory_sqrt_pi_r_over_2": 20533.04474663089,
+   "mean_adds": 28251,
+   "min": 4069,
+   "max": 47115,
+   "samples": 16,
+   "sec_per_solve": 0.41,
+   "ratio_meas_over_theory": 1.3758797269769496
+  },
+  "32": {
+   "p": 4294966237,
+   "c": 1059,
+   "b": 18,
+   "r": 4295090263,
+   "theory_sqrt_pi_r_over_2": 82138.37110859288,
+   "mean_adds": 170068.8,
+   "min": 65785,
+   "max": 414330,
+   "samples": 10,
+   "sec_per_solve": 2.24,
+   "ratio_meas_over_theory": 2.070515858844543
+  },
+  "36": {
+   "p": 68719476391,
+   "c": 345,
+   "b": 11,
+   "r": 68719881883,
+   "theory_sqrt_pi_r_over_2": 328549.7497177491,
+   "mean_adds": 470704.3333333333,
+   "min": 50643,
+   "max": 749321,
+   "samples": 6,
+   "sec_per_solve": 5.78,
+   "ratio_meas_over_theory": 1.4326729322962704
+  },
+  "40": {
+   "p": 1099511626987,
+   "c": 789,
+   "b": 11,
+   "r": 1099509643963,
+   "theory_sqrt_pi_r_over_2": 1314193.9392694843,
+   "mean_adds": 1139679,
+   "min": 936458,
+   "max": 1391345,
+   "samples": 3,
+   "sec_per_solve": 12.15,
+   "ratio_meas_over_theory": 0.8672076212994171
+  }
+ },
+ "E2_trapping_spectrum": {
+  "24": {
+   "mode1": {
+    "first_repeats": [
+     7261,
+     1699,
+     1126,
+     2517,
+     6839,
+     9120,
+     9542,
+     7091
+    ],
+    "median": 6965.0,
+    "theory_birthday_sqrt_pi_r_2A": 5132.539608175839,
+    "r_eff": 16770451
+   },
+   "mode2": {
+    "first_repeats": [
+     171,
+     12,
+     396,
+     176,
+     525,
+     48,
+     167,
+     33
+    ],
+    "median": 169.0,
+    "theory_birthday_sqrt_pi_r_2A": 3629.2535616496816,
+    "r_eff": 8385225
+   },
+   "mode6": {
+    "first_repeats": [
+     394,
+     319,
+     234,
+     109,
+     136,
+     1101,
+     25,
+     137
+    ],
+    "median": 185.5,
+    "theory_birthday_sqrt_pi_r_2A": 2095.3505207758517,
+    "r_eff": 2795075
+   }
+  },
+  "32": {
+   "mode1": {
+    "first_repeats": [
+     67757,
+     12519,
+     26553,
+     9423,
+     136816,
+     68220,
+     31442,
+     94090
+    ],
+    "median": 49599.5,
+    "theory_birthday_sqrt_pi_r_2A": 82138.37110859288,
+    "r_eff": 4295090263
+   },
+   "mode2": {
+    "first_repeats": [
+     236,
+     15,
+     82,
+     46,
+     52,
+     38,
+     3,
+     84
+    ],
+    "median": 49.0,
+    "theory_birthday_sqrt_pi_r_2A": 58080.599206503226,
+    "r_eff": 2147545131
+   },
+   "mode6": {
+    "first_repeats": [
+     424,
+     722,
+     63,
+     165,
+     328,
+     616,
+     3,
+     139
+    ],
+    "median": 246.5,
+    "theory_birthday_sqrt_pi_r_2A": 33532.8495865694,
+    "r_eff": 715848377
+   }
+  }
+ }
+}
