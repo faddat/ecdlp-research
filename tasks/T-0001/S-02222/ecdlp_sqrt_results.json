@@ -1,0 +1,3 @@
+{"bits": 16, "p_bits": 16, "r": 14327, "sqrt_r": 119, "bsgs_ok": true, "bsgs_ops": 161, "bsgs_ops_over_sqrt_r": 1.345, "rho_ok": true, "rho_ops": 225, "rho_ops_over_sqrt_r": 1.88, "time_s": 0.0}
+{"bits": 18, "p_bits": 18, "r": 75167, "sqrt_r": 274, "bsgs_ok": true, "bsgs_ops": 472, "bsgs_ops_over_sqrt_r": 1.722, "rho_ok": true, "rho_ops": 129, "rho_ops_over_sqrt_r": 0.471, "time_s": 0.0}
+{"bits": 20, "p_bits": 20, "r": 718349, "sqrt_r": 847, "bsgs_ok": true, "bsgs_ops": 1459, "bsgs_ops_over_sqrt_r": 1.721, "rho_ok": true, "rho_ops": 803, "rho_ops_over_sqrt_r": 0.947, "time_s": 0.0}
