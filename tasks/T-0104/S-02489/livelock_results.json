@@ -1,0 +1,47 @@
+{
+ "28": {
+  "r": 268402669,
+  "cells": {
+   "9": {
+    "theta": 0.001953125,
+    "cap_adds": 410660,
+    "no_timeout_capped": 0,
+    "no_timeout_adds_mean": 23422.2,
+    "timeout_capped": 0,
+    "timeout_adds_mean": 23422.2,
+    "timeout_trap_escapes_mean": 0,
+    "all_verified": true
+   },
+   "11": {
+    "theta": 0.00048828125,
+    "cap_adds": 410660,
+    "no_timeout_capped": 0,
+    "no_timeout_adds_mean": 28858.9,
+    "timeout_capped": 0,
+    "timeout_adds_mean": 28858.9,
+    "timeout_trap_escapes_mean": 0,
+    "all_verified": true
+   },
+   "13": {
+    "theta": 0.0001220703125,
+    "cap_adds": 410660,
+    "no_timeout_capped": 0,
+    "no_timeout_adds_mean": 37724.4,
+    "timeout_capped": 0,
+    "timeout_adds_mean": 37724.4,
+    "timeout_trap_escapes_mean": 0,
+    "all_verified": true
+   },
+   "15": {
+    "theta": 3.0517578125e-05,
+    "cap_adds": 410660,
+    "no_timeout_capped": 4,
+    "no_timeout_adds_mean": 227909.9,
+    "timeout_capped": 4,
+    "timeout_adds_mean": 227909.9,
+    "timeout_trap_escapes_mean": 0,
+    "all_verified": false
+   }
+  }
+ }
+}
