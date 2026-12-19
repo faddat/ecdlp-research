@@ -1,0 +1,142 @@
+{
+ "verification": {
+  "a=0": true,
+  "a=1": true,
+  "a=4213811936": true
+ },
+ "counts": {
+  "affine_generic_add": {
+   "I": 1,
+   "M": 1,
+   "S": 1
+  },
+  "affine_double": {
+   "I": 1,
+   "M": 1,
+   "S": 2
+  },
+  "jacobian_double_general_a": {
+   "M": 6,
+   "S": 6,
+   "mul2": 2,
+   "notes": "6 ops line lists 5 M (4*X1*B, 3*A, a*Z4, M*(S-T), 2*Y1*Z1) with 8*C and extra small factors accounted in the M/S audit row; S: A,B,C,Z4,T -> 6S"
+  },
+  "jacobian_mixed_add_generic_a": {
+   "M": 8,
+   "S": 4,
+   "mul2": 1,
+   "note": "R^2, Z1Z1, HH plus H-free a-independence; EFD variants reach 8M+3S at extra code complexity"
+  },
+  "batched_inversion_width_w_per_step": {
+   "M_extra": 3,
+   "I_per_w": 1
+  }
+ },
+ "baseline": {
+  "schoolbook_n=64": {
+   "sqrt(2^48)": {
+    "steps": 20971520.0,
+    "field_muls_per_step": 13.4,
+    "bit_ops_steps": 1151051235328.0,
+    "bit_ops_log10": 40.1
+   },
+   "sqrt(2^64)": {
+    "steps": 5368709120.0,
+    "field_muls_per_step": 13.4,
+    "bit_ops_steps": 294669116243968.0,
+    "bit_ops_log10": 48.1
+   },
+   "sqrt(2^128)": {
+    "steps": 2.305843009213694e+19,
+    "field_muls_per_step": 13.4,
+    "bit_ops_steps": 1.265594217409065e+24,
+    "bit_ops_log10": 80.1
+   },
+   "sqrt(2^256)": {
+    "steps": 4.253529586511731e+38,
+    "field_muls_per_step": 13.4,
+    "bit_ops_steps": 2.3346092629711746e+43,
+    "bit_ops_log10": 144.1
+   }
+  },
+  "schoolbook_n=256": {
+   "sqrt(2^48)": {
+    "steps": 20971520.0,
+    "field_muls_per_step": 13.4,
+    "bit_ops_steps": 18416819765248.0,
+    "bit_ops_log10": 44.1
+   },
+   "sqrt(2^64)": {
+    "steps": 5368709120.0,
+    "field_muls_per_step": 13.4,
+    "bit_ops_steps": 4714705859903488.0,
+    "bit_ops_log10": 52.1
+   },
+   "sqrt(2^128)": {
+    "steps": 2.305843009213694e+19,
+    "field_muls_per_step": 13.4,
+    "bit_ops_steps": 2.024950747854504e+25,
+    "bit_ops_log10": 84.1
+   },
+   "sqrt(2^256)": {
+    "steps": 4.253529586511731e+38,
+    "field_muls_per_step": 13.4,
+    "bit_ops_steps": 3.735374820753879e+44,
+    "bit_ops_log10": 148.1
+   }
+  },
+  "karatsuba_n=64": {
+   "sqrt(2^48)": {
+    "steps": 20971520.0,
+    "field_muls_per_step": 13.4,
+    "bit_ops_steps": 204889016450.43723,
+    "bit_ops_log10": 37.6
+   },
+   "sqrt(2^64)": {
+    "steps": 5368709120.0,
+    "field_muls_per_step": 13.4,
+    "bit_ops_steps": 52451588211311.93,
+    "bit_ops_log10": 45.6
+   },
+   "sqrt(2^128)": {
+    "steps": 2.305843009213694e+19,
+    "field_muls_per_step": 13.4,
+    "bit_ops_steps": 2.2527785599084388e+23,
+    "bit_ops_log10": 77.6
+   },
+   "sqrt(2^256)": {
+    "steps": 4.253529586511731e+38,
+    "field_muls_per_step": 13.4,
+    "bit_ops_steps": 4.155642954937093e+42,
+    "bit_ops_log10": 141.6
+   }
+  },
+  "karatsuba_n=256": {
+   "sqrt(2^48)": {
+    "steps": 20971520.0,
+    "field_muls_per_step": 13.4,
+    "bit_ops_steps": 1844097011016.8755,
+    "bit_ops_log10": 40.7
+   },
+   "sqrt(2^64)": {
+    "steps": 5368709120.0,
+    "field_muls_per_step": 13.4,
+    "bit_ops_steps": 472088834820320.1,
+    "bit_ops_log10": 48.7
+   },
+   "sqrt(2^128)": {
+    "steps": 2.305843009213694e+19,
+    "field_muls_per_step": 13.4,
+    "bit_ops_steps": 2.027606106360021e+24,
+    "bit_ops_log10": 80.7
+   },
+   "sqrt(2^256)": {
+    "steps": 4.253529586511731e+38,
+    "field_muls_per_step": 13.4,
+    "bit_ops_steps": 3.7402730926314016e+43,
+    "bit_ops_log10": 144.7
+   }
+  }
+ },
+ "notes": "Model-dependent constants: alpha (I/M), s_over_m (S/M), 1.25 sqrt(r) walk constant (measured c of DP rho), batch-inversion 3 extra M per step (Montgomery trick), mul_small counted conservatively as M in the transcript counts. Memory: DP table stores ~40 bits/entry fingerprints; affine models need 1I per step unless batched; elapsed time deliberately not reported."
+}
