@@ -1,0 +1,41 @@
+2026-12-19T04:17:09Z
+Pre-registration, written before any 32-bit, DB=10 or DB=14 cell outside
+(40,J1024,DB10,w16) and (40,J1024,DB14,w16) had been run.
+
+IN-SAMPLE (already measured when the model below was written):
+  36 J1024 DB12 w4,w16,w64
+  40 J1024 DB12 w4,w8,w16,w32,w64
+  40 J1024 DB10 w16
+  40 J1024 DB14 w16
+  44 J1024 DB12 w4,w16,w64   (queued, DB12 only)
+  40 J256  DB12 w16
+
+OUT-OF-SAMPLE (to be run after this file exists):
+  32 J1024 DB10/DB12/DB14 x w4,w16,w64
+  36 J1024 DB10/DB14      x w4,w16,w64
+  40 J1024 DB10/DB14      x w4,w64
+  44 J1024 DB14           x w16,w64
+  44 J1024 DB10           x w64
+
+CLAIM 1 (scaling collapse).  The overhead F = cost/(c*sqrt(r)), c = sqrt(pi/(2A)), A = 6,
+depends on (w, DB, r) only through theta = w*2^DB/(c*sqrt(r)).  Cells with equal theta and
+different (bits, w, DB) agree within their intervals.
+
+CLAIM 2 (the naive end-game law fails).  F = 1 + theta is refuted for theta >= 1: at
+theta = 2.3 it predicts 3.32 where 2.06 [1.97, 2.16] was measured in-sample.
+
+CLAIM 3 (min-over-merges, no fitted parameter).  Merges form a non-homogeneous Poisson
+process of rate A*T/r in group work T; each carries an independent detection delay that is
+exponential with mean d = w*2^DB; the walk ends at the first detected merge.  Then
+
+  F(theta) = int_0^inf exp( -(pi/2) * [ u^2/2 - theta*u + theta^2*(1 - exp(-u/theta)) ] ) du
+
+with F(0) = 1 and F ~ theta for large theta.  Predicted out-of-sample values:
+  theta 0.0076 -> 1.0076   theta 0.0153 -> 1.0151   theta 0.0305 -> 1.0298
+  theta 0.0611 -> 1.0583   theta 0.1222 -> 1.1114   theta 0.2443 -> 1.2052
+  theta 0.4886 -> 1.3577   theta 0.9772 -> 1.5846   theta 1.9544 -> 1.8998
+  theta 3.9088 -> 2.3195   theta 7.8176 -> 2.8650   theta 15.6353 -> 3.5650
+  theta 31.2706 -> 4.4566
+(quadrature: trapezoid, N = 40000 panels on u in [0, 16])
+CLAIM 3 is post-hoc with respect to the in-sample cells and is tested only on the
+out-of-sample ones.
