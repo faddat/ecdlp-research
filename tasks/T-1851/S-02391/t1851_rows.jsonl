@@ -1,0 +1,259 @@
+{"k": 24, "variant": "dense_a0", "seed": 1, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 24, "variant": "dense_a0", "seed": 0, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 24, "variant": "dense_a0", "seed": 2, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 24, "variant": "dense_a0", "seed": 3, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 24, "variant": "dense_a0", "seed": 4, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 24, "variant": "dense_a0", "seed": 5, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 24, "variant": "dense_a0", "seed": 6, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 24, "variant": "sparse_an0", "seed": 0, "gen_s": 0.02, "status": "no_instance"}
+{"k": 24, "variant": "sparse_an0", "seed": 1, "gen_s": 0.01, "status": "no_instance"}
+{"k": 24, "variant": "sparse_an0", "seed": 2, "gen_s": 0.01, "status": "no_instance"}
+{"k": 24, "variant": "sparse_an0", "seed": 3, "gen_s": 0.18, "status": "no_instance"}
+{"k": 24, "variant": "sparse_an0", "seed": 4, "gen_s": 0.0, "status": "no_instance"}
+{"k": 24, "variant": "sparse_an0", "seed": 5, "gen_s": 0.01, "status": "no_instance"}
+{"k": 24, "variant": "sparse_an0", "seed": 6, "gen_s": 0.02, "status": "no_instance"}
+{"k": 24, "variant": "sparse_an0", "seed": 7, "gen_s": 0.06, "status": "no_instance"}
+{"k": 20, "variant": "sparse_an0", "seed": 0, "gen_s": 0.0, "status": "no_instance"}
+{"k": 20, "variant": "sparse_an0", "seed": 1, "gen_s": 0.06, "status": "no_instance"}
+{"k": 20, "variant": "sparse_an0", "seed": 2, "gen_s": 0.01, "status": "no_instance"}
+{"k": 20, "variant": "sparse_an0", "seed": 3, "gen_s": 0.02, "status": "no_instance"}
+{"k": 20, "variant": "sparse_an0", "seed": 4, "gen_s": 0.15, "status": "no_instance"}
+{"k": 20, "variant": "sparse_an0", "seed": 5, "gen_s": 0.07, "status": "no_instance"}
+{"k": 20, "variant": "sparse_an0", "seed": 6, "gen_s": 0.0, "status": "no_instance"}
+{"k": 20, "variant": "sparse_an0", "seed": 7, "gen_s": 0.03, "status": "no_instance"}
+{"k": 20, "variant": "sparse_an0", "seed": 8, "gen_s": 0.0, "status": "no_instance"}
+{"k": 20, "variant": "sparse_an0", "seed": 9, "gen_s": 0.0, "status": "no_instance"}
+{"k": 20, "variant": "sparse_an0", "seed": 10, "gen_s": 0.0, "status": "no_instance"}
+{"k": 20, "variant": "sparse_an0", "seed": 11, "gen_s": 0.0, "status": "no_instance"}
+{"k": 16, "variant": "sparse_a0", "seed": 0, "gen_s": 0.0, "p": 523307, "p_bits": 19, "r": 64613, "a": 0, "b": 212303, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 16.298, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "sparse_a0", "seed": 1, "gen_s": 0.0, "p": 523307, "p_bits": 19, "r": 49871, "a": 0, "b": 235663, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 10.537, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "sparse_a0", "seed": 2, "gen_s": 0.0, "p": 523307, "p_bits": 19, "r": 41843, "a": 0, "b": 206325, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 10.105, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "sparse_a0", "seed": 3, "gen_s": 0.01, "p": 523307, "p_bits": 19, "r": 59561, "a": 0, "b": 439075, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 16.104, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "sparse_a0", "seed": 4, "gen_s": 0.01, "p": 523307, "p_bits": 19, "r": 64151, "a": 0, "b": 81251, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 14.473, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "sparse_a0", "seed": 5, "gen_s": 0.0, "p": 523307, "p_bits": 19, "r": 40823, "a": 0, "b": 133927, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 10.234, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "sparse_a0", "seed": 6, "gen_s": 0.0, "p": 523307, "p_bits": 19, "r": 63587, "a": 0, "b": 506210, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 23.461, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "sparse_a0", "seed": 7, "gen_s": 0.0, "p": 523307, "p_bits": 19, "r": 35933, "a": 0, "b": 37978, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 12.615, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "sparse_a0", "seed": 8, "gen_s": 0.03, "p": 523307, "p_bits": 19, "r": 38351, "a": 0, "b": 71746, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 10.128, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "sparse_a0", "seed": 9, "gen_s": 0.0, "p": 523307, "p_bits": 19, "r": 54941, "a": 0, "b": 263603, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 23.072, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "sparse_a0", "seed": 10, "gen_s": 0.0, "p": 523307, "p_bits": 19, "r": 62417, "a": 0, "b": 499551, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 11.537, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "sparse_a0", "seed": 11, "gen_s": 0.0, "p": 523307, "p_bits": 19, "r": 51197, "a": 0, "b": 244135, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 10.359, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "sparse_a0", "seed": 12, "gen_s": 0.0, "p": 523307, "p_bits": 19, "r": 55691, "a": 0, "b": 74764, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 10.357, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "sparse_a0", "seed": 13, "gen_s": 0.02, "p": 523307, "p_bits": 19, "r": 44909, "a": 0, "b": 476861, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 10.153, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "sparse_a0", "seed": 14, "gen_s": 0.01, "p": 523307, "p_bits": 19, "r": 59567, "a": 0, "b": 62076, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 10.275, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "sparse_a0", "seed": 15, "gen_s": 0.0, "p": 523307, "p_bits": 19, "r": 45533, "a": 0, "b": 192568, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 11.216, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "sparse_a0", "seed": 16, "gen_s": 0.0, "p": 523307, "p_bits": 19, "r": 43103, "a": 0, "b": 372770, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 14.128, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "sparse_a0", "seed": 17, "gen_s": 0.0, "p": 523307, "p_bits": 19, "r": 51749, "a": 0, "b": 91587, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 10.242, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "sparse_a0", "seed": 18, "gen_s": 0.0, "p": 523307, "p_bits": 19, "r": 34217, "a": 0, "b": 353801, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 10.268, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "sparse_a0", "seed": 19, "gen_s": 0.0, "p": 523307, "p_bits": 19, "r": 35603, "a": 0, "b": 411520, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 19.858, "fp_rejected": 0, "status": "censored"}
+{"k": 32, "variant": "dense_a0", "seed": 1, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 32, "variant": "dense_a0", "seed": 2, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 32, "variant": "dense_a0", "seed": 3, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 32, "variant": "dense_a0", "seed": 4, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 32, "variant": "dense_a0", "seed": 5, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 32, "variant": "dense_a0", "seed": 6, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 32, "variant": "dense_a0", "seed": 7, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 32, "variant": "dense_a0", "seed": 8, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 32, "variant": "sparse_a0", "seed": 1, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 32, "variant": "sparse_a0", "seed": 2, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 32, "variant": "sparse_a0", "seed": 3, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 32, "variant": "sparse_a0", "seed": 4, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 32, "variant": "sparse_a0", "seed": 5, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 32, "variant": "sparse_a0", "seed": 6, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 32, "variant": "sparse_a0", "seed": 7, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 32, "variant": "sparse_a0", "seed": 8, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 10, "variant": "sparse_an0", "seed": 0, "gen_s": 0.41, "status": "no_instance"}
+{"k": 10, "variant": "sparse_an0", "seed": 1, "gen_s": 0.45, "status": "no_instance"}
+{"k": 10, "variant": "sparse_an0", "seed": 2, "gen_s": 0.09, "p": 8123, "p_bits": 13, "r": 547, "a": 8122, "b": 7853, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 18.226, "fp_rejected": 0, "status": "solved", "n": 24, "verified": true}
+{"k": 10, "variant": "sparse_an0", "seed": 3, "time_s": 30, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 10, "variant": "sparse_an0", "seed": 4, "time_s": 30, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 10, "variant": "sparse_an0", "seed": 5, "time_s": 30, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 28, "variant": "dense_a0", "seed": 1, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 28, "variant": "dense_a0", "seed": 2, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 28, "variant": "dense_a0", "seed": 3, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 28, "variant": "dense_a0", "seed": 4, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 28, "variant": "dense_a0", "seed": 5, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 28, "variant": "dense_a0", "seed": 6, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 28, "variant": "dense_a0", "seed": 7, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 28, "variant": "dense_a0", "seed": 8, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 20, "variant": "dense_a0", "seed": 0, "gen_s": 0.0, "p": 923183141, "p_bits": 30, "r": 536111, "a": 0, "b": 811538591, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 12.396, "fp_rejected": 0, "status": "censored"}
+{"k": 20, "variant": "dense_a0", "seed": 1, "gen_s": 0.01, "p": 29342309, "p_bits": 25, "r": 978077, "a": 0, "b": 23348277, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 11.44, "fp_rejected": 0, "status": "censored"}
+{"k": 20, "variant": "dense_a0", "seed": 2, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 20, "variant": "dense_a0", "seed": 3, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 20, "variant": "dense_a0", "seed": 4, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 20, "variant": "dense_a0", "seed": 5, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 20, "variant": "dense_a0", "seed": 6, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 20, "variant": "dense_a0", "seed": 7, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 20, "variant": "dense_a0", "seed": 8, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 20, "variant": "dense_a0", "seed": 9, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 20, "variant": "dense_a0", "seed": 10, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 20, "variant": "dense_a0", "seed": 11, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 20, "variant": "dense_a0", "seed": 12, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 20, "variant": "dense_a0", "seed": 13, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 20, "variant": "dense_a0", "seed": 14, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 20, "variant": "dense_a0", "seed": 15, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 20, "variant": "dense_a0", "seed": 16, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 20, "variant": "dense_a0", "seed": 17, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 20, "variant": "dense_a0", "seed": 18, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 20, "variant": "dense_a0", "seed": 19, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 24, "variant": "sparse_a0", "seed": 1, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 24, "variant": "sparse_a0", "seed": 2, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 24, "variant": "sparse_a0", "seed": 3, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 24, "variant": "sparse_a0", "seed": 4, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 24, "variant": "sparse_a0", "seed": 5, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 24, "variant": "sparse_a0", "seed": 6, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 24, "variant": "sparse_a0", "seed": 7, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 24, "variant": "sparse_a0", "seed": 8, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 24, "variant": "sparse_a0", "seed": 9, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 24, "variant": "sparse_a0", "seed": 10, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 24, "variant": "sparse_a0", "seed": 11, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 24, "variant": "sparse_a0", "seed": 12, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 8, "variant": "sparse_a0", "seed": 0, "gen_s": 0.0, "p": 2003, "p_bits": 11, "r": 227, "a": 0, "b": 1553, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 41.973, "fp_rejected": 0, "status": "solved", "n": 218, "verified": true}
+{"k": 8, "variant": "sparse_a0", "seed": 1, "gen_s": 0.0, "p": 2003, "p_bits": 11, "r": 167, "a": 0, "b": 778, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 7.569, "fp_rejected": 0, "status": "solved", "n": 27, "verified": true}
+{"k": 8, "variant": "sparse_a0", "seed": 2, "gen_s": 0.0, "p": 2003, "p_bits": 11, "r": 149, "a": 0, "b": 740, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 12.439, "fp_rejected": 0, "status": "solved", "n": 138, "verified": true}
+{"k": 8, "variant": "sparse_a0", "seed": 3, "gen_s": 0.0, "p": 2003, "p_bits": 11, "r": 149, "a": 0, "b": 135, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 18.954, "fp_rejected": 0, "status": "solved", "n": 140, "verified": true}
+{"k": 8, "variant": "sparse_a0", "seed": 4, "gen_s": 0.0, "p": 2003, "p_bits": 11, "r": 251, "a": 0, "b": 318, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 10.836, "fp_rejected": 0, "status": "solved", "n": 152, "verified": true}
+{"k": 8, "variant": "sparse_a0", "seed": 5, "gen_s": 0.0, "p": 2003, "p_bits": 11, "r": 167, "a": 0, "b": 1889, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 4.69, "fp_rejected": 0, "status": "solved", "n": 40, "verified": true}
+{"k": 8, "variant": "sparse_a0", "seed": 6, "gen_s": 0.0, "p": 2003, "p_bits": 11, "r": 149, "a": 0, "b": 994, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 8.496, "fp_rejected": 0, "status": "solved", "n": 58, "verified": true}
+{"k": 8, "variant": "sparse_a0", "seed": 7, "gen_s": 0.0, "p": 2003, "p_bits": 11, "r": 167, "a": 0, "b": 809, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 15.91, "fp_rejected": 0, "status": "solved", "n": 78, "verified": true}
+{"k": 8, "variant": "sparse_a0", "seed": 8, "gen_s": 0.0, "p": 2003, "p_bits": 11, "r": 149, "a": 0, "b": 281, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 4.643, "fp_rejected": 0, "status": "solved", "n": 24, "verified": true}
+{"k": 8, "variant": "sparse_a0", "seed": 9, "gen_s": 0.0, "p": 2003, "p_bits": 11, "r": 197, "a": 0, "b": 284, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 5.24, "fp_rejected": 0, "status": "solved", "n": 11, "verified": true}
+{"k": 8, "variant": "sparse_a0", "seed": 10, "gen_s": 0.0, "p": 2003, "p_bits": 11, "r": 137, "a": 0, "b": 879, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 3.779, "fp_rejected": 0, "status": "solved", "n": 12, "verified": true}
+{"k": 8, "variant": "sparse_a0", "seed": 11, "gen_s": 0.0, "p": 2003, "p_bits": 11, "r": 131, "a": 0, "b": 1752, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 14.319, "fp_rejected": 0, "status": "solved", "n": 104, "verified": true}
+{"k": 8, "variant": "sparse_a0", "seed": 12, "gen_s": 0.0, "p": 2003, "p_bits": 11, "r": 197, "a": 0, "b": 1347, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 26.32, "fp_rejected": 0, "status": "solved", "n": 118, "verified": true}
+{"k": 8, "variant": "sparse_a0", "seed": 13, "gen_s": 0.0, "p": 2003, "p_bits": 11, "r": 233, "a": 0, "b": 1401, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 10.183, "fp_rejected": 0, "status": "solved", "n": 225, "verified": true}
+{"k": 8, "variant": "sparse_a0", "seed": 14, "gen_s": 0.0, "p": 2003, "p_bits": 11, "r": 179, "a": 0, "b": 1547, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 11.606, "fp_rejected": 0, "status": "solved", "n": 53, "verified": true}
+{"k": 8, "variant": "sparse_a0", "seed": 15, "gen_s": 0.0, "p": 2003, "p_bits": 11, "r": 131, "a": 0, "b": 1068, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 7.334, "fp_rejected": 0, "status": "solved", "n": 21, "verified": true}
+{"k": 8, "variant": "sparse_a0", "seed": 16, "gen_s": 0.0, "p": 2003, "p_bits": 11, "r": 251, "a": 0, "b": 584, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 0.278, "fp_rejected": 0, "status": "solved", "n": 128, "verified": true}
+{"k": 8, "variant": "sparse_a0", "seed": 17, "gen_s": 0.0, "p": 2003, "p_bits": 11, "r": 173, "a": 0, "b": 1569, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 15.437, "fp_rejected": 0, "status": "solved", "n": 162, "verified": true}
+{"k": 8, "variant": "sparse_a0", "seed": 18, "gen_s": 0.0, "p": 2003, "p_bits": 11, "r": 179, "a": 0, "b": 1950, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 7.939, "fp_rejected": 0, "status": "solved", "n": 22, "verified": true}
+{"k": 8, "variant": "sparse_a0", "seed": 19, "gen_s": 0.0, "p": 2003, "p_bits": 11, "r": 173, "a": 0, "b": 89, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 19.429, "fp_rejected": 0, "status": "solved", "n": 170, "verified": true}
+{"k": 8, "variant": "sparse_a0", "seed": 20, "gen_s": 0.0, "p": 2003, "p_bits": 11, "r": 197, "a": 0, "b": 1803, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 23.229, "fp_rejected": 0, "status": "solved", "n": 102, "verified": true}
+{"k": 8, "variant": "sparse_a0", "seed": 21, "gen_s": 0.0, "p": 2003, "p_bits": 11, "r": 251, "a": 0, "b": 1728, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 7.916, "fp_rejected": 0, "status": "solved", "n": 81, "verified": true}
+{"k": 8, "variant": "sparse_a0", "seed": 22, "gen_s": 0.0, "p": 2003, "p_bits": 11, "r": 233, "a": 0, "b": 288, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 37.661, "fp_rejected": 0, "status": "solved", "n": 203, "verified": true}
+{"k": 8, "variant": "sparse_a0", "seed": 23, "gen_s": 0.0, "p": 2003, "p_bits": 11, "r": 149, "a": 0, "b": 35, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 20.159, "fp_rejected": 0, "status": "solved", "n": 119, "verified": true}
+{"k": 8, "variant": "sparse_a0", "seed": 24, "gen_s": 0.0, "p": 2003, "p_bits": 11, "r": 227, "a": 0, "b": 1720, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 42.455, "fp_rejected": 0, "status": "solved", "n": 185, "verified": true}
+{"k": 32, "variant": "sparse_an0", "seed": 0, "gen_s": 0.17, "status": "no_instance"}
+{"k": 32, "variant": "sparse_an0", "seed": 1, "gen_s": 0.2, "status": "no_instance"}
+{"k": 32, "variant": "sparse_an0", "seed": 2, "gen_s": 0.08, "status": "no_instance"}
+{"k": 32, "variant": "sparse_an0", "seed": 3, "gen_s": 0.26, "status": "no_instance"}
+{"k": 32, "variant": "sparse_an0", "seed": 4, "gen_s": 0.13, "status": "no_instance"}
+{"k": 32, "variant": "sparse_an0", "seed": 5, "gen_s": 0.03, "status": "no_instance"}
+{"k": 32, "variant": "sparse_an0", "seed": 6, "gen_s": 0.21, "status": "no_instance"}
+{"k": 32, "variant": "sparse_an0", "seed": 7, "gen_s": 0.34, "status": "no_instance"}
+{"k": 8, "variant": "dense_a0", "seed": 0, "gen_s": 0.0, "p": 8171, "p_bits": 13, "r": 227, "a": 0, "b": 3981, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 20.804, "fp_rejected": 0, "status": "solved", "n": 104, "verified": true}
+{"k": 8, "variant": "dense_a0", "seed": 1, "gen_s": 0.0, "p": 888773, "p_bits": 20, "r": 167, "a": 0, "b": 636945, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 20.315, "fp_rejected": 0, "status": "solved", "n": 27, "verified": true}
+{"k": 8, "variant": "dense_a0", "seed": 2, "gen_s": 0.0, "p": 1064753, "p_bits": 21, "r": 149, "a": 0, "b": 332153, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 24.875, "fp_rejected": 0, "status": "solved", "n": 18, "verified": true}
+{"k": 8, "variant": "dense_a0", "seed": 3, "gen_s": 0.0, "p": 120689, "p_bits": 17, "r": 149, "a": 0, "b": 79378, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 13.506, "fp_rejected": 0, "status": "solved", "n": 56, "verified": true}
+{"k": 8, "variant": "dense_a0", "seed": 4, "gen_s": 0.0, "p": 2361407, "p_bits": 22, "r": 251, "a": 0, "b": 246823, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 74.893, "fp_rejected": 0, "status": "solved", "n": 194, "verified": true}
+{"k": 8, "variant": "dense_a0", "seed": 5, "gen_s": 0.0, "p": 512021, "p_bits": 19, "r": 167, "a": 0, "b": 340250, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 11.321, "fp_rejected": 0, "status": "solved", "n": 40, "verified": true}
+{"k": 8, "variant": "dense_a0", "seed": 6, "gen_s": 0.0, "p": 1396427, "p_bits": 21, "r": 149, "a": 0, "b": 548661, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 94.852, "fp_rejected": 0, "status": "censored"}
+{"k": 8, "variant": "dense_a0", "seed": 7, "gen_s": 0.0, "p": 149297, "p_bits": 18, "r": 167, "a": 0, "b": 140479, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 0.209, "fp_rejected": 0, "status": "solved", "n": 16, "verified": true}
+{"k": 8, "variant": "dense_a0", "seed": 8, "gen_s": 0.0, "p": 1669097, "p_bits": 21, "r": 149, "a": 0, "b": 794979, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 155.698, "fp_rejected": 0, "status": "censored"}
+{"k": 8, "variant": "dense_a0", "seed": 9, "gen_s": 0.0, "p": 451523, "p_bits": 19, "r": 197, "a": 0, "b": 354757, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 15.708, "fp_rejected": 0, "status": "solved", "n": 11, "verified": true}
+{"k": 8, "variant": "dense_a0", "seed": 10, "gen_s": 0.0, "p": 722537, "p_bits": 20, "r": 137, "a": 0, "b": 506003, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 32.172, "fp_rejected": 0, "status": "solved", "n": 27, "verified": true}
+{"k": 8, "variant": "dense_a0", "seed": 11, "gen_s": 0.0, "p": 1377071, "p_bits": 21, "r": 131, "a": 0, "b": 1231836, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 13.004, "fp_rejected": 0, "status": "solved", "n": 13, "verified": true}
+{"k": 8, "variant": "dense_a0", "seed": 12, "gen_s": 0.0, "p": 847493, "p_bits": 20, "r": 197, "a": 0, "b": 149528, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 18.646, "fp_rejected": 0, "status": "solved", "n": 10, "verified": true}
+{"k": 8, "variant": "dense_a0", "seed": 13, "gen_s": 0.0, "p": 1867727, "p_bits": 21, "r": 233, "a": 0, "b": 483517, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 33.913, "fp_rejected": 0, "status": "solved", "n": 225, "verified": true}
+{"k": 8, "variant": "dense_a0", "seed": 14, "gen_s": 0.0, "p": 1505747, "p_bits": 21, "r": 179, "a": 0, "b": 831885, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 139.543, "fp_rejected": 5, "status": "solved", "n": 9, "verified": true}
+{"k": 8, "variant": "dense_a0", "seed": 15, "gen_s": 0.0, "p": 1185287, "p_bits": 21, "r": 131, "a": 0, "b": 75868, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 76.592, "fp_rejected": 0, "status": "solved", "n": 127, "verified": true}
+{"k": 8, "variant": "dense_a0", "seed": 16, "gen_s": 0.0, "p": 1858403, "p_bits": 21, "r": 251, "a": 0, "b": 650345, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 0.752, "fp_rejected": 0, "status": "solved", "n": 128, "verified": true}
+{"k": 8, "variant": "dense_a0", "seed": 17, "gen_s": 0.0, "p": 1067063, "p_bits": 21, "r": 173, "a": 0, "b": 665710, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 10.65, "fp_rejected": 0, "status": "solved", "n": 9, "verified": true}
+{"k": 8, "variant": "dense_a0", "seed": 18, "gen_s": 0.0, "p": 1951457, "p_bits": 21, "r": 179, "a": 0, "b": 554761, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 15.751, "fp_rejected": 0, "status": "solved", "n": 40, "verified": true}
+{"k": 8, "variant": "dense_a0", "seed": 19, "gen_s": 0.0, "p": 1669103, "p_bits": 21, "r": 173, "a": 0, "b": 1091497, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 9.919, "fp_rejected": 0, "status": "solved", "n": 20, "verified": true}
+{"k": 8, "variant": "dense_a0", "seed": 20, "gen_s": 0.0, "p": 1632341, "p_bits": 21, "r": 197, "a": 0, "b": 1333214, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 97.251, "fp_rejected": 0, "status": "censored"}
+{"k": 8, "variant": "sparse_an0", "seed": 0, "gen_s": 0.06, "p": 2003, "p_bits": 11, "r": 157, "a": 1103, "b": 1859, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 36.459, "fp_rejected": 0, "status": "solved", "n": 104, "verified": true}
+{"k": 8, "variant": "sparse_an0", "seed": 1, "gen_s": 0.0, "p": 2003, "p_bits": 11, "r": 227, "a": 1842, "b": 1943, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 34.848, "fp_rejected": 0, "status": "solved", "n": 213, "verified": true}
+{"k": 8, "variant": "sparse_an0", "seed": 2, "gen_s": 0.0, "p": 2003, "p_bits": 11, "r": 151, "a": 846, "b": 944, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 36.179, "fp_rejected": 0, "status": "solved", "n": 138, "verified": true}
+{"k": 20, "variant": "sparse_a0", "seed": 0, "gen_s": 0.0, "p": 8387723, "p_bits": 23, "r": 536111, "a": 0, "b": 4076257, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 11.538, "fp_rejected": 0, "status": "censored"}
+{"k": 20, "variant": "sparse_a0", "seed": 1, "gen_s": 0.0, "p": 8387723, "p_bits": 23, "r": 978077, "a": 0, "b": 5095560, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 13.208, "fp_rejected": 0, "status": "censored"}
+{"k": 20, "variant": "sparse_a0", "seed": 2, "gen_s": 0.01, "p": 8387723, "p_bits": 23, "r": 993869, "a": 0, "b": 7122392, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 12.588, "fp_rejected": 0, "status": "censored"}
+{"k": 20, "variant": "sparse_a0", "seed": 3, "gen_s": 0.0, "p": 8387723, "p_bits": 23, "r": 633257, "a": 0, "b": 3976650, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 16.662, "fp_rejected": 0, "status": "censored"}
+{"k": 20, "variant": "sparse_a0", "seed": 4, "gen_s": 0.0, "p": 8387723, "p_bits": 23, "r": 756251, "a": 0, "b": 3322378, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 16.06, "fp_rejected": 0, "status": "censored"}
+{"k": 20, "variant": "sparse_a0", "seed": 6, "time_s": 20, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 20, "variant": "sparse_a0", "seed": 7, "time_s": 20, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 20, "variant": "sparse_a0", "seed": 8, "gen_s": 0.0, "p": 8387723, "p_bits": 23, "r": 783749, "a": 0, "b": 6805377, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "status": "censored", "time_s": 53.644}
+{"k": 20, "variant": "sparse_a0", "seed": 9, "gen_s": 0.12, "p": 8387723, "p_bits": 23, "r": 1009787, "a": 0, "b": 5144023, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "status": "censored", "time_s": 20.823}
+{"k": 20, "variant": "sparse_a0", "seed": 10, "gen_s": 0.0, "p": 8387723, "p_bits": 23, "r": 606173, "a": 0, "b": 124424, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "status": "censored", "time_s": 18.1}
+{"k": 20, "variant": "sparse_a0", "seed": 11, "gen_s": 0.0, "p": 8387723, "p_bits": 23, "r": 819167, "a": 0, "b": 3906156, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "status": "censored", "time_s": 19.345}
+{"k": 20, "variant": "sparse_a0", "seed": 14, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 20, "variant": "sparse_a0", "seed": 15, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 20, "variant": "sparse_a0", "seed": 16, "time_s": 10, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 16, "variant": "dense_a0", "seed": 0, "gen_s": 0.0, "p": 2326067, "p_bits": 22, "r": 64613, "a": 0, "b": 584157, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 14.966, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "dense_a0", "seed": 1, "gen_s": 0.0, "p": 1496129, "p_bits": 21, "r": 49871, "a": 0, "b": 440308, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 10.163, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "dense_a0", "seed": 2, "gen_s": 0.0, "p": 138081899, "p_bits": 28, "r": 41843, "a": 0, "b": 9643363, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 8.728, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "dense_a0", "seed": 3, "gen_s": 0.0, "p": 190118711, "p_bits": 28, "r": 59561, "a": 0, "b": 147850127, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 13.346, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "dense_a0", "seed": 4, "gen_s": 0.0, "p": 743638391, "p_bits": 30, "r": 64151, "a": 0, "b": 27530395, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 8.15, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "dense_a0", "seed": 5, "gen_s": 0.0, "p": 452155547, "p_bits": 29, "r": 40823, "a": 0, "b": 84208914, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 11.904, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "dense_a0", "seed": 6, "gen_s": 0.0, "p": 476902499, "p_bits": 29, "r": 63587, "a": 0, "b": 368126956, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 8.139, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "dense_a0", "seed": 7, "gen_s": 0.0, "p": 191666621, "p_bits": 28, "r": 35933, "a": 0, "b": 112252234, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 12.636, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "dense_a0", "seed": 8, "gen_s": 0.0, "p": 125867981, "p_bits": 27, "r": 38351, "a": 0, "b": 69817086, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 8.248, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "dense_a0", "seed": 9, "gen_s": 0.0, "p": 491831831, "p_bits": 29, "r": 54941, "a": 0, "b": 203484601, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 16.207, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "dense_a0", "seed": 10, "gen_s": 0.0, "p": 731027903, "p_bits": 30, "r": 62417, "a": 0, "b": 387791128, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 15.971, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "dense_a0", "seed": 11, "gen_s": 0.0, "p": 322233917, "p_bits": 29, "r": 51197, "a": 0, "b": 255423441, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 11.395, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "dense_a0", "seed": 12, "gen_s": 0.0, "p": 156046181, "p_bits": 28, "r": 55691, "a": 0, "b": 149838001, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 11.706, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "dense_a0", "seed": 13, "gen_s": 0.0, "p": 81105653, "p_bits": 27, "r": 44909, "a": 0, "b": 11401895, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 12.888, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "dense_a0", "seed": 14, "gen_s": 0.0, "p": 321304397, "p_bits": 29, "r": 59567, "a": 0, "b": 50677596, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 13.304, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "dense_a0", "seed": 15, "gen_s": 0.0, "p": 147526919, "p_bits": 28, "r": 45533, "a": 0, "b": 92433050, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 12.988, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "dense_a0", "seed": 16, "gen_s": 0.0, "p": 336462017, "p_bits": 29, "r": 43103, "a": 0, "b": 119416243, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 12.741, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "dense_a0", "seed": 17, "gen_s": 0.0, "p": 319187831, "p_bits": 29, "r": 51749, "a": 0, "b": 170421668, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 15.626, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "dense_a0", "seed": 18, "gen_s": 0.0, "p": 320681723, "p_bits": 29, "r": 34217, "a": 0, "b": 93593822, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 18.112, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "dense_a0", "seed": 19, "gen_s": 0.0, "p": 343497743, "p_bits": 29, "r": 35603, "a": 0, "b": 279423142, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 9.85, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "dense_a0", "seed": 20, "gen_s": 0.0, "p": 304713779, "p_bits": 29, "r": 42677, "a": 0, "b": 241270196, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 8.13, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "dense_a0", "seed": 21, "gen_s": 0.0, "p": 586208783, "p_bits": 30, "r": 60161, "a": 0, "b": 509648607, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 11.705, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "dense_a0", "seed": 22, "gen_s": 0.0, "p": 637715567, "p_bits": 30, "r": 65447, "a": 0, "b": 85531542, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 13.997, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "dense_a0", "seed": 23, "gen_s": 0.0, "p": 161104037, "p_bits": 28, "r": 60611, "a": 0, "b": 97386375, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 8.27, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "dense_a0", "seed": 24, "gen_s": 0.0, "p": 803132747, "p_bits": 30, "r": 65423, "a": 0, "b": 162457415, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 11.396, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "dense_a0", "seed": 25, "gen_s": 0.0, "p": 539689907, "p_bits": 30, "r": 50363, "a": 0, "b": 327224558, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 8.225, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "dense_a0", "seed": 26, "gen_s": 0.0, "p": 27638441, "p_bits": 25, "r": 39371, "a": 0, "b": 4290688, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 12.206, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "dense_a0", "seed": 27, "gen_s": 0.0, "p": 650775077, "p_bits": 30, "r": 64217, "a": 0, "b": 579352176, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 10.874, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "dense_a0", "seed": 28, "gen_s": 0.0, "p": 55204043, "p_bits": 26, "r": 34589, "a": 0, "b": 11837389, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 19.173, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "dense_a0", "seed": 29, "gen_s": 0.0, "p": 162656189, "p_bits": 28, "r": 38453, "a": 0, "b": 105472449, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 16.978, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "dense_a0", "seed": 30, "gen_s": 0.0, "p": 114838739, "p_bits": 27, "r": 37529, "a": 0, "b": 108084770, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 21.682, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "dense_a0", "seed": 31, "gen_s": 0.0, "p": 58210613, "p_bits": 26, "r": 41999, "a": 0, "b": 35917480, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 8.174, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "dense_a0", "seed": 32, "gen_s": 0.0, "p": 242633123, "p_bits": 28, "r": 60719, "a": 0, "b": 136614068, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 25.633, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "dense_a0", "seed": 33, "gen_s": 0.0, "p": 603204113, "p_bits": 30, "r": 64157, "a": 0, "b": 263731277, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 10.496, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "dense_a0", "seed": 34, "gen_s": 0.0, "p": 227554937, "p_bits": 28, "r": 33533, "a": 0, "b": 189233672, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 9.604, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "dense_a0", "seed": 35, "gen_s": 0.0, "p": 489666911, "p_bits": 29, "r": 42863, "a": 0, "b": 429478884, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 9.614, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "dense_a0", "seed": 36, "gen_s": 0.0, "p": 154990397, "p_bits": 28, "r": 51767, "a": 0, "b": 105245714, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 11.587, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "dense_a0", "seed": 37, "gen_s": 0.0, "p": 400545329, "p_bits": 29, "r": 46199, "a": 0, "b": 307669854, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 15.965, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "dense_a0", "seed": 38, "gen_s": 0.0, "p": 161960759, "p_bits": 28, "r": 34607, "a": 0, "b": 100504172, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 15.473, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "dense_a0", "seed": 39, "gen_s": 0.0, "p": 190707437, "p_bits": 28, "r": 42323, "a": 0, "b": 2313022, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 12.899, "fp_rejected": 0, "status": "censored"}
+{"k": 28, "variant": "sparse_a0", "seed": 1, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 28, "variant": "sparse_a0", "seed": 2, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 28, "variant": "sparse_a0", "seed": 3, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 28, "variant": "sparse_a0", "seed": 4, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 28, "variant": "sparse_a0", "seed": 5, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 28, "variant": "sparse_a0", "seed": 6, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 28, "variant": "sparse_a0", "seed": 7, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 28, "variant": "sparse_a0", "seed": 8, "time_s": 6, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
+{"k": 16, "variant": "sparse_an0", "seed": 0, "gen_s": 16.75, "p": 523307, "p_bits": 19, "r": 58057, "a": 219965, "b": 486481, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 13.429, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "sparse_an0", "seed": 1, "gen_s": 5.79, "p": 523307, "p_bits": 19, "r": 47639, "a": 333899, "b": 309413, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 17.328, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "sparse_an0", "seed": 2, "gen_s": 0.98, "p": 523307, "p_bits": 19, "r": 34877, "a": 28156, "b": 361827, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 8.118, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "sparse_an0", "seed": 3, "gen_s": 16.71, "status": "no_instance"}
+{"k": 16, "variant": "sparse_an0", "seed": 4, "gen_s": 15.24, "p": 523307, "p_bits": 19, "r": 58099, "a": 442764, "b": 290407, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 11.702, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "sparse_an0", "seed": 5, "gen_s": 5.62, "p": 523307, "p_bits": 19, "r": 58243, "a": 92190, "b": 225040, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 10.858, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "sparse_an0", "seed": 6, "gen_s": 5.39, "p": 523307, "p_bits": 19, "r": 58229, "a": 493841, "b": 193132, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 8.229, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "sparse_an0", "seed": 7, "gen_s": 13.11, "p": 523307, "p_bits": 19, "r": 34939, "a": 158643, "b": 482275, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 15.582, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "sparse_an0", "seed": 8, "gen_s": 12.66, "p": 523307, "p_bits": 19, "r": 40241, "a": 495187, "b": 88778, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 12.86, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "sparse_an0", "seed": 9, "gen_s": 14.94, "p": 523307, "p_bits": 19, "r": 40213, "a": 459366, "b": 89718, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 17.683, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "sparse_an0", "seed": 10, "gen_s": 13.17, "p": 523307, "p_bits": 19, "r": 47591, "a": 93032, "b": 350902, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 8.828, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "sparse_an0", "seed": 11, "gen_s": 13.05, "p": 523307, "p_bits": 19, "r": 58057, "a": 400859, "b": 511985, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 19.424, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "sparse_an0", "seed": 12, "gen_s": 13.86, "status": "no_instance"}
+{"k": 16, "variant": "sparse_an0", "seed": 13, "gen_s": 1.75, "p": 523307, "p_bits": 19, "r": 34939, "a": 350534, "b": 429443, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 14.584, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "sparse_an0", "seed": 14, "gen_s": 13.49, "status": "no_instance"}
+{"k": 16, "variant": "sparse_an0", "seed": 15, "gen_s": 8.55, "p": 523307, "p_bits": 19, "r": 34897, "a": 94962, "b": 455207, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 8.495, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "sparse_an0", "seed": 16, "gen_s": 2.97, "p": 523307, "p_bits": 19, "r": 58171, "a": 469305, "b": 201790, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 8.348, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "sparse_an0", "seed": 17, "gen_s": 10.39, "p": 523307, "p_bits": 19, "r": 58129, "a": 64019, "b": 54350, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 8.148, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "sparse_an0", "seed": 18, "gen_s": 12.26, "p": 523307, "p_bits": 19, "r": 34807, "a": 483081, "b": 404585, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 8.297, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "sparse_an0", "seed": 19, "gen_s": 6.2, "p": 523307, "p_bits": 19, "r": 58169, "a": 510219, "b": 133132, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 14.816, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "sparse_an0", "seed": 20, "gen_s": 12.49, "p": 523307, "p_bits": 19, "r": 58067, "a": 410272, "b": 122659, "mode": "hinted", "solver": "z3 5.5.0 (BitVec bit-blasting)", "time_s": 8.548, "fp_rejected": 0, "status": "censored"}
+{"k": 16, "variant": "sparse_an0", "seed": 21, "gen_s": 13.05, "status": "no_instance"}
+{"k": 28, "variant": "sparse_an0", "seed": 0, "gen_s": 0.0, "status": "no_instance"}
+{"k": 28, "variant": "sparse_an0", "seed": 1, "gen_s": 0.0, "status": "no_instance"}
+{"k": 28, "variant": "sparse_an0", "seed": 2, "gen_s": 0.0, "status": "no_instance"}
+{"k": 28, "variant": "sparse_an0", "seed": 3, "gen_s": 0.2, "status": "no_instance"}
+{"k": 28, "variant": "sparse_an0", "seed": 4, "gen_s": 0.2, "status": "no_instance"}
+{"k": 28, "variant": "sparse_an0", "seed": 5, "gen_s": 0.0, "status": "no_instance"}
+{"k": 28, "variant": "sparse_an0", "seed": 6, "gen_s": 0.01, "status": "no_instance"}
+{"k": 28, "variant": "sparse_an0", "seed": 7, "gen_s": 0.0, "status": "no_instance"}
+{"k": 10, "variant": "dense_a0", "seed": 1, "time_s": 30, "status": "censored", "mode": "hinted", "fp_rejected": 0, "solver": "z3 5.5.0 (BitVec bit-blasting)"}
