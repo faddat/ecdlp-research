@@ -1,0 +1,14 @@
+neg_J64 n 216 A_eff 2.0328 deficit% -1.613 CI [0.007678, 0.007693] asym 0.0078125
+   bucket rates [0.00776, 0.007764, 0.007813, 0.007671] bucket Aeff [2.013, 2.012, 2.0, 2.037] shares [30982699.5, 226745484.8, -52818184.9, 77475849400.6]
+neg_J256 n 216 A_eff 1.9996 deficit% 0.020 CI [0.001950, 0.001957] asym 0.001953125
+   bucket rates [0.001994, 0.001977, 0.001955, 0.001953] bucket Aeff [1.959, 1.976, 1.998, 2.001] shares [8258114325.7, 38819363049.4, 119654794760.6, -85877259535.8]
+g6_J64 n 216 A_eff 6.0136 deficit% -0.226 CI [0.002594, 0.002603] asym 0.0026041666666666665
+   bucket rates [0.002737, 0.00264, 0.002608, 0.002594] bucket Aeff [5.709, 5.918, 5.992, 6.023] shares [-1020858502.8, -2200909080.6, -6968386077.1, 56663428860.5]
+g6_J256 n 216 A_eff 6.0014 deficit% -0.023 CI [0.000649, 0.000653] asym 0.0006510416666666666
+   bucket rates [0.00061, 0.000673, 0.00065, 0.000651] bucket Aeff [6.406, 5.8, 6.006, 5.997] shares [12264957948.0, -53051461914.6, 125617805264.1, -39870384897.5]
+ECDLP_RESULT_JSON: {"ok": true, "cells": {"neg_J64": {"A_eff": 2.0328, "deficit_pct": -1.613, "ci_width_pct": 0.183}, "neg_J256": {"A_eff": 1.9996, "deficit_pct": 0.02, "ci_width_pct": 0.358}, "g6_J64": {"A_eff": 6.0136, "deficit_pct": -0.226, "ci_width_pct": 0.368}, "g6_J256": {"A_eff": 6.0014, "deficit_pct": -0.023, "ci_width_pct": 0.618}}}
+--- escape-distance profile (relative to asym) and first-order prediction ---
+neg_J64 fine rel: [None, None, 0.9988, 1.003, 1.001] fesc 0.01697 c 0.5455 Aeff meas 2.033 pred 2.016
+neg_J256 fine rel: [None, None, 1.0161, 1.0061, 1.0028] fesc 0.00210 c 0.0712 Aeff meas 2.000 pred 2.004
+g6_J64 fine rel: [None, None, 1.0232, 1.0149, 1.0005] fesc 0.00325 c 0.1962 Aeff meas 6.014 pred 6.016
+g6_J256 fine rel: [None, None, 1.1652, 0.9779, 1.0019] fesc 0.00065 c 0.0008 Aeff meas 6.001 pred 6.004
