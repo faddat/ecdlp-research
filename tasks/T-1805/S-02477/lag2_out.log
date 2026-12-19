@@ -1,0 +1,6 @@
+{"A": 2, "J": 16, "steps": 3000000, "events": 94075, "structural": 94075, "coincidental": 0, "oracle_expected_events": 94075, "rate": 0.031358333333333335, "predicted_rate": 0.03125, "ratio": 1.0034666666666667}
+{"A": 2, "J": 64, "steps": 3000000, "events": 23544, "structural": 23544, "coincidental": 0, "oracle_expected_events": 23544, "rate": 0.007848, "predicted_rate": 0.0078125, "ratio": 1.004544}
+{"A": 2, "J": 256, "steps": 3000000, "events": 5791, "structural": 5791, "coincidental": 0, "oracle_expected_events": 5791, "rate": 0.0019303333333333334, "predicted_rate": 0.001953125, "ratio": 0.9883306666666667}
+{"A": 6, "J": 16, "steps": 3000000, "events": 31393, "structural": 31393, "coincidental": 0, "oracle_expected_events": 31393, "rate": 0.010464333333333334, "predicted_rate": 0.010416666666666666, "ratio": 1.0045760000000001}
+{"A": 6, "J": 64, "steps": 3000000, "events": 7842, "structural": 7842, "coincidental": 0, "oracle_expected_events": 7842, "rate": 0.002614, "predicted_rate": 0.0026041666666666665, "ratio": 1.003776}
+{"A": 6, "J": 256, "steps": 3000000, "events": 2016, "structural": 2016, "coincidental": 0, "oracle_expected_events": 2016, "rate": 0.000672, "predicted_rate": 0.0006510416666666666, "ratio": 1.032192}
