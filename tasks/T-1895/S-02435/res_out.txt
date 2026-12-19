@@ -1,0 +1,29 @@
+N_k (connected chord diagrams) {2: 1, 3: 4, 4: 27, 5: 248}
+MC k=2 J=8: rate 0.003397 +- 0.000075  exact 0.003418  z=-0.28
+MC k=3 J=8: rate 0.000638 +- 0.000021  exact 0.000681  z=-2.08
+exact rho(k,J) and -J ln rho
+ k=2 J=8:0.8750/1.068 J=16:0.9375/1.033 J=24:0.9583/1.021 J=32:0.9688/1.016 J=64:0.9844/1.008 J=128:0.9922/1.004 J=1000000:1.0000/1.000
+ k=3 J=8:0.6973/2.885 J=16:0.8423/2.746 J=24:0.8934/2.704 J=32:0.9196/2.684 J=64:0.9594/2.654 J=128:0.9796/2.639 J=1000000:1.0000/2.625
+ k=4 J=8:0.5061/5.448 J=16:0.7258/5.127 J=24:0.8109/5.031 J=32:0.8558/4.984 J=64:0.9261/4.917 J=128:0.9626/4.884 J=1000000:1.0000/4.852
+ k=5 J=8:0.3397/8.637 J=16:0.6042/8.061 J=24:0.7199/7.889 J=32:0.7835/7.806 J=64:0.8868/7.686 J=128:0.9421/7.628 J=1000000:1.0000/7.571
+J-drift of -J ln rho (max/min over J=8..64): {2: 1.06, 3: 1.087, 4: 1.108, 5: 1.124}
+fit -J ln rho = alpha*k(k-1)+beta per J (k=2..5):
+  J=8        alpha=0.4195 beta=+0.315 max resid 0.100
+  J=16       alpha=0.3892 beta=+0.349 max resid 0.107
+  J=24       alpha=0.3802 beta=+0.359 max resid 0.109
+  J=32       alpha=0.3759 beta=+0.363 max resid 0.110
+  J=64       alpha=0.3697 beta=+0.370 max resid 0.111
+  J=128      alpha=0.3666 beta=+0.373 max resid 0.112
+  J=1000000  alpha=0.3636 beta=+0.375 max resid 0.113
+pre-registered predictions vs exact:
+  rho(4,8): H 0.713 exact 0.5061 ratio of -J ln rho 2.01
+  rho(4,16): H 0.844 exact 0.7258 ratio of -J ln rho 1.89
+  rho(4,24): H 0.893 exact 0.8109 ratio of -J ln rho 1.86
+  rho(5,64): H 0.929 exact 0.8868 ratio of -J ln rho 1.64
+S-02401 J=32 data (rho k=2..6 = .984 .966 .925 .866 .796) vs exact at J=32 and J=64:
+  k=2 meas 0.984 exact(J=32) 0.9688 exact(J=64) 0.9844
+  k=3 meas 0.966 exact(J=32) 0.9196 exact(J=64) 0.9594
+  k=4 meas 0.925 exact(J=32) 0.8558 exact(J=64) 0.9261
+  k=5 meas 0.866 exact(J=32) 0.7835 exact(J=64) 0.8868
+limit J->inf of -J ln rho: {2: 1.0, 3: 2.625, 4: 4.8519, 5: 7.5706}  ratio to k(k-1)/2: {2: 1.0, 3: 0.875, 4: 0.809, 5: 0.757}  ratio to k: {2: 0.5, 3: 0.875, 4: 1.213, 5: 1.514}
+{"N": [1, 4, 27, 248], "rho_4_8": 0.5061, "rho_4_16": 0.7258, "rho_5_64": 0.8868, "alpha_J64": 0.37, "alpha_inf": 0.364, "beta_inf": 0.375}
