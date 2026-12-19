@@ -1,0 +1,54 @@
+[
+ {
+  "p": 10007,
+  "bits_r": 12,
+  "r": 2531,
+  "N": 10124,
+  "heuristic_ops": 63.1,
+  "trials": 15,
+  "mean_ops_ratio": 1.32,
+  "correct": 14,
+  "wrong": 0,
+  "failed": 1,
+  "sec": 1.026
+ },
+ {
+  "p": 10007,
+  "bits_r": 12,
+  "r": 3301,
+  "N": 9903,
+  "heuristic_ops": 72.0,
+  "trials": 15,
+  "mean_ops_ratio": 1.034,
+  "correct": 14,
+  "wrong": 0,
+  "failed": 1,
+  "sec": 1.036
+ },
+ {
+  "p": 65519,
+  "bits_r": 14,
+  "r": 8209,
+  "N": 65672,
+  "heuristic_ops": 113.6,
+  "trials": 15,
+  "mean_ops_ratio": 1.408,
+  "correct": 14,
+  "wrong": 0,
+  "failed": 1,
+  "sec": 2.573
+ },
+ {
+  "p": 65519,
+  "bits_r": 14,
+  "r": 10973,
+  "N": 65838,
+  "heuristic_ops": 131.3,
+  "trials": 15,
+  "mean_ops_ratio": 1.437,
+  "correct": 14,
+  "wrong": 0,
+  "failed": 1,
+  "sec": 4.335
+ }
+]

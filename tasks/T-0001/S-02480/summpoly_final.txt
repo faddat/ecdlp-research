@@ -1,0 +1,14 @@
+{"S3x_build_seconds": 0.393, "S3x_degree_per_var": {"x1": 4, "x2": 4, "x3": 2}}
+{"S3x_verification": {"sum_zero_and_zero": 300, "sum_ne_and_ne": 294, "false_pos": 6, "false_neg": 0}}
+{"chord_quadruples_tested": 60, "resultant_zero": 60, "resultant_nonzero_despite_chord": 0, "univariate_resultant_seconds_each": 0.0067}
+{"S3_pair_GB_seconds_mod101": 0.073, "GB_polys": 2}
+# summpoly artifact notes (final)
+Line 1-2: S3x construction and verification (valid).
+S4 SYMBOLIC: with the corrected variable substitution, sp.Poly.resultant of
+S3x(x1,x2,x4) and S3x(x3,x4,u) over GF(10007) did NOT terminate within 55 min
+on this machine (Apple M-series, sympy 1.13+). The earlier BUGGY-substitution
+run (which silently collapsed x1->x3->u, lowering the system) completed in
+140.87 s with degrees {x1:12,x2:12,x3:0,u:12}, total 24 - reported here as
+concrete evidence of resultant-cost blowup, clearly labeled invalid as an S4.
+S4 NUMERIC (valid): see s4_numeric output above.
+Line gb: Groebner probe timing (valid, does not depend on the substitution bug).
