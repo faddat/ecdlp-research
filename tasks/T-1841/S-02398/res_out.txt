@@ -1,0 +1,12 @@
+verified 800 unsolved 0 curves 20
+A  steps             n  adds/solve  lag2 events  total adds  rate/add [CI]  1/(A*J)  rate*A*J
+2  canonical-rescaling 200    4735388      7272743   947077543  0.00768 [0.00767,0.00769]  0.00781  0.983
+2  unit-agnostic       200    4819156            0   963831166  0 (95% upper bound 3.11e-09)  0.00781  -
+6  canonical-rescaling 200    2284853      1186412   456970579  0.00260 [0.00259,0.00260]  0.00260  0.997
+6  unit-agnostic       200    4757921            0   951584130  0 (95% upper bound 3.15e-09)  0.00260  -
+factor-A ratio rate(A=2)/rate(A=6) in canonical-rescaling cells [CI] (curve-paired bootstrap; expected 3):
+  2.958 [2.952,2.963]
+mean additions per solve ratio unit-agnostic / canonical (paired by instance, per A):
+  A=2: 1.018
+  A=6: 2.082
+{"cells": 4, "curves": 20, "unsolved": 0, "verified": 800}
