@@ -1,0 +1,18 @@
+{'r': 11, 'b': 3, 'w': 1, 'N': 3, 't': 2, 'max_win': 2, 'bound': 2, 'tight': True, 'ok': True}
+{'r': 11, 'b': 3, 'w': 1, 'N': 3, 't': 3, 'max_win': 3, 'bound': 4, 'tight': True, 'ok': True}
+{'r': 11, 'b': 3, 'w': 2, 'N': 3, 't': 2, 'max_win': 2, 'bound': 2, 'tight': True, 'ok': True}
+{'r': 11, 'b': 3, 'w': 2, 'N': 3, 't': 3, 'max_win': 3, 'bound': 4, 'tight': True, 'ok': True}
+{'r': 13, 'b': 3, 'w': 1, 'N': 3, 't': 2, 'max_win': 2, 'bound': 2, 'tight': True, 'ok': True}
+{'r': 13, 'b': 3, 'w': 1, 'N': 3, 't': 3, 'max_win': 3, 'bound': 4, 'tight': True, 'ok': True}
+{'r': 13, 'b': 3, 'w': 2, 'N': 3, 't': 2, 'max_win': 2, 'bound': 2, 'tight': True, 'ok': True}
+{'r': 13, 'b': 3, 'w': 2, 'N': 3, 't': 3, 'max_win': 3, 'bound': 4, 'tight': True, 'ok': True}
+{'r': 17, 'b': 4, 'w': 1, 'N': 4, 't': 2, 'max_win': 2, 'bound': 2, 'tight': True, 'ok': True}
+{'r': 17, 'b': 4, 'w': 2, 'N': 6, 't': 2, 'max_win': 2, 'bound': 2, 'tight': True, 'ok': True}
+{'r': 17, 'b': 4, 'w': 2, 'N': 6, 't': 3, 'max_win': 4, 'bound': 4, 'tight': True, 'ok': True}
+{'r': 17, 'b': 4, 'w': 3, 'N': 4, 't': 2, 'max_win': 2, 'bound': 2, 'tight': True, 'ok': True}
+{'r': 11, 'b': 0, 'w': -1, 'N': 11, 't': 2, 'max_win': 2, 'bound': 2, 'tight': True, 'ok': True}
+{'r': 11, 'b': 0, 'w': -1, 'N': 11, 't': 3, 'max_win': 4, 'bound': 4, 'tight': True, 'ok': True}
+{'r': 13, 'b': 0, 'w': -1, 'N': 13, 't': 2, 'max_win': 2, 'bound': 2, 'tight': True, 'ok': True}
+{'r': 13, 'b': 0, 'w': -1, 'N': 13, 't': 3, 'max_win': 4, 'bound': 4, 'tight': True, 'ok': True}
+{'theorems': 8, 'sorry': False, 'axioms': 0, 'eval': False}
+{"cases": 16, "all_within_bound": true, "tight_cases": 16, "theorems": 8, "sorry": false}
