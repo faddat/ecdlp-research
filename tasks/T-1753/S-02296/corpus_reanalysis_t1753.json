@@ -1,0 +1,79 @@
+{
+ "64": {
+  "runs": 200,
+  "additions": 495330512,
+  "lag2": 4937646,
+  "lag4": 59832,
+  "lag6": 2028,
+  "restarts": 58688,
+  "c1": 1.276,
+  "c2_norm": 0.9895,
+  "lag4_per_restart": 1.0195
+ },
+ "128": {
+  "runs": 200,
+  "additions": 476935664,
+  "lag2": 1950320,
+  "lag4": 14357,
+  "lag6": 225,
+  "restarts": 56448,
+  "c1": 1.0469,
+  "c2_norm": 0.9864,
+  "lag4_per_restart": 0.2543
+ },
+ "256": {
+  "runs": 200,
+  "additions": 442746032,
+  "lag2": 863989,
+  "lag4": 3341,
+  "lag6": 30,
+  "restarts": 52320,
+  "c1": 0.9991,
+  "c2_norm": 0.9891,
+  "lag4_per_restart": 0.0639
+ },
+ "512": {
+  "runs": 200,
+  "additions": 430218224,
+  "lag2": 420309,
+  "lag4": 805,
+  "lag6": 1,
+  "restarts": 50736,
+  "c1": 1.0004,
+  "c2_norm": 0.981,
+  "lag4_per_restart": 0.0159
+ },
+ "1024": {
+  "runs": 200,
+  "additions": 438077888,
+  "lag2": 213966,
+  "lag4": 221,
+  "lag6": 0,
+  "restarts": 51792,
+  "c1": 1.0003,
+  "c2_norm": 1.058,
+  "lag4_per_restart": 0.0043
+ },
+ "2048": {
+  "runs": 200,
+  "additions": 457485792,
+  "lag2": 111226,
+  "lag4": 40,
+  "lag6": 0,
+  "restarts": 54128,
+  "c1": 0.9958,
+  "c2_norm": 0.7335,
+  "lag4_per_restart": 0.0007
+ },
+ "4096": {
+  "runs": 200,
+  "additions": 458785024,
+  "lag2": 55996,
+  "lag4": 11,
+  "lag6": 0,
+  "restarts": 54240,
+  "c1": 0.9999,
+  "c2_norm": 0.8045,
+  "lag4_per_restart": 0.0002
+ }
+}
