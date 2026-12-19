@@ -1,0 +1,16 @@
+verified 1400 failed 0 curves 56
+cls  p/r  m   curves solves  adds/sqrt(r) [CI]   us/add  DP-table  dbl-share  setup group ops per solve /sqrt(r) (start/restart scalar mults, charged separately)   bit-cost/solve (I=10M,S=.8M, x m^2)/ (sqrt(r) m^2)
+  0   1.00  32.5   8   200  1.359 [1.242,1.441]  3.68     699  0.0000   1.03  17.39
+  1   2.00  33.4   5   125  1.221 [1.184,1.265]  3.87     624  0.0000   0.94  15.62
+  2   3.18  34.4  11   275  1.307 [1.238,1.366]  3.99     701  0.0000   1.00  16.73
+  3   8.25  35.5   8   200  1.238 [1.160,1.325]  4.16     630  0.0000   0.95  15.84
+  4  18.00  36.8   9   225  1.251 [1.178,1.326]  4.31     663  0.0000   0.95  16.01
+  5  30.00  37.9   7   175  1.304 [1.164,1.432]  4.43     714  0.0000   0.99  16.69
+  6  61.57  38.6   7   175  1.266 [1.210,1.339]  4.54     684  0.0000   0.97  16.21
+  7  92.00  39.0   1    25  1.248 [1.248,1.248]  4.57     571  0.0000   0.95  15.98
+slope of adds/sqrt(r) vs log2(p/r): -0.0070 per doubling (intercept 1.298)
+slope of us/add vs m (bits of p): 0.1337 us per bit (intercept -0.616)
+log-log exponent of us/add vs m: 1.155 (m^1 -> 1, m^2 -> 2)
+range of cell means: 1.221 .. 1.359
+bootstrap 95% CI of slope: [-0.0187, 0.0045]
+{"verified": 1400, "failed": 0, "curves": 56, "classes": 8}
